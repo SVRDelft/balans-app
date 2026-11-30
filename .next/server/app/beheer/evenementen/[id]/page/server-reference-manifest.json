@@ -1,6 +1,6 @@
 {
   "node": {
-    "00fab2c2c0d21099ff50037660fe57e613b79cae50": {
+    "006d4f40b6e88480585ea74fd7c0c99ed421108d0c": {
       "workers": {
         "app/beheer/evenementen/[id]/page": {
           "moduleId": 42952,
@@ -11,18 +11,7 @@
       "exportedName": "uitloggen",
       "filename": "src/app/inloggen/acties.ts"
     },
-    "60ad22b09ef257633dd6aca6c723076040b1f4df09": {
-      "workers": {
-        "app/beheer/evenementen/[id]/page": {
-          "moduleId": 42952,
-          "async": false,
-          "codeHash": null
-        }
-      },
-      "exportedName": "inloggenAlsVereniging",
-      "filename": "src/app/inloggen/acties.ts"
-    },
-    "60bd9f7bc2d524aafe440ca46b49a0dc3127d899dc": {
+    "602252add7c65f8324826e8e4d8bcd5fd0230d2026": {
       "workers": {
         "app/beheer/evenementen/[id]/page": {
           "moduleId": 42952,
@@ -33,7 +22,18 @@
       "exportedName": "inloggen",
       "filename": "src/app/inloggen/acties.ts"
     },
-    "4096289423501913833ae4490d157b2a23a3de8c29": {
+    "60734b5a54f8aaff979505dcf165f2da9e522e36e0": {
+      "workers": {
+        "app/beheer/evenementen/[id]/page": {
+          "moduleId": 42952,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "inloggenAlsVereniging",
+      "filename": "src/app/inloggen/acties.ts"
+    },
+    "40654256b6d02d350ee326cafa43dc2c493d8cb311": {
       "workers": {
         "app/beheer/evenementen/[id]/page": {
           "moduleId": 42952,
@@ -44,7 +44,7 @@
       "exportedName": "kiesBoekjaar",
       "filename": "src/app/beheer/acties.ts"
     },
-    "607f161dfb467655cc9ba9dc00d59ee01133785ad8": {
+    "6088488e639f6332694fb7c5cb07757a8e3a0c3662": {
       "workers": {
         "app/beheer/evenementen/[id]/page": {
           "moduleId": 42952,
@@ -55,7 +55,7 @@
       "exportedName": "verwijderDeelnemer",
       "filename": "src/app/beheer/evenementen/acties.ts"
     },
-    "60274cf3ea58e01a20903eb91dc11547db07bfc37a": {
+    "60dd0364972bf756c7ca9d1eacc8baf73360cc6060": {
       "workers": {
         "app/beheer/evenementen/[id]/page": {
           "moduleId": 42952,
@@ -66,7 +66,7 @@
       "exportedName": "voegDeelnemerToe",
       "filename": "src/app/beheer/evenementen/acties.ts"
     },
-    "60e676ca7f65535774fb23256890b2246123c35d53": {
+    "60f311d0710a06d5a3a0041aa2d66b9e81287282b3": {
       "workers": {
         "app/beheer/evenementen/[id]/page": {
           "moduleId": 42952,
@@ -77,7 +77,7 @@
       "exportedName": "wijzigDeelnemer",
       "filename": "src/app/beheer/evenementen/acties.ts"
     },
-    "60daa6176670bbee95f8e8cf0253b69297ac1d09f1": {
+    "6056eaacac59290fb5687b48ec6b8bcdb28a7a7904": {
       "workers": {
         "app/beheer/evenementen/[id]/page": {
           "moduleId": 42952,
@@ -88,7 +88,7 @@
       "exportedName": "berekenOmslagActie",
       "filename": "src/app/beheer/evenementen/acties.ts"
     },
-    "60063a5986b028c70428b05490ccc978bcee41880a": {
+    "60f35a3772d04176baf0792db6ce88bab948a0b93c": {
       "workers": {
         "app/beheer/evenementen/[id]/page": {
           "moduleId": 42952,
@@ -99,7 +99,7 @@
       "exportedName": "boekTenLasteVanSvr",
       "filename": "src/app/beheer/evenementen/acties.ts"
     },
-    "60d0573f385b305458aca91e5ad0599f7b7c963dee": {
+    "60439f93ce313d5f219afda1d52f42d8b4815533e2": {
       "workers": {
         "app/beheer/evenementen/[id]/page": {
           "moduleId": 42952,
@@ -110,7 +110,7 @@
       "exportedName": "heropenEvenement",
       "filename": "src/app/beheer/evenementen/acties.ts"
     },
-    "60c5a0e11f6457756108134beff439c43987edcf03": {
+    "602c6937a6e073b19c5996f068ee4ebeecc5f19197": {
       "workers": {
         "app/beheer/evenementen/[id]/page": {
           "moduleId": 42952,
@@ -121,7 +121,7 @@
       "exportedName": "sluitEvenement",
       "filename": "src/app/beheer/evenementen/acties.ts"
     },
-    "60cd405a8beda7968fc98577d61f333d96b17dc7c7": {
+    "608095ecd90385a846741051497372bceb70e16c68": {
       "workers": {
         "app/beheer/evenementen/[id]/page": {
           "moduleId": 42952,

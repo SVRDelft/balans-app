@@ -1,6 +1,6 @@
 {
   "node": {
-    "00fab2c2c0d21099ff50037660fe57e613b79cae50": {
+    "006d4f40b6e88480585ea74fd7c0c99ed421108d0c": {
       "workers": {
         "app/beheer/sparen/page": {
           "moduleId": 58667,
@@ -11,18 +11,7 @@
       "exportedName": "uitloggen",
       "filename": "src/app/inloggen/acties.ts"
     },
-    "60ad22b09ef257633dd6aca6c723076040b1f4df09": {
-      "workers": {
-        "app/beheer/sparen/page": {
-          "moduleId": 58667,
-          "async": false,
-          "codeHash": null
-        }
-      },
-      "exportedName": "inloggenAlsVereniging",
-      "filename": "src/app/inloggen/acties.ts"
-    },
-    "60bd9f7bc2d524aafe440ca46b49a0dc3127d899dc": {
+    "602252add7c65f8324826e8e4d8bcd5fd0230d2026": {
       "workers": {
         "app/beheer/sparen/page": {
           "moduleId": 58667,
@@ -33,7 +22,18 @@
       "exportedName": "inloggen",
       "filename": "src/app/inloggen/acties.ts"
     },
-    "4096289423501913833ae4490d157b2a23a3de8c29": {
+    "60734b5a54f8aaff979505dcf165f2da9e522e36e0": {
+      "workers": {
+        "app/beheer/sparen/page": {
+          "moduleId": 58667,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "inloggenAlsVereniging",
+      "filename": "src/app/inloggen/acties.ts"
+    },
+    "40654256b6d02d350ee326cafa43dc2c493d8cb311": {
       "workers": {
         "app/beheer/sparen/page": {
           "moduleId": 58667,
@@ -44,7 +44,7 @@
       "exportedName": "kiesBoekjaar",
       "filename": "src/app/beheer/acties.ts"
     },
-    "6047a25b1dc29a0061015c167382337707b910d743": {
+    "6022578a444235f02f9677da6aebbd929a26f0332b": {
       "workers": {
         "app/beheer/sparen/page": {
           "moduleId": 58667,
@@ -55,7 +55,7 @@
       "exportedName": "bewaarBanksaldo",
       "filename": "src/app/beheer/bank/acties.ts"
     },
-    "60240a7f589633bad7b7896949fdca7c6c571a10e2": {
+    "603379414bd4101c553e32d4ae3648d2c0d543eb1b": {
       "workers": {
         "app/beheer/sparen/page": {
           "moduleId": 58667,
@@ -66,7 +66,7 @@
       "exportedName": "verwijderBanksaldo",
       "filename": "src/app/beheer/bank/acties.ts"
     },
-    "6031d5308d320ebb06758192cfe1361bfbf725fd5e": {
+    "60c6e0e3ebc1c7181c77d96e4ed93673b1a3992293": {
       "workers": {
         "app/beheer/sparen/page": {
           "moduleId": 58667,
@@ -77,7 +77,7 @@
       "exportedName": "verwijderSpaarmutatie",
       "filename": "src/app/beheer/sparen/acties.ts"
     },
-    "60bdf6dafd70faaa5b8b97e9c5bea616ebffa6e5e7": {
+    "60e0ce49a0e01d0660a885f9fffbf21f1c1ae4edd0": {
       "workers": {
         "app/beheer/sparen/page": {
           "moduleId": 58667,

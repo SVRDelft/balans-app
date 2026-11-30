@@ -1,6 +1,6 @@
 {
   "node": {
-    "60bd9f7bc2d524aafe440ca46b49a0dc3127d899dc": {
+    "602252add7c65f8324826e8e4d8bcd5fd0230d2026": {
       "workers": {
         "app/inloggen/page": {
           "moduleId": 7716,
@@ -11,7 +11,7 @@
       "exportedName": "inloggen",
       "filename": "src/app/inloggen/acties.ts"
     },
-    "60ad22b09ef257633dd6aca6c723076040b1f4df09": {
+    "60734b5a54f8aaff979505dcf165f2da9e522e36e0": {
       "workers": {
         "app/inloggen/page": {
           "moduleId": 7716,

@@ -1,6 +1,6 @@
 {
   "node": {
-    "00fab2c2c0d21099ff50037660fe57e613b79cae50": {
+    "006d4f40b6e88480585ea74fd7c0c99ed421108d0c": {
       "workers": {
         "app/beheer/boekjaren/page": {
           "moduleId": 31020,
@@ -11,18 +11,7 @@
       "exportedName": "uitloggen",
       "filename": "src/app/inloggen/acties.ts"
     },
-    "60ad22b09ef257633dd6aca6c723076040b1f4df09": {
-      "workers": {
-        "app/beheer/boekjaren/page": {
-          "moduleId": 31020,
-          "async": false,
-          "codeHash": null
-        }
-      },
-      "exportedName": "inloggenAlsVereniging",
-      "filename": "src/app/inloggen/acties.ts"
-    },
-    "60bd9f7bc2d524aafe440ca46b49a0dc3127d899dc": {
+    "602252add7c65f8324826e8e4d8bcd5fd0230d2026": {
       "workers": {
         "app/beheer/boekjaren/page": {
           "moduleId": 31020,
@@ -33,7 +22,18 @@
       "exportedName": "inloggen",
       "filename": "src/app/inloggen/acties.ts"
     },
-    "4096289423501913833ae4490d157b2a23a3de8c29": {
+    "60734b5a54f8aaff979505dcf165f2da9e522e36e0": {
+      "workers": {
+        "app/beheer/boekjaren/page": {
+          "moduleId": 31020,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "inloggenAlsVereniging",
+      "filename": "src/app/inloggen/acties.ts"
+    },
+    "40654256b6d02d350ee326cafa43dc2c493d8cb311": {
       "workers": {
         "app/beheer/boekjaren/page": {
           "moduleId": 31020,
@@ -44,7 +44,18 @@
       "exportedName": "kiesBoekjaar",
       "filename": "src/app/beheer/acties.ts"
     },
-    "603c2873f5bb5502b545ccec2444001ef81b02f364": {
+    "60a3dc437cf9d3301a7b418c63072e7ea41ce198d1": {
+      "workers": {
+        "app/beheer/boekjaren/page": {
+          "moduleId": 31020,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "zetReconstructie",
+      "filename": "src/app/beheer/boekjaren/acties.ts"
+    },
+    "60b155019042323582b6fa781ee98db4a3cba49641": {
       "workers": {
         "app/beheer/boekjaren/page": {
           "moduleId": 31020,
@@ -55,18 +66,7 @@
       "exportedName": "activeerBoekjaar",
       "filename": "src/app/beheer/boekjaren/acties.ts"
     },
-    "605fd53ee46ac1c35700c1b6080ad6ca447465a709": {
-      "workers": {
-        "app/beheer/boekjaren/page": {
-          "moduleId": 31020,
-          "async": false,
-          "codeHash": null
-        }
-      },
-      "exportedName": "wisBoekingen",
-      "filename": "src/app/beheer/boekjaren/acties.ts"
-    },
-    "60d96baeea74a9cee808022bdb9908bd6c130620f3": {
+    "60bd512f2efbd5d51ba383353f69895e3b66696e6a": {
       "workers": {
         "app/beheer/boekjaren/page": {
           "moduleId": 31020,
@@ -77,7 +77,7 @@
       "exportedName": "bewaarBoekjaar",
       "filename": "src/app/beheer/boekjaren/acties.ts"
     },
-    "60fd329d9d9e648310b3838ecd4c1d9a91a1b2056e": {
+    "60e09f021032e01a09ddad3da6ff74b8b2d55c389f": {
       "workers": {
         "app/beheer/boekjaren/page": {
           "moduleId": 31020,
@@ -85,7 +85,7 @@
           "codeHash": null
         }
       },
-      "exportedName": "zetReconstructie",
+      "exportedName": "wisBoekingen",
       "filename": "src/app/beheer/boekjaren/acties.ts"
     }
   },

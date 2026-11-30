@@ -1,6 +1,6 @@
 {
   "node": {
-    "00fab2c2c0d21099ff50037660fe57e613b79cae50": {
+    "006d4f40b6e88480585ea74fd7c0c99ed421108d0c": {
       "workers": {
         "app/beheer/accounts/page": {
           "moduleId": 99773,
@@ -11,18 +11,7 @@
       "exportedName": "uitloggen",
       "filename": "src/app/inloggen/acties.ts"
     },
-    "60ad22b09ef257633dd6aca6c723076040b1f4df09": {
-      "workers": {
-        "app/beheer/accounts/page": {
-          "moduleId": 99773,
-          "async": false,
-          "codeHash": null
-        }
-      },
-      "exportedName": "inloggenAlsVereniging",
-      "filename": "src/app/inloggen/acties.ts"
-    },
-    "60bd9f7bc2d524aafe440ca46b49a0dc3127d899dc": {
+    "602252add7c65f8324826e8e4d8bcd5fd0230d2026": {
       "workers": {
         "app/beheer/accounts/page": {
           "moduleId": 99773,
@@ -33,7 +22,18 @@
       "exportedName": "inloggen",
       "filename": "src/app/inloggen/acties.ts"
     },
-    "4096289423501913833ae4490d157b2a23a3de8c29": {
+    "60734b5a54f8aaff979505dcf165f2da9e522e36e0": {
+      "workers": {
+        "app/beheer/accounts/page": {
+          "moduleId": 99773,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "inloggenAlsVereniging",
+      "filename": "src/app/inloggen/acties.ts"
+    },
+    "40654256b6d02d350ee326cafa43dc2c493d8cb311": {
       "workers": {
         "app/beheer/accounts/page": {
           "moduleId": 99773,
@@ -44,7 +44,7 @@
       "exportedName": "kiesBoekjaar",
       "filename": "src/app/beheer/acties.ts"
     },
-    "607d2707dee414c35cc5f7f770ac2e865cee4eb07a": {
+    "60b24b49a92190410c51df3b9a3925e20f2b030303": {
       "workers": {
         "app/beheer/accounts/page": {
           "moduleId": 99773,
@@ -55,18 +55,7 @@
       "exportedName": "maakAccount",
       "filename": "src/app/beheer/accounts/acties.ts"
     },
-    "6017ae2bd8d22a6e4362516b6f4834a5c836b03862": {
-      "workers": {
-        "app/beheer/accounts/page": {
-          "moduleId": 99773,
-          "async": false,
-          "codeHash": null
-        }
-      },
-      "exportedName": "zetActief",
-      "filename": "src/app/beheer/accounts/acties.ts"
-    },
-    "60c66b4df68c5834c28feb47cb726f3c60514f8a9b": {
+    "601fb2c0b94b1945b4bd2625f287e248479d14121a": {
       "workers": {
         "app/beheer/accounts/page": {
           "moduleId": 99773,
@@ -75,6 +64,17 @@
         }
       },
       "exportedName": "nieuwWachtwoord",
+      "filename": "src/app/beheer/accounts/acties.ts"
+    },
+    "60c282cb9329dfb8caa7935bf6be6d7cecfc26f2f0": {
+      "workers": {
+        "app/beheer/accounts/page": {
+          "moduleId": 99773,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "zetActief",
       "filename": "src/app/beheer/accounts/acties.ts"
     }
   },

@@ -34,8 +34,14 @@ Functies kunnen gecombineerd worden. Dit jaar doen twee mensen de drie functies.
 - Je krijgt er **StOF-bestuursmaanden** voor. Het bestuur krijgt die samen; dit
   jaar zijn dat er [STOF-MAANDEN]. Het aantal kan per jaar verschillen.
 
+## Hoe een week eruitziet
+
+Dinsdag is de vaste SVR-dag. 's Ochtends vergadert het bestuur, 's middags om
+14:00 is er meestal een van de vier overleggen, elke keer bij een andere
+vereniging. De rest plan je zelf in naast je studie.
+
 ## Hoe solliciteer je?
 
-Het nieuwe bestuur begint eind augustus. Vanaf februari zoeken we onze
+Het nieuwe bestuur begint eind augustus. Vanaf [WERVING] zoeken we onze
 opvolgers. Lijkt het je wat, of wil je eerst weten hoe een jaar eruitziet? Mail
 bestuur-svr@tudelft.nl, dan drinken we koffie.
