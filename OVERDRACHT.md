@@ -46,10 +46,20 @@ aan- of uitzetten. Informanten voeg je daar ook toe of haal je weg; de
 studieverenigingen komen uit `content/verenigingen.json`.
 
 In de kolom **Facturen van** staat van welke relatie in de administratie een
-vereniging de openstaande facturen ziet. De app stelt die koppeling op naam
-voor (Christiaan Huygens → CH, Lijst Bèta → Bèta) en legt hem vast zodra je een
-wachtwoord instelt, of in één keer met *Alle voorstellen opslaan*. Controleer
-de kolom even; staat er *Geen facturen*, dan ziet die vereniging er geen.
+vereniging de openstaande facturen ziet. Bij een exacte naam (de korte of
+volledige naam uit `content/verenigingen.json`, en Lijst Bèta = Bèta) koppelt de
+app dat zelf zodra je de pagina opent. Kies je zelf iets anders, ook *Geen
+facturen*, dan blijft dat staan. In de keuzelijst staan geen personen.
+
+Bovenaan staat hoeveel verenigingen een wachtwoord hebben en hoeveel er de
+afgelopen 30 dagen hebben ingelogd. Zolang niet iedereen een wachtwoord heeft,
+staat dat ook bij *Te doen* op het dashboard.
+
+**Nieuw jaar, iedereen een wachtwoord.** De knop *Beginwachtwoorden maken voor
+iedereen zonder wachtwoord* maakt er in één keer een per vereniging (twee woorden
+en een getal). Je ziet ze één keer, met een kopieerknop per regel: kopieer ze
+voordat je de pagina verlaat en geef ze zelf door in de groepen. Opgeslagen wordt
+alleen de versleutelde versie, en ze komen niet in het auditlog.
 
 **Een vereniging is het wachtwoord vergeten.** Ga naar *Beheer ›
 Portaaltoegang*, typ bij die vereniging een nieuw wachtwoord in het veld
@@ -83,11 +93,27 @@ wachtwoord in te stellen.
 ## 3. De vergaderingen van het nieuwe jaar
 
 **Beheer › Portaal** heeft een blok *Vergadering toevoegen*. Voer per overleg de
-datum, de tijd en de ontvangende vereniging in. Zodra ze erin staan, zien alle
-verenigingen ze in het portaal.
+datum, de tijd, de ontvangende vereniging en eventueel de locatie en het
+volgnummer in ("SVR 4"). Zodra ze erin staan, zien alle verenigingen ze in het
+portaal: bovenaan per overleg de eerstvolgende, daaronder de rest met een filter.
+
+Wordt een vergadering verplaatst of afgelast? Klik in de lijst op **Bewerken**,
+pas de datum aan en zet de status op *verplaatst*, of zet hem op *afgelast*. De
+stukken blijven gekoppeld. Een afgelaste vergadering blijft doorgestreept in het
+portaal staan, zodat niemand denkt dat hij vergeten is.
 
 De agenda zet je er vóór de vergadering bij (*Bestand toevoegen › Agenda*), de
-notulen erna. Zonder stukken staat er netjes "Nog niet beschikbaar".
+notulen erna. Staat er al een agenda of notulen, dan vraagt de app of je die
+vervangt of het nieuwe bestand toevoegt als extra stuk met een eigen titel. Voor
+een presentatie of bijlage zijn er eigen soorten. Binnen 14 dagen voor een
+vergadering zonder stukken staat er "Nog niet beschikbaar"; verder weg niets.
+
+**In je eigen agenda.** Bij **Beheer › Instellingen › Agenda** maak je een geheime
+link voor de agenda-feed (.ics). Het portaal toont die aan wie is ingelogd;
+besturen zetten hem in Google Calendar of Outlook ("abonneren via URL"), per
+overleg of alles samen. Een nieuwe link maken trekt de oude in. Vul daar ook de
+link naar de openbare Google-agenda in; dan toont het portaal de knop "Alle
+activiteiten".
 
 Moet iemand zonder login een agenda of notulen zien (een spreker, de
 universiteit)? Klik bij het stuk op **Deel** en stuur de link door. Hij werkt
@@ -134,10 +160,34 @@ Loop voor de overdracht de pagina *Debiteuren* langs:
 - **Zelf bewaren**: log in en klik op **Overdracht › Back-up downloaden**. Dat
   geeft één zip met de hele database als JSON, alle bonnetjes en alle bestanden
   uit het portaal. Bewaar die buiten de TU-server, bijvoorbeeld in de Drive van
-  de SVR. Doe dat in elk geval bij de overdracht en na het afsluiten van een
-  boekjaar.
+  de SVR. Doe dat minstens eens per maand: ICT heeft de site al eens zonder
+  bericht uitgezet. Op *Overdracht* staat wanneer het voor het laatst gebeurde,
+  en na 30 dagen meldt het dashboard het.
 - De Excel- en PDF-export bij **Overdracht** zijn rapportages voor de
   kascommissie, geen back-up.
+
+---
+
+## 5b. Wat het dashboard meldt
+
+Onder *Te doen* staan, naast te late facturen en de bankcontrole:
+
+- een **kostenpost onder nul** (meestal een factuur die op een kostenpost is
+  geboekt; op die factuur kun je hem aan een opbrengstpost hangen);
+- een **kostenpost boven de begroting**: vanaf 90% een waarschuwing, boven 100%
+  rood;
+- een **rekening-courant** op naam van een persoon die langer dan 14 dagen
+  openstaat;
+- een **back-up** die nooit of meer dan 30 dagen geleden is gedownload;
+- een **bankafschrift** dat langer dan 35 dagen geleden is ingelezen;
+- verenigingen **zonder portaalwachtwoord**.
+
+De app lost niets van dit alles zelf op; hij zegt alleen waar je moet kijken.
+
+**Herinneringen sturen.** Op *Facturen* staat bij te late facturen een blok
+*Herinneringen*: vink aan welke je herinnert, download de PDF's, kopieer per
+vereniging de tekst en klik daarna op *Markeren als herinnerd*. De app verstuurt
+zelf geen mail.
 
 ---
 
