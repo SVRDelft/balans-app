@@ -1,6 +1,6 @@
 {
   "node": {
-    "00696e934c4c063a0c0f18f90a126fe21ea1073536": {
+    "002183f605f81762d30df8a157a8c79120c69ba050": {
       "workers": {
         "app/beheer/portaaltoegang/page": {
           "moduleId": 95509,
@@ -11,18 +11,7 @@
       "exportedName": "uitloggen",
       "filename": "src/app/inloggen/acties.ts"
     },
-    "603c276a3c47141dd05a9ac89a5440d75fcc3d4b19": {
-      "workers": {
-        "app/beheer/portaaltoegang/page": {
-          "moduleId": 95509,
-          "async": false,
-          "codeHash": null
-        }
-      },
-      "exportedName": "inloggenAlsVereniging",
-      "filename": "src/app/inloggen/acties.ts"
-    },
-    "60ae54f1700e649f536c4e28af78d6239e4ea6ec50": {
+    "6058dde05b0fef3306076a74544e70abe54bc3b41e": {
       "workers": {
         "app/beheer/portaaltoegang/page": {
           "moduleId": 95509,
@@ -33,7 +22,18 @@
       "exportedName": "inloggen",
       "filename": "src/app/inloggen/acties.ts"
     },
-    "407c72335caf2fad04907ada8578a09b6d339a8c59": {
+    "60895b7accb5b20f477ec937a7586083a4b4ed376e": {
+      "workers": {
+        "app/beheer/portaaltoegang/page": {
+          "moduleId": 95509,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "inloggenAlsVereniging",
+      "filename": "src/app/inloggen/acties.ts"
+    },
+    "40d4785ac024ed5b929963df4c476b7c4c65522410": {
       "workers": {
         "app/beheer/portaaltoegang/page": {
           "moduleId": 95509,
@@ -44,7 +44,7 @@
       "exportedName": "kiesBoekjaar",
       "filename": "src/app/beheer/acties.ts"
     },
-    "0005bf0e5bd8d8e06df07e445538b4b7795b9f0cd3": {
+    "00981e40a90bee9f00c48feff679fc17e29040c804": {
       "workers": {
         "app/beheer/portaaltoegang/page": {
           "moduleId": 95509,
@@ -55,29 +55,7 @@
       "exportedName": "maakBeginwachtwoorden",
       "filename": "src/app/beheer/portaaltoegang/acties.ts"
     },
-    "6051a01dd9d9a1ee176da1e45f1ffb3a668752875d": {
-      "workers": {
-        "app/beheer/portaaltoegang/page": {
-          "moduleId": 95509,
-          "async": false,
-          "codeHash": null
-        }
-      },
-      "exportedName": "zetToegangAanUit",
-      "filename": "src/app/beheer/portaaltoegang/acties.ts"
-    },
-    "606c527429ff749fcca9f0664eda08f7cc25199969": {
-      "workers": {
-        "app/beheer/portaaltoegang/page": {
-          "moduleId": 95509,
-          "async": false,
-          "codeHash": null
-        }
-      },
-      "exportedName": "koppelToegangRelatie",
-      "filename": "src/app/beheer/portaaltoegang/acties.ts"
-    },
-    "60bfbd65f223aee508d8cb639daea30e9629bf5a9c": {
+    "60033e3ec2bb27c31d812f85183a85eb25a4ccd9aa": {
       "workers": {
         "app/beheer/portaaltoegang/page": {
           "moduleId": 95509,
@@ -88,7 +66,18 @@
       "exportedName": "verwijderInformant",
       "filename": "src/app/beheer/portaaltoegang/acties.ts"
     },
-    "60dcc0f35899d54981226f95b7b35b08ade7853dd6": {
+    "600eed3f6c05b694b21850ab7473d53501da4d22bc": {
+      "workers": {
+        "app/beheer/portaaltoegang/page": {
+          "moduleId": 95509,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "voegInformantToe",
+      "filename": "src/app/beheer/portaaltoegang/acties.ts"
+    },
+    "602a2bc6d2b41192fdf98690b2bd0759ffca02cb35": {
       "workers": {
         "app/beheer/portaaltoegang/page": {
           "moduleId": 95509,
@@ -99,7 +88,7 @@
       "exportedName": "stelToegangWachtwoordIn",
       "filename": "src/app/beheer/portaaltoegang/acties.ts"
     },
-    "60e3f00d999b57e78b4191f77928f1c88ace19698f": {
+    "604b2b3b9aabb228f35a885757114497325152498a": {
       "workers": {
         "app/beheer/portaaltoegang/page": {
           "moduleId": 95509,
@@ -107,7 +96,18 @@
           "codeHash": null
         }
       },
-      "exportedName": "voegInformantToe",
+      "exportedName": "koppelToegangRelatie",
+      "filename": "src/app/beheer/portaaltoegang/acties.ts"
+    },
+    "605ca34c1017b5210e3875f3d672b6621f0530cc15": {
+      "workers": {
+        "app/beheer/portaaltoegang/page": {
+          "moduleId": 95509,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "zetToegangAanUit",
       "filename": "src/app/beheer/portaaltoegang/acties.ts"
     }
   },

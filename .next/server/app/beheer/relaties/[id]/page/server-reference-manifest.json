@@ -1,6 +1,6 @@
 {
   "node": {
-    "00696e934c4c063a0c0f18f90a126fe21ea1073536": {
+    "002183f605f81762d30df8a157a8c79120c69ba050": {
       "workers": {
         "app/beheer/relaties/[id]/page": {
           "moduleId": 300,
@@ -11,18 +11,7 @@
       "exportedName": "uitloggen",
       "filename": "src/app/inloggen/acties.ts"
     },
-    "603c276a3c47141dd05a9ac89a5440d75fcc3d4b19": {
-      "workers": {
-        "app/beheer/relaties/[id]/page": {
-          "moduleId": 300,
-          "async": false,
-          "codeHash": null
-        }
-      },
-      "exportedName": "inloggenAlsVereniging",
-      "filename": "src/app/inloggen/acties.ts"
-    },
-    "60ae54f1700e649f536c4e28af78d6239e4ea6ec50": {
+    "6058dde05b0fef3306076a74544e70abe54bc3b41e": {
       "workers": {
         "app/beheer/relaties/[id]/page": {
           "moduleId": 300,
@@ -33,7 +22,18 @@
       "exportedName": "inloggen",
       "filename": "src/app/inloggen/acties.ts"
     },
-    "407c72335caf2fad04907ada8578a09b6d339a8c59": {
+    "60895b7accb5b20f477ec937a7586083a4b4ed376e": {
+      "workers": {
+        "app/beheer/relaties/[id]/page": {
+          "moduleId": 300,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "inloggenAlsVereniging",
+      "filename": "src/app/inloggen/acties.ts"
+    },
+    "40d4785ac024ed5b929963df4c476b7c4c65522410": {
       "workers": {
         "app/beheer/relaties/[id]/page": {
           "moduleId": 300,
@@ -44,7 +44,7 @@
       "exportedName": "kiesBoekjaar",
       "filename": "src/app/beheer/acties.ts"
     },
-    "6067c02c58cc3e5407cf0533b056fe7c8dd906d42f": {
+    "6017760edfb00ea94fd53625a4dd3bbf72c1650226": {
       "workers": {
         "app/beheer/relaties/[id]/page": {
           "moduleId": 300,
@@ -55,7 +55,7 @@
       "exportedName": "bewaarRelatie",
       "filename": "src/app/beheer/relaties/acties.ts"
     },
-    "60731870b895f1df4257e39e0aa0b986de71def751": {
+    "60ea0e508fbb856537780fe554242d16596994ba6e": {
       "workers": {
         "app/beheer/relaties/[id]/page": {
           "moduleId": 300,
