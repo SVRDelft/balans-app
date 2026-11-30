@@ -109,6 +109,8 @@ export interface Svr {
   email: string;
   adres: string;
   plaats: string;
+  /** Staat /en al live? Tot dan alleen lokaal te zien, ter controle. */
+  engelsePaginaLive?: boolean;
   linkedin?: string;
   facebook?: string;
 }
