@@ -638,6 +638,56 @@ export async function legHerinneringenVast(
   });
 }
 
+/**
+ * De regels van deze factuur die op een kostenpost staan (en die post dus
+ * negatief kunnen maken), verplaatsen naar een opbrengstpost. Alleen als het
+ * bestuur daar zelf voor kiest; de app doet dit nooit uit zichzelf.
+ */
+export async function hangAanOpbrengstpost(
+  _vorigeStaat: ActieStaat,
+  formulier: FormData,
+): Promise<ActieStaat> {
+  const sessie = await vereisBestuur();
+
+  return voerUit(async () => {
+    const context = await vereisBoekjaarContext();
+    if (!context.schrijfbaar) return { fout: "Dit boekjaar is afgesloten." };
+    const id = leesTekst(formulier, "id");
+    const postId = leesTekst(formulier, "postId");
+    if (!id || !postId) return { fout: "Kies een opbrengstpost." };
+
+    const factuur = await db.factuur.findUnique({
+      where: { id, boekjaarId: context.boekjaar.id },
+      include: { regels: { include: { begrotingspost: { select: { soort: true, naam: true } } } } },
+    });
+    if (!factuur) return { fout: "Deze factuur bestaat niet meer." };
+    const post = await db.begrotingspost.findUnique({ where: { id: postId } });
+    if (!post || post.boekjaarId !== factuur.boekjaarId || post.soort !== "inkomst") {
+      return { fout: "Kies een opbrengstpost uit dit boekjaar." };
+    }
+    const teVerplaatsen = factuur.regels.filter((regel) => regel.begrotingspost.soort === "uitgave");
+    if (teVerplaatsen.length === 0) return { fout: "Geen regel van deze factuur staat op een kostenpost." };
+
+    await db.factuurregel.updateMany({
+      where: { id: { in: teVerplaatsen.map((regel) => regel.id) } },
+      data: { begrotingspostId: post.id },
+    });
+    await logAudit({
+      gebruiker: sessie.naam,
+      entiteit: "Factuur",
+      entiteitId: factuur.id,
+      actie: "post gewijzigd",
+      samenvatting: `${factuur.nummer}: ${teVerplaatsen.length} ${teVerplaatsen.length === 1 ? "regel" : "regels"} van ${[...new Set(teVerplaatsen.map((r) => r.begrotingspost.naam))].join(", ")} naar opbrengstpost ${post.naam}`,
+      boekjaarId: factuur.boekjaarId,
+    });
+
+    revalidatePath(`/beheer/facturen/${factuur.id}`);
+    revalidatePath("/beheer");
+    revalidatePath("/beheer/exploitatie");
+    return { melding: `Verplaatst naar ${post.naam}.` };
+  });
+}
+
 export async function verwijderBetaling(
   _vorigeStaat: ActieStaat,
   formulier: FormData,

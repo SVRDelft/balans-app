@@ -23,10 +23,8 @@ import { haalSignalen } from "@/lib/signalen";
 
 export default async function DashboardPagina() {
   const { boekjaar, schrijfbaar } = await vereisBoekjaarContext();
-  const [cijfers, signalen] = await Promise.all([
-    haalBoekjaarCijfers(boekjaar.id),
-    haalSignalen(boekjaar.id),
-  ]);
+  const cijfers = await haalBoekjaarCijfers(boekjaar.id);
+  const signalen = await haalSignalen(boekjaar.id, cijfers.posten);
 
   const peildatum = vandaag();
   const teLaat = cijfers.openstaandeFacturen.filter(

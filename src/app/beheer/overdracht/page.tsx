@@ -13,7 +13,9 @@ import {
 } from "@/components/ui/card";
 import { Melding } from "@/components/ui/melding";
 import { vereisBoekjaarContext } from "@/lib/boekjaar";
-import { formatteerDatum } from "@/lib/datum";
+import { formatteerDatum, vandaag } from "@/lib/datum";
+import { db } from "@/lib/db";
+import { BACKUP_DAGEN } from "@/lib/signalen";
 import { formatteerEuro } from "@/lib/geld";
 import { haalBoekjaarCijfers } from "@/lib/rapportage";
 
@@ -21,7 +23,17 @@ export const metadata: Metadata = { title: "Overdracht" };
 
 export default async function OverdrachtPagina() {
   const { boekjaar } = await vereisBoekjaarContext();
-  const cijfers = await haalBoekjaarCijfers(boekjaar.id);
+  const [cijfers, instellingen] = await Promise.all([
+    haalBoekjaarCijfers(boekjaar.id),
+    db.instellingen.findUnique({
+      where: { id: "svr" },
+      select: { laatsteBackupOp: true, laatsteBackupDoor: true },
+    }),
+  ]);
+  const laatsteBackup = instellingen?.laatsteBackupOp ?? null;
+  const backupDagen = laatsteBackup
+    ? Math.floor((vandaag().getTime() - laatsteBackup.getTime()) / 86_400_000)
+    : null;
 
   const scheveEvenementen = cijfers.evenementen.filter(
     (evenement) => !evenement.afstemming.klopt,
@@ -133,7 +145,15 @@ export default async function OverdrachtPagina() {
               Wachtwoorden zitten er niet in.
             </CardDescription>
           </CardHeader>
-          <CardContent>
+          <CardContent className="space-y-3">
+            <p className={backupDagen === null || backupDagen > BACKUP_DAGEN ? "text-sm text-destructive" : "text-sm text-muted-foreground"}>
+              {laatsteBackup
+                ? `Laatst gedownload op ${formatteerDatum(laatsteBackup)}${instellingen?.laatsteBackupDoor ? ` door ${instellingen.laatsteBackupDoor}` : ""} (${backupDagen === 0 ? "vandaag" : `${backupDagen} dagen geleden`}).`
+                : "Nog nooit gedownload."}
+              {backupDagen === null || backupDagen > BACKUP_DAGEN
+                ? ` Doe het nu: ICT heeft de site al eens zonder bericht uitgezet. Het dashboard meldt het na ${BACKUP_DAGEN} dagen.`
+                : ""}
+            </p>
             <Button variant="outline" asChild>
               <a href="/api/export/alles">
                 <Download />
@@ -189,8 +209,12 @@ export default async function OverdrachtPagina() {
             beginvoorraad. Dit jaar blijft daarna gewoon te bekijken.
           </p>
           <p>
-            De bonnetjes en het gekozen logo zitten in de Postgres-database. Een
-            volledige databaseback-up bevat ook deze bijlagen.
+            De bonnetjes en het gekozen logo staan in de MariaDB-database, niet
+            als losse bestanden op de server. De agenda&apos;s, notulen en
+            documenten van het portaal staan wel als bestanden op de server
+            (in <span className="font-mono">storage/portaal</span>). De volledige
+            back-up hierboven neemt alles mee: de bonnetjes en portaalbestanden
+            als losse bestanden, het logo in database.json.
           </p>
         </CardContent>
       </Card>

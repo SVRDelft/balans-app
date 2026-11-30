@@ -45,6 +45,8 @@ import { haalSessie } from "@/lib/auth/server";
 
 import { verwijderBetaling } from "../acties";
 import { BetalingFormulier } from "./betalingformulier";
+import { Opbrengstpost } from "./opbrengstpost";
+import { haalBoekjaarCijfers } from "@/lib/rapportage";
 import {
   CreditKnop,
   HerinneringKnop,
@@ -69,7 +71,7 @@ export default async function FactuurPagina({
       relatie: true,
       regels: {
         orderBy: { volgorde: "asc" },
-        include: { begrotingspost: { select: { code: true, naam: true } } },
+        include: { begrotingspost: { select: { code: true, naam: true, soort: true } } },
       },
       betalingen: {
         orderBy: { datum: "asc" },
@@ -107,6 +109,34 @@ export default async function FactuurPagina({
     afzender: sessie?.naam ?? "",
     dagenOver: dagenTussen(factuur.vervaldatum, vandaag()),
   });
+
+  // Regels op een kostenpost zijn een doorbelasting, en dat is vaak bedoeld.
+  // Alleen als die kostenpost daardoor onder nul staat, bieden we aan de
+  // factuur op een opbrengstpost te zetten.
+  const regelsOpKosten = factuur.regels.filter((regel) => regel.begrotingspost.soort === "uitgave");
+  const negatieveKostenposten =
+    regelsOpKosten.length > 0
+      ? new Set(
+          (await haalBoekjaarCijfers(factuur.boekjaarId)).posten
+            .filter((post) => post.soort === "uitgave" && post.gerealiseerdCenten < 0)
+            .map((post) => post.id),
+        )
+      : new Set<string>();
+  const kostenposten = [
+    ...new Set(
+      regelsOpKosten
+        .filter((regel) => negatieveKostenposten.has(regel.begrotingspostId))
+        .map((regel) => regel.begrotingspost.naam),
+    ),
+  ];
+  const opbrengstposten =
+    kostenposten.length > 0
+      ? await db.begrotingspost.findMany({
+          where: { boekjaarId: factuur.boekjaarId, soort: "inkomst" },
+          orderBy: [{ volgorde: "asc" }, { naam: "asc" }],
+          select: { id: true, naam: true },
+        })
+      : [];
 
   return (
     <>
@@ -175,6 +205,14 @@ export default async function FactuurPagina({
           </Link>
           .
         </Melding>
+      ) : null}
+
+      {schrijfbaar && kostenposten.length > 0 && factuur.soort !== "credit" ? (
+        <Opbrengstpost
+          factuurId={factuur.id}
+          kostenposten={kostenposten}
+          opbrengstposten={opbrengstposten}
+        />
       ) : null}
 
       {teveel ? (
