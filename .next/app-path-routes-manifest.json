@@ -1,6 +1,7 @@
 {
   "/(publiek)/bestuur-worden/page": "/bestuur-worden",
   "/(publiek)/bestuur/page": "/bestuur",
+  "/(publiek)/en/page": "/en",
   "/(publiek)/geschiedenis/page": "/geschiedenis",
   "/(publiek)/page": "/",
   "/(publiek)/privacy/page": "/privacy",
