@@ -30,5 +30,5 @@ lastiger. Samen met de andere koepels lobbyen we bij de TU Delft voor betere
 compensatie, zoals collegegeldvrij besturen en bestuursbeurzen.
 
 ## Eerder opvolging, beter inwerken
-De werving voor het 63e bestuur begint rond november. De overdracht is geen
+De werving voor het 63e bestuur begint in [WERVING]. De overdracht is geen
 moment maar een periode waarin het nieuwe bestuur meeloopt.

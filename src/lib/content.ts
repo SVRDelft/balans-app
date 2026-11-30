@@ -25,6 +25,8 @@ export interface Bestuurslid {
 }
 
 export interface Bestuur {
+  /** Wanneer de werving voor het volgende bestuur begint, bijvoorbeeld "december". */
+  wervingStart?: string;
   nummer: number;
   startdatum: string;
   /** Aantal StOF-bestuursmaanden dat het bestuur samen krijgt. */

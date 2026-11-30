@@ -1,3 +1,6 @@
+import { existsSync } from "node:fs";
+import path from "node:path";
+
 import Link from "next/link";
 
 import {
@@ -22,6 +25,9 @@ import { Verenigingenlijst } from "./verenigingenlijst";
 
 // De onderdelen van de publieke site. Elk onderdeel leest zelf zijn tekst uit
 // content/, zodat de voorpagina en de losse pagina's ze vrij kunnen combineren.
+
+/** "het dagelijks bestuur", maar "de voorzitter van het dagelijks bestuur". */
+const lidwoord = (wie: string) => (/^dagelijks bestuur/i.test(wie) ? "het" : "de");
 
 export function WatWeDoen({ kop = "Wat we doen" }: { kop?: string }) {
   const watWeDoen = leesTekst("home").secties.find((sectie) => sectie.kop === "Wat we doen");
@@ -126,7 +132,8 @@ export function AanTafel() {
                   {overleg.hoeVaak}
                   {overleg.extra ? ` · ${overleg.extra}` : ""}. Over{" "}
                   {overleg.waarover.charAt(0).toLowerCase() + overleg.waarover.slice(1)}.
-                  Voorgezeten door de {overleg.voorzitter.toLowerCase()}.
+                  Voorgezeten door {lidwoord(overleg.voorzitter)}{" "}
+                  {overleg.voorzitter.toLowerCase()}.
                 </p>
               </div>
             </article>
@@ -528,12 +535,23 @@ export function OudBesturen() {
 
 /** Het beleid van het huidige bestuur, uit content/beleid.md. */
 export function Beleid() {
-  const tekst = leesTekst("beleid");
+  const bestuur = leesBestuur();
+  const tekst = leesTekst("beleid", { WERVING: bestuur.wervingStart ?? "[IN TE VULLEN: maand]" });
+  // public/docs/beleidsplan-62.pdf: alleen een link als het bestand er staat.
+  const plan = `docs/beleidsplan-${bestuur.nummer}.pdf`;
+  const heeftPlan = existsSync(path.join(process.cwd(), "public", plan));
   return (
     <section className="vlak donker" id="beleid">
       <div className="binnen">
         <h2>{tekst.titel}</h2>
         <Blokken blokken={tekst.blokken} />
+        {heeftPlan ? (
+          <p>
+            <a href={`/${plan}`} target="_blank" rel="noopener">
+              Lees het hele beleidsplan van het {bestuur.nummer}e bestuur (pdf)
+            </a>
+          </p>
+        ) : null}
         <div className="pijlers beleidspunten">
           {tekst.secties.map((sectie) => (
             <div key={sectie.kop}>

@@ -418,3 +418,55 @@ worden bijgewerkt.
 De SVR plant de borrels in; per editie organiseren een paar verenigingen er één.
 Daarom heet de sectie nu "Waar je ons tegenkomt" en niet meer "Wat we
 organiseren": die kop klopt ook voor de Dodenherdenking en Dé DDB.
+
+## Verbeterronde november 2026
+
+### Te bevestigen: notulen binnen vijf werkdagen, of drie dagen?
+
+Op `/bestuur` staat bij "Transparant over wat de SVR doet": "Notulen van elke
+vergadering gaan binnen vijf werkdagen naar alle verenigingen." Dat komt uit het
+conceptbeleid van DB 62. Niet aangepast; bevestig of het vijf werkdagen of drie
+dagen is, en pas zo nodig `content/beleid.md` aan.
+
+### Een vergadering duurt in de agenda-feed twee uur
+
+Er staat nergens een eindtijd vast. De feed (`/agenda/<sleutel>` en
+`/portaal/agenda`) zet daarom elke vergadering op twee uur vanaf de begintijd
+(`VERGADERDUUR_MINUTEN` in `src/lib/portaal/agenda.ts`). In de agenda staan
+alleen datum, tijd, overleg, ontvangende vereniging en locatie: geen stukken,
+geen bedragen.
+
+### "Lijst Bèta" en de relatie "Bèta" zijn dezelfde
+
+Het automatisch koppelen van facturen aan een portaallogin gebeurt alleen bij een
+exacte naam: de korte, gewone of officiële naam uit `content/verenigingen.json`.
+Voor de informanten geldt "Lijst Bèta" = "Bèta" en "ORAS" = "ORAS"
+(`informantSleutel` in `src/lib/verenigingen.ts`). Een koppeling die het bestuur
+zelf kiest, ook "Geen facturen", wordt nooit door de automatische overschreven.
+
+### De weergavenaam komt uit content, de database blijft zoals hij is
+
+Een relatie heet in de administratie soms "CH", "VSV" of "i.d". In lijsten en
+keuzemenu's toont de app de naam uit `content/verenigingen.json`; de relatie zelf
+(en dus de naam op verstuurde facturen) blijft ongemoeid. Op `/beheer/relaties`
+staat de naam zoals die in de administratie staat, want daar pas je hem aan.
+
+### Doorbelasten op een kostenpost is vaak bedoeld
+
+Een factuurregel op een kostenpost verlaagt die kosten (doorbelasting, bijvoorbeeld
+bij omgeslagen evenementen). De factuurpagina biedt daarom alleen aan de regels
+naar een opbrengstpost te verplaatsen als de kostenpost daardoor onder nul staat.
+De app verplaatst nooit iets uit zichzelf.
+
+### "Nog niet beschikbaar" alleen binnen 14 dagen
+
+Een vergadering zonder stukken toont die tekst alleen als hij binnen veertien
+dagen valt (en niet afgelast is). Daarbuiten staat er niets.
+
+### De werving begint in december
+
+Eén waarde, `wervingStart` in `content/bestuur.json`, wordt gebruikt op
+`/bestuur-worden` en in het beleidspunt op `/bestuur`. Het verborgen blok voor
+"wat het oplevert" en ervaringen van oud-bestuurders staat in
+`content/bestuur-worden-extra.md`; zolang daar alleen een notitie staat, toont de
+site niets.
