@@ -1,7 +1,7 @@
 var R=require("../../../chunks/ssr/[turbopack]_runtime.js")("server/app/beheer/sparen/page.js")
 R.c("server/chunks/ssr/[root-of-the-server]__1fd-b7h._.js")
 R.c("server/chunks/ssr/src_lib_1k-pvu8._.js")
-R.c("server/chunks/ssr/src_1h9u42c._.js")
+R.c("server/chunks/ssr/src_0xiv1sl._.js")
 R.c("server/chunks/ssr/node_modules_next_dist_1n3w9lb._.js")
 R.c("server/chunks/ssr/[root-of-the-server]__0uzklg4._.js")
 R.c("server/chunks/ssr/[root-of-the-server]__038l5oq._.js")
