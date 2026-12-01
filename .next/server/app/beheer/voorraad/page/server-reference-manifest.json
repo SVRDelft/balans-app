@@ -1,6 +1,6 @@
 {
   "node": {
-    "002183f605f81762d30df8a157a8c79120c69ba050": {
+    "00a6e34f01b8b813262b880fefc9d18b3cf55ab618": {
       "workers": {
         "app/beheer/voorraad/page": {
           "moduleId": 30769,
@@ -11,7 +11,7 @@
       "exportedName": "uitloggen",
       "filename": "src/app/inloggen/acties.ts"
     },
-    "6058dde05b0fef3306076a74544e70abe54bc3b41e": {
+    "6043b659128805a165836f75ba1d43f6baaea7c721": {
       "workers": {
         "app/beheer/voorraad/page": {
           "moduleId": 30769,
@@ -22,7 +22,7 @@
       "exportedName": "inloggen",
       "filename": "src/app/inloggen/acties.ts"
     },
-    "60895b7accb5b20f477ec937a7586083a4b4ed376e": {
+    "6069d76465143a2fd09bae14913a5fde830bcc3883": {
       "workers": {
         "app/beheer/voorraad/page": {
           "moduleId": 30769,
@@ -33,7 +33,7 @@
       "exportedName": "inloggenAlsVereniging",
       "filename": "src/app/inloggen/acties.ts"
     },
-    "40d4785ac024ed5b929963df4c476b7c4c65522410": {
+    "40a4166dc055fb76ff938c11ded2fc94e9e83bb0a1": {
       "workers": {
         "app/beheer/voorraad/page": {
           "moduleId": 30769,
@@ -44,7 +44,7 @@
       "exportedName": "kiesBoekjaar",
       "filename": "src/app/beheer/acties.ts"
     },
-    "60d62b50917b77158217a9019042441424362942b7": {
+    "60e27bfdb0d3fc9981252372257ef32b5c5a2f7be8": {
       "workers": {
         "app/beheer/voorraad/page": {
           "moduleId": 30769,
@@ -55,7 +55,7 @@
       "exportedName": "bewaarVoorraad",
       "filename": "src/app/beheer/voorraad/acties.ts"
     },
-    "007c001effc67bfe77aaff8eeae4233fa85222c136": {
+    "00d8fdc0e3d6a249d79e9503a5dd980f6b3410898d": {
       "workers": {
         "app/beheer/voorraad/page": {
           "moduleId": 30769,
@@ -66,7 +66,7 @@
       "exportedName": "neemVoorraadOver",
       "filename": "src/app/beheer/voorraad/acties.ts"
     },
-    "60b6f85ae07bf1564db72e921cacc1341f1da1ba3c": {
+    "60aacf5effcd14e701a58b3c962eb9dbbf4f12bf80": {
       "workers": {
         "app/beheer/voorraad/page": {
           "moduleId": 30769,
@@ -77,7 +77,7 @@
       "exportedName": "verwijderVoorraad",
       "filename": "src/app/beheer/voorraad/acties.ts"
     },
-    "6095a279179e0d40a5027232bb9bcf72c6e13ed3a9": {
+    "60a79d1d06ab76426f7087afe4e728be4a8969a2cd": {
       "workers": {
         "app/beheer/voorraad/page": {
           "moduleId": 30769,

@@ -1,0 +1,49 @@
+{
+  "node": {
+    "00a6e34f01b8b813262b880fefc9d18b3cf55ab618": {
+      "workers": {
+        "app/kennisbank/documenten/nieuw/page": {
+          "moduleId": 55603,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "uitloggen",
+      "filename": "src/app/inloggen/acties.ts"
+    },
+    "6043b659128805a165836f75ba1d43f6baaea7c721": {
+      "workers": {
+        "app/kennisbank/documenten/nieuw/page": {
+          "moduleId": 55603,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "inloggen",
+      "filename": "src/app/inloggen/acties.ts"
+    },
+    "6069d76465143a2fd09bae14913a5fde830bcc3883": {
+      "workers": {
+        "app/kennisbank/documenten/nieuw/page": {
+          "moduleId": 55603,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "inloggenAlsVereniging",
+      "filename": "src/app/inloggen/acties.ts"
+    },
+    "6013921cb6e506b74f5e73780af50c63c3e565197a": {
+      "workers": {
+        "app/kennisbank/documenten/nieuw/page": {
+          "moduleId": 55603,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "bewaarDocument",
+      "filename": "src/app/kennisbank/acties.ts"
+    }
+  },
+  "edge": {}
+}

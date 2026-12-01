@@ -1,4 +1,4 @@
-:HL["/_next/static/chunks/308usijdboe-i.css","style"]
+:HL["/_next/static/chunks/2oieewruablfm.css","style"]
 :HL["/_next/static/chunks/3vcm8prqtx48d.css","style"]
 :HL["/img/logo.svg","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"(publiek)","param":null,"prefetchHints":4192,"slots":{"children":{"name":"bestuur","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"o2V7hYeR4BfdKfo5T-gN8"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"(publiek)","param":null,"prefetchHints":4192,"slots":{"children":{"name":"bestuur","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"I0XcoxZqDVF5xKfi3W-Rt"}

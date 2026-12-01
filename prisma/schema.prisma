@@ -852,3 +852,77 @@ model Portaalbestand {
   @@index([vergaderingId])
   @@index([soort, geuploadOp])
 }
+
+// ---------------------------------------------------------------------------
+// Kennisbank: overdracht en inwerken, alleen voor het bestuur
+// ---------------------------------------------------------------------------
+//
+// De inhoud staat in de database en niet in git: de repository is openbaar en
+// deze teksten zijn dat niet. Alles is te bewerken op /kennisbank.
+
+/// Een leesbaar stuk: een hoofdstuk van de overdracht of een archiefstuk.
+model Kennisdocument {
+  id       String @id @default(cuid())
+  /// Staat in het adres en in verwijzingen; verandert niet als de titel wijzigt.
+  slug     String @unique
+  titel    String
+  /// Kopje waaronder het in de lijst staat, bijvoorbeeld "Overdracht DB 62".
+  groep    String
+  volgorde Int    @default(0)
+  /// Waar de tekst vandaan komt, in gewone taal.
+  bron     String @default("")
+  /// Vanaf wanneer de inhoud geldt, bijvoorbeeld "28 nov 2026".
+  stand    String @default("")
+  inhoud   String @db.LongText
+
+  /// Telt op bij elke wijziging; zo merkt de app dat iemand anders je voor was.
+  versie         Int      @default(1)
+  aangemaaktOp   DateTime @default(now())
+  bijgewerktOp   DateTime @updatedAt
+  bijgewerktDoor String   @default("")
+
+  @@index([groep, volgorde])
+}
+
+/// Een kaartje: persoon, portefeuille, jaarmoment, overleg, traditie of account.
+/// Welke velden een soort heeft staat in src/lib/kennisbank/soorten.ts.
+model Kennisitem {
+  id       String @id @default(cuid())
+  soort    String
+  titel    String
+  volgorde Int    @default(0)
+  /// JSON met de velden van deze soort.
+  velden   String @db.LongText
+
+  /// Verwijzing naar het document en het kopje waar dit in staat.
+  documentSlug String?
+  kop          String  @default("")
+  /// Bron in gewone taal, als er geen document bij hoort.
+  bron         String  @default("")
+  stand        String  @default("")
+
+  versie         Int      @default(1)
+  aangemaaktOp   DateTime @default(now())
+  bijgewerktOp   DateTime @updatedAt
+  bijgewerktDoor String   @default("")
+
+  @@index([soort, volgorde])
+}
+
+/// Hoe iets eruitzag vóór een wijziging of verwijdering, om terug te zetten.
+model Kennisversie {
+  id         String   @id @default(cuid())
+  /// 'document' | 'item'
+  doel       String
+  doelId     String
+  titel      String
+  /// JSON met de hele vorige toestand.
+  gegevens   String   @db.LongText
+  /// 'gewijzigd' | 'verwijderd' | 'teruggezet'
+  reden      String
+  vervangenOp   DateTime @default(now())
+  vervangenDoor String
+
+  @@index([doel, doelId])
+  @@index([vervangenOp])
+}

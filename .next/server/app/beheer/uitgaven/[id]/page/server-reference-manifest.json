@@ -1,6 +1,6 @@
 {
   "node": {
-    "002183f605f81762d30df8a157a8c79120c69ba050": {
+    "00a6e34f01b8b813262b880fefc9d18b3cf55ab618": {
       "workers": {
         "app/beheer/uitgaven/[id]/page": {
           "moduleId": 83289,
@@ -11,7 +11,7 @@
       "exportedName": "uitloggen",
       "filename": "src/app/inloggen/acties.ts"
     },
-    "6058dde05b0fef3306076a74544e70abe54bc3b41e": {
+    "6043b659128805a165836f75ba1d43f6baaea7c721": {
       "workers": {
         "app/beheer/uitgaven/[id]/page": {
           "moduleId": 83289,
@@ -22,7 +22,7 @@
       "exportedName": "inloggen",
       "filename": "src/app/inloggen/acties.ts"
     },
-    "60895b7accb5b20f477ec937a7586083a4b4ed376e": {
+    "6069d76465143a2fd09bae14913a5fde830bcc3883": {
       "workers": {
         "app/beheer/uitgaven/[id]/page": {
           "moduleId": 83289,
@@ -33,7 +33,7 @@
       "exportedName": "inloggenAlsVereniging",
       "filename": "src/app/inloggen/acties.ts"
     },
-    "40d4785ac024ed5b929963df4c476b7c4c65522410": {
+    "40a4166dc055fb76ff938c11ded2fc94e9e83bb0a1": {
       "workers": {
         "app/beheer/uitgaven/[id]/page": {
           "moduleId": 83289,
@@ -44,7 +44,7 @@
       "exportedName": "kiesBoekjaar",
       "filename": "src/app/beheer/acties.ts"
     },
-    "606e8deb2cf75c7870793856bd0caaf7ea2ea4b969": {
+    "60002549f0280b936b8881d67b3add7a81b9a039c8": {
       "workers": {
         "app/beheer/uitgaven/[id]/page": {
           "moduleId": 83289,
@@ -52,21 +52,10 @@
           "codeHash": null
         }
       },
-      "exportedName": "bewaarUitgave",
+      "exportedName": "zetBetaald",
       "filename": "src/app/beheer/uitgaven/acties.ts"
     },
-    "607481d906adece6191ac174a732a0eeb8ed838adc": {
-      "workers": {
-        "app/beheer/uitgaven/[id]/page": {
-          "moduleId": 83289,
-          "async": false,
-          "codeHash": null
-        }
-      },
-      "exportedName": "zetBedragDefinitief",
-      "filename": "src/app/beheer/uitgaven/acties.ts"
-    },
-    "60a1788034638a4c6dcc8ef23be972de15dc97c83e": {
+    "600d57dd313dbdec32467e733c4c06a634186b277a": {
       "workers": {
         "app/beheer/uitgaven/[id]/page": {
           "moduleId": 83289,
@@ -77,7 +66,7 @@
       "exportedName": "verwijderUitgave",
       "filename": "src/app/beheer/uitgaven/acties.ts"
     },
-    "60cfc5a987c6656daaa3c2968ddb379f47198974af": {
+    "601c5323fbbd7ec934de29dfd500305250379bd46f": {
       "workers": {
         "app/beheer/uitgaven/[id]/page": {
           "moduleId": 83289,
@@ -85,7 +74,18 @@
           "codeHash": null
         }
       },
-      "exportedName": "zetBetaald",
+      "exportedName": "bewaarUitgave",
+      "filename": "src/app/beheer/uitgaven/acties.ts"
+    },
+    "60442fd606a9453fc86cc10cd3c6c3e0468299630c": {
+      "workers": {
+        "app/beheer/uitgaven/[id]/page": {
+          "moduleId": 83289,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "zetBedragDefinitief",
       "filename": "src/app/beheer/uitgaven/acties.ts"
     }
   },

@@ -133,6 +133,47 @@
         "nxtPsleutel": "nxtPsleutel"
       },
       "namedRegex": "^/delen/(?<nxtPsleutel>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/kennisbank/documenten/[slug]",
+      "regex": "^/kennisbank/documenten/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPslug": "nxtPslug"
+      },
+      "namedRegex": "^/kennisbank/documenten/(?<nxtPslug>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/kennisbank/documenten/[slug]/bewerken",
+      "regex": "^/kennisbank/documenten/([^/]+?)/bewerken(?:/)?$",
+      "routeKeys": {
+        "nxtPslug": "nxtPslug"
+      },
+      "namedRegex": "^/kennisbank/documenten/(?<nxtPslug>[^/]+?)/bewerken(?:/)?$"
+    },
+    {
+      "page": "/kennisbank/[soort]",
+      "regex": "^/kennisbank/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPsoort": "nxtPsoort"
+      },
+      "namedRegex": "^/kennisbank/(?<nxtPsoort>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/kennisbank/[soort]/nieuw",
+      "regex": "^/kennisbank/([^/]+?)/nieuw(?:/)?$",
+      "routeKeys": {
+        "nxtPsoort": "nxtPsoort"
+      },
+      "namedRegex": "^/kennisbank/(?<nxtPsoort>[^/]+?)/nieuw(?:/)?$"
+    },
+    {
+      "page": "/kennisbank/[soort]/[id]",
+      "regex": "^/kennisbank/([^/]+?)/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPsoort": "nxtPsoort",
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/kennisbank/(?<nxtPsoort>[^/]+?)/(?<nxtPid>[^/]+?)(?:/)?$"
     }
   ],
   "staticRoutes": [
@@ -177,6 +218,18 @@
       "regex": "^/api/facturen/bundel(?:/)?$",
       "routeKeys": {},
       "namedRegex": "^/api/facturen/bundel(?:/)?$"
+    },
+    {
+      "page": "/api/kennisbank/export",
+      "regex": "^/api/kennisbank/export(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/kennisbank/export(?:/)?$"
+    },
+    {
+      "page": "/api/kennisbank/zoeken",
+      "regex": "^/api/kennisbank/zoeken(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/kennisbank/zoeken(?:/)?$"
     },
     {
       "page": "/api/logo",
@@ -299,6 +352,12 @@
       "namedRegex": "^/beheer/instellingen(?:/)?$"
     },
     {
+      "page": "/beheer/kennisbank",
+      "regex": "^/beheer/kennisbank(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/beheer/kennisbank(?:/)?$"
+    },
+    {
       "page": "/beheer/overdracht",
       "regex": "^/beheer/overdracht(?:/)?$",
       "routeKeys": {},
@@ -399,6 +458,30 @@
       "regex": "^/inloggen(?:/)?$",
       "routeKeys": {},
       "namedRegex": "^/inloggen(?:/)?$"
+    },
+    {
+      "page": "/kennisbank",
+      "regex": "^/kennisbank(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/kennisbank(?:/)?$"
+    },
+    {
+      "page": "/kennisbank/documenten",
+      "regex": "^/kennisbank/documenten(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/kennisbank/documenten(?:/)?$"
+    },
+    {
+      "page": "/kennisbank/documenten/nieuw",
+      "regex": "^/kennisbank/documenten/nieuw(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/kennisbank/documenten/nieuw(?:/)?$"
+    },
+    {
+      "page": "/kennisbank/geschiedenis",
+      "regex": "^/kennisbank/geschiedenis(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/kennisbank/geschiedenis(?:/)?$"
     },
     {
       "page": "/portaal",
