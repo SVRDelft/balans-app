@@ -470,3 +470,28 @@ Eén waarde, `wervingStart` in `content/bestuur.json`, wordt gebruikt op
 "wat het oplevert" en ervaringen van oud-bestuurders staat in
 `content/bestuur-worden-extra.md`; zolang daar alleen een notitie staat, toont de
 site niets.
+
+## Kennisbank, december 2026
+
+### De inhoud staat in de database, niet in `content/kennisbank/`
+
+De opdracht ging uit van een privérepository. Deze repository (en de branch
+`deploy`) is openbaar; namen, bankprocedures en interne stukken kunnen daar niet
+in. Alles is daarom op de site zelf te bewerken. Het script `kennisbank:build` uit
+de opdracht is daardoor niet nodig: zoeken leest de database.
+
+### `/kennisbank` in plaats van `/beheer/kennisbank`
+
+Een eigen deel van de site met een eigen menu, met dezelfde controle op het
+bestuur. `/beheer/kennisbank` stuurt door.
+
+### Wat bewust ontbreekt
+
+Mobiele nummers in de archiefstukken zijn weggehaald. De deelnemerslijsten van
+het Delftsch Overleg uit 2015-2017 zijn geen personenkaartjes. Een bloemist en
+een notaris worden in de opdracht genoemd, maar staan niet in de bron.
+
+### Een titel is de sleutel bij inlezen
+
+Inlezen voegt alleen toe: een document met hetzelfde adres, of een kaartje met
+dezelfde soort en titel, blijft zoals het is.

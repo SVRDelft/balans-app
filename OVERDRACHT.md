@@ -191,6 +191,31 @@ zelf geen mail.
 
 ---
 
+## 5c. De kennisbank
+
+Op **/kennisbank** (menu *Kennisbank* in de administratie) staat de overdracht:
+personen, portefeuilles, jaarkalender, overleggen, tradities, accounts en alle
+documenten, met één zoekbalk eroverheen. Het is een eigen deel van de site, maar
+met dezelfde login als `/beheer`: alleen het bestuur komt erin.
+
+- **Iets aanpassen**: het potlood op een kaartje, of *Bewerken* bij een document.
+  *Toevoegen* staat rechtsboven. Je hebt er geen GitHub voor nodig.
+- **Vergissing**: *Beheer › Geschiedenis* bewaart van elke wijziging en
+  verwijdering de vorige versie; *Terugzetten* haalt hem terug.
+- **Tegelijk bewerken**: wie als tweede opslaat, krijgt een melding en
+  overschrijft de ander niet.
+- **Nooit wachtwoorden, pincodes, IBAN's of BSN's.** De app weigert wat daarop
+  lijkt, maar dat is een vangnet. Die horen in de wachtwoordkluis.
+- **Elk jaar na de wissels**: vervang de personen van de SV-besturen (onderwerp
+  "SV-besturen …") en werk de stand bij.
+
+De inhoud staat in de database, niet in GitHub: **de repository is openbaar**. Zet
+het importbestand of de teksten dus ook nooit in de repository. De volledige
+back-up bij *Overdracht* neemt de kennisbank mee; los downloaden en inlezen kan
+bij *Beheer* in de kennisbank.
+
+---
+
 ## 6. Wie je waarvoor hebt
 
 | Onderwerp | Bij wie |

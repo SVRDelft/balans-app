@@ -31,7 +31,11 @@ const isPoort = (pad: string, inhoud: string) => {
 };
 
 describe("elke ingang van de administratie controleert de rol", () => {
-  const paden = bestanden(path.join("src", "app", "beheer"));
+  const paden = [
+    ...bestanden(path.join("src", "app", "beheer")),
+    // De kennisbank is een eigen deel van de site, met dezelfde deur.
+    ...bestanden(path.join("src", "app", "kennisbank")),
+  ];
 
   it("vindt alle schermen en acties", () => {
     expect(paden.length).toBeGreaterThan(30);
@@ -91,9 +95,9 @@ describe("elke ingang van de administratie controleert de rol", () => {
     expect(route).toMatch(/status !== "concept"/);
   });
 
-  it("houdt /beheer, /portaal, /wachtwoord en /api achter het slot", () => {
+  it("houdt /beheer, /kennisbank, /portaal, /wachtwoord en /api achter het slot", () => {
     const proxy = lees(path.join("src", "proxy.ts"));
-    for (const pad of ["/beheer", "/portaal", "/api", "/wachtwoord"]) {
+    for (const pad of ["/beheer", "/kennisbank", "/portaal", "/api", "/wachtwoord"]) {
       expect(proxy).toContain(`"${pad}"`);
     }
   });

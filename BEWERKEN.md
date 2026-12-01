@@ -181,3 +181,9 @@ verandert er nog niets aan wat bezoekers zien.
 Dat kan niet blijvend: elke wijziging staat in de geschiedenis van GitHub. Open
 het bestand, klik op **History**, kies de vorige versie en herstel die. Vraag
 het anders aan de penningmeester of de secretaris.
+
+## De kennisbank
+
+Die bewerk je niet via GitHub maar op de site zelf: `/kennisbank`. De inhoud staat
+in de database, want deze repository is openbaar. Een nieuw veld of een nieuwe
+soort kaartje maak je in `src/lib/kennisbank/soorten.ts`.

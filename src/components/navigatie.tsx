@@ -6,6 +6,7 @@ import { usePathname } from "next/navigation";
 import {
   ArrowLeftRight,
   Banknote,
+  BookOpen,
   Building2,
   CalendarDays,
   ClipboardList,
@@ -61,6 +62,13 @@ const GROEPEN: { titel: string; items: NavItem[] }[] = [
       { href: "/beheer/verenigingen", label: "Per vereniging", icoon: Building2 },
       { href: "/beheer/relaties", label: "Relaties", icoon: Users },
       { href: "/beheer/begroting", label: "Begroting", icoon: Target },
+    ],
+  },
+  {
+    titel: "Overdracht",
+    items: [
+      // Een eigen deel van de site, buiten de administratie.
+      { href: "/kennisbank", label: "Kennisbank", icoon: BookOpen },
     ],
   },
   {

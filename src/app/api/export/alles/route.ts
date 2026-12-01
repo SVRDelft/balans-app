@@ -29,6 +29,7 @@ export async function GET() {
     betalingen, uitgaven, evenementen, deelnemers, omslagrondes, omslagrondeDeelnemers,
     banksaldi, bankimports, bankmutaties, voorraadposten, rekeningposten, spaarmutaties, auditlog, gebruikers,
     mededelingen, vergaderingen, portaalbestanden, bijlagen,
+    kennisdocumenten, kennisitems, kennisversies,
   ] = await Promise.all([
     db.instellingen.findMany(),
     db.boekjaar.findMany(),
@@ -60,6 +61,9 @@ export async function GET() {
     db.vergadering.findMany(),
     db.portaalbestand.findMany(),
     db.bijlage.findMany(),
+    db.kennisdocument.findMany(),
+    db.kennisitem.findMany(),
+    db.kennisversie.findMany(),
   ]);
 
   const nu = new Date();
@@ -96,7 +100,7 @@ export async function GET() {
     betalingen, uitgaven, bijlagen: bijlagenZonderData, evenementen, deelnemers,
     omslagrondes, omslagrondeDeelnemers, banksaldi, bankimports, bankmutaties,
     voorraadposten, rekeningposten, spaarmutaties, gebruikers, mededelingen,
-    vergaderingen, portaalbestanden, auditlog,
+    vergaderingen, portaalbestanden, kennisdocumenten, kennisitems, kennisversies, auditlog,
   };
 
   bestanden.unshift({
