@@ -1,6 +1,6 @@
 {
   "node": {
-    "00a6e34f01b8b813262b880fefc9d18b3cf55ab618": {
+    "00b130065e4a93669a93daa814a50e8b23459c71dc": {
       "workers": {
         "app/beheer/portaal/page": {
           "moduleId": 7443,
@@ -11,7 +11,7 @@
       "exportedName": "uitloggen",
       "filename": "src/app/inloggen/acties.ts"
     },
-    "6043b659128805a165836f75ba1d43f6baaea7c721": {
+    "60a38f50f73359bf458453c2838522084ffd2a9614": {
       "workers": {
         "app/beheer/portaal/page": {
           "moduleId": 7443,
@@ -22,7 +22,7 @@
       "exportedName": "inloggen",
       "filename": "src/app/inloggen/acties.ts"
     },
-    "6069d76465143a2fd09bae14913a5fde830bcc3883": {
+    "60b74dce5ee402866f51a6c47bf4173ec32ccc0466": {
       "workers": {
         "app/beheer/portaal/page": {
           "moduleId": 7443,
@@ -33,7 +33,7 @@
       "exportedName": "inloggenAlsVereniging",
       "filename": "src/app/inloggen/acties.ts"
     },
-    "40a4166dc055fb76ff938c11ded2fc94e9e83bb0a1": {
+    "407e77c8340b9e1a7e87825241a2ff7dd849b293e7": {
       "workers": {
         "app/beheer/portaal/page": {
           "moduleId": 7443,
@@ -44,7 +44,7 @@
       "exportedName": "kiesBoekjaar",
       "filename": "src/app/beheer/acties.ts"
     },
-    "406b27871339fec106088e3cf574960d264cf7a504": {
+    "402a6b4363eeb17ac04850d6db719311b00781a0a9": {
       "workers": {
         "app/beheer/portaal/page": {
           "moduleId": 7443,
@@ -55,7 +55,7 @@
       "exportedName": "haalDeellink",
       "filename": "src/app/portaal/acties.ts"
     },
-    "602296c280517d8a71b2a5f5015c8c7bea15385aea": {
+    "608de02d5f51d89aed4a649b0fe726e24fa7b32d98": {
       "workers": {
         "app/beheer/portaal/page": {
           "moduleId": 7443,
@@ -66,7 +66,7 @@
       "exportedName": "bewaarMededeling",
       "filename": "src/app/beheer/portaal/acties.ts"
     },
-    "609f4389188580d57a0b1bc7aa6b97ea9ed3da7418": {
+    "60c00150985f4f959668175f09d1e2544db96a9017": {
       "workers": {
         "app/beheer/portaal/page": {
           "moduleId": 7443,
@@ -77,7 +77,7 @@
       "exportedName": "bewaarVergadering",
       "filename": "src/app/beheer/portaal/acties.ts"
     },
-    "60314cf6af215a3ca724ced89a3ac0c97cf4c60d90": {
+    "603f876759f5e5b23007c30ea83a11787658d7fbd5": {
       "workers": {
         "app/beheer/portaal/page": {
           "moduleId": 7443,
@@ -88,29 +88,7 @@
       "exportedName": "uploadBestand",
       "filename": "src/app/beheer/portaal/acties.ts"
     },
-    "6006990d766d46dc04aa01653380b55baade5064cb": {
-      "workers": {
-        "app/beheer/portaal/page": {
-          "moduleId": 7443,
-          "async": false,
-          "codeHash": null
-        }
-      },
-      "exportedName": "verwijderVergadering",
-      "filename": "src/app/beheer/portaal/acties.ts"
-    },
-    "608583b995a789e792eb48641edccdded733c4a751": {
-      "workers": {
-        "app/beheer/portaal/page": {
-          "moduleId": 7443,
-          "async": false,
-          "codeHash": null
-        }
-      },
-      "exportedName": "verwijderMededeling",
-      "filename": "src/app/beheer/portaal/acties.ts"
-    },
-    "60ed89d5b9d5d23a9892107c36dfdfdffd29acfa72": {
+    "6022e4507ecf745e89a19eb251df1f831a08f31589": {
       "workers": {
         "app/beheer/portaal/page": {
           "moduleId": 7443,
@@ -121,7 +99,29 @@
       "exportedName": "verwijderPortaalbestand",
       "filename": "src/app/beheer/portaal/acties.ts"
     },
-    "60f5675244a2c521f0bb0fe7c0ce78b0700dca65e6": {
+    "6049a4d59e5aed2f6740c0b0faeb5cd8d548027c80": {
+      "workers": {
+        "app/beheer/portaal/page": {
+          "moduleId": 7443,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "verwijderVergadering",
+      "filename": "src/app/beheer/portaal/acties.ts"
+    },
+    "6049afd030b74e6a4053cd2ae4a94b758eb2482349": {
+      "workers": {
+        "app/beheer/portaal/page": {
+          "moduleId": 7443,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "verwijderMededeling",
+      "filename": "src/app/beheer/portaal/acties.ts"
+    },
+    "609522ac60af701f148cd1675f058afb56b7044bf1": {
       "workers": {
         "app/beheer/portaal/page": {
           "moduleId": 7443,

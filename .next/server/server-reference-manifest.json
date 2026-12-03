@@ -1,6 +1,6 @@
 {
   "node": {
-    "00a6e34f01b8b813262b880fefc9d18b3cf55ab618": {
+    "00b130065e4a93669a93daa814a50e8b23459c71dc": {
       "workers": {
         "app/beheer/accounts/page": {
           "moduleId": 99773,
@@ -187,48 +187,98 @@
           "async": false,
           "codeHash": null
         },
-        "app/kennisbank/[soort]/[id]/page": {
-          "moduleId": 44359,
+        "app/koople/[soort]/[slug]/bewerken/page": {
+          "moduleId": 57725,
           "async": false,
           "codeHash": null
         },
-        "app/kennisbank/[soort]/nieuw/page": {
-          "moduleId": 3730,
+        "app/koople/[soort]/[slug]/geschiedenis/page": {
+          "moduleId": 67033,
           "async": false,
           "codeHash": null
         },
-        "app/kennisbank/[soort]/page": {
-          "moduleId": 50639,
+        "app/koople/[soort]/[slug]/page": {
+          "moduleId": 38356,
           "async": false,
           "codeHash": null
         },
-        "app/kennisbank/documenten/[slug]/bewerken/page": {
-          "moduleId": 43169,
+        "app/koople/[soort]/nieuw/page": {
+          "moduleId": 21934,
           "async": false,
           "codeHash": null
         },
-        "app/kennisbank/documenten/[slug]/page": {
-          "moduleId": 81762,
+        "app/koople/[soort]/page": {
+          "moduleId": 36168,
           "async": false,
           "codeHash": null
         },
-        "app/kennisbank/documenten/nieuw/page": {
-          "moduleId": 55603,
+        "app/koople/beheer/page": {
+          "moduleId": 85867,
           "async": false,
           "codeHash": null
         },
-        "app/kennisbank/documenten/page": {
-          "moduleId": 53855,
+        "app/koople/categorie/[tag]/page": {
+          "moduleId": 24169,
           "async": false,
           "codeHash": null
         },
-        "app/kennisbank/geschiedenis/page": {
-          "moduleId": 12770,
+        "app/koople/documenten/[slug]/bewerken/page": {
+          "moduleId": 11613,
           "async": false,
           "codeHash": null
         },
-        "app/kennisbank/page": {
-          "moduleId": 33184,
+        "app/koople/documenten/[slug]/geschiedenis/page": {
+          "moduleId": 32920,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/documenten/[slug]/page": {
+          "moduleId": 52036,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/documenten/nieuw/page": {
+          "moduleId": 36662,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/documenten/page": {
+          "moduleId": 67247,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/kluis/[id]/page": {
+          "moduleId": 29532,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/kluis/nieuw/page": {
+          "moduleId": 82829,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/kluis/page": {
+          "moduleId": 15564,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/kluis/wissel/page": {
+          "moduleId": 43892,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/nieuw/page": {
+          "moduleId": 40666,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/page": {
+          "moduleId": 94212,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/wissel/page": {
+          "moduleId": 44711,
           "async": false,
           "codeHash": null
         },
@@ -241,7 +291,7 @@
       "filename": "src/app/inloggen/acties.ts",
       "exportedName": "uitloggen"
     },
-    "6043b659128805a165836f75ba1d43f6baaea7c721": {
+    "60a38f50f73359bf458453c2838522084ffd2a9614": {
       "workers": {
         "app/beheer/accounts/page": {
           "moduleId": 99773,
@@ -433,48 +483,98 @@
           "async": false,
           "codeHash": null
         },
-        "app/kennisbank/[soort]/[id]/page": {
-          "moduleId": 44359,
+        "app/koople/[soort]/[slug]/bewerken/page": {
+          "moduleId": 57725,
           "async": false,
           "codeHash": null
         },
-        "app/kennisbank/[soort]/nieuw/page": {
-          "moduleId": 3730,
+        "app/koople/[soort]/[slug]/geschiedenis/page": {
+          "moduleId": 67033,
           "async": false,
           "codeHash": null
         },
-        "app/kennisbank/[soort]/page": {
-          "moduleId": 50639,
+        "app/koople/[soort]/[slug]/page": {
+          "moduleId": 38356,
           "async": false,
           "codeHash": null
         },
-        "app/kennisbank/documenten/[slug]/bewerken/page": {
-          "moduleId": 43169,
+        "app/koople/[soort]/nieuw/page": {
+          "moduleId": 21934,
           "async": false,
           "codeHash": null
         },
-        "app/kennisbank/documenten/[slug]/page": {
-          "moduleId": 81762,
+        "app/koople/[soort]/page": {
+          "moduleId": 36168,
           "async": false,
           "codeHash": null
         },
-        "app/kennisbank/documenten/nieuw/page": {
-          "moduleId": 55603,
+        "app/koople/beheer/page": {
+          "moduleId": 85867,
           "async": false,
           "codeHash": null
         },
-        "app/kennisbank/documenten/page": {
-          "moduleId": 53855,
+        "app/koople/categorie/[tag]/page": {
+          "moduleId": 24169,
           "async": false,
           "codeHash": null
         },
-        "app/kennisbank/geschiedenis/page": {
-          "moduleId": 12770,
+        "app/koople/documenten/[slug]/bewerken/page": {
+          "moduleId": 11613,
           "async": false,
           "codeHash": null
         },
-        "app/kennisbank/page": {
-          "moduleId": 33184,
+        "app/koople/documenten/[slug]/geschiedenis/page": {
+          "moduleId": 32920,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/documenten/[slug]/page": {
+          "moduleId": 52036,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/documenten/nieuw/page": {
+          "moduleId": 36662,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/documenten/page": {
+          "moduleId": 67247,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/kluis/[id]/page": {
+          "moduleId": 29532,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/kluis/nieuw/page": {
+          "moduleId": 82829,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/kluis/page": {
+          "moduleId": 15564,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/kluis/wissel/page": {
+          "moduleId": 43892,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/nieuw/page": {
+          "moduleId": 40666,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/page": {
+          "moduleId": 94212,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/wissel/page": {
+          "moduleId": 44711,
           "async": false,
           "codeHash": null
         },
@@ -487,7 +587,7 @@
       "filename": "src/app/inloggen/acties.ts",
       "exportedName": "inloggen"
     },
-    "6069d76465143a2fd09bae14913a5fde830bcc3883": {
+    "60b74dce5ee402866f51a6c47bf4173ec32ccc0466": {
       "workers": {
         "app/beheer/accounts/page": {
           "moduleId": 99773,
@@ -679,48 +779,98 @@
           "async": false,
           "codeHash": null
         },
-        "app/kennisbank/[soort]/[id]/page": {
-          "moduleId": 44359,
+        "app/koople/[soort]/[slug]/bewerken/page": {
+          "moduleId": 57725,
           "async": false,
           "codeHash": null
         },
-        "app/kennisbank/[soort]/nieuw/page": {
-          "moduleId": 3730,
+        "app/koople/[soort]/[slug]/geschiedenis/page": {
+          "moduleId": 67033,
           "async": false,
           "codeHash": null
         },
-        "app/kennisbank/[soort]/page": {
-          "moduleId": 50639,
+        "app/koople/[soort]/[slug]/page": {
+          "moduleId": 38356,
           "async": false,
           "codeHash": null
         },
-        "app/kennisbank/documenten/[slug]/bewerken/page": {
-          "moduleId": 43169,
+        "app/koople/[soort]/nieuw/page": {
+          "moduleId": 21934,
           "async": false,
           "codeHash": null
         },
-        "app/kennisbank/documenten/[slug]/page": {
-          "moduleId": 81762,
+        "app/koople/[soort]/page": {
+          "moduleId": 36168,
           "async": false,
           "codeHash": null
         },
-        "app/kennisbank/documenten/nieuw/page": {
-          "moduleId": 55603,
+        "app/koople/beheer/page": {
+          "moduleId": 85867,
           "async": false,
           "codeHash": null
         },
-        "app/kennisbank/documenten/page": {
-          "moduleId": 53855,
+        "app/koople/categorie/[tag]/page": {
+          "moduleId": 24169,
           "async": false,
           "codeHash": null
         },
-        "app/kennisbank/geschiedenis/page": {
-          "moduleId": 12770,
+        "app/koople/documenten/[slug]/bewerken/page": {
+          "moduleId": 11613,
           "async": false,
           "codeHash": null
         },
-        "app/kennisbank/page": {
-          "moduleId": 33184,
+        "app/koople/documenten/[slug]/geschiedenis/page": {
+          "moduleId": 32920,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/documenten/[slug]/page": {
+          "moduleId": 52036,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/documenten/nieuw/page": {
+          "moduleId": 36662,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/documenten/page": {
+          "moduleId": 67247,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/kluis/[id]/page": {
+          "moduleId": 29532,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/kluis/nieuw/page": {
+          "moduleId": 82829,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/kluis/page": {
+          "moduleId": 15564,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/kluis/wissel/page": {
+          "moduleId": 43892,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/nieuw/page": {
+          "moduleId": 40666,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/page": {
+          "moduleId": 94212,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/wissel/page": {
+          "moduleId": 44711,
           "async": false,
           "codeHash": null
         },
@@ -733,7 +883,7 @@
       "filename": "src/app/inloggen/acties.ts",
       "exportedName": "inloggenAlsVereniging"
     },
-    "40a4166dc055fb76ff938c11ded2fc94e9e83bb0a1": {
+    "407e77c8340b9e1a7e87825241a2ff7dd849b293e7": {
       "workers": {
         "app/beheer/accounts/page": {
           "moduleId": 99773,
@@ -924,7 +1074,7 @@
       "filename": "src/app/beheer/acties.ts",
       "exportedName": "kiesBoekjaar"
     },
-    "6061fe0573a2f043c214ca22ac2b39ac92f15efb3e": {
+    "60a22234f584748fe5b8b4b6cc4752862e3e98b820": {
       "workers": {
         "app/beheer/accounts/page": {
           "moduleId": 99773,
@@ -935,7 +1085,7 @@
       "filename": "src/app/beheer/accounts/acties.ts",
       "exportedName": "maakAccount"
     },
-    "602e1790f4f247104bf885c6f557e40d79efd8570e": {
+    "60b636105f4ab166c9d33afe1117fa659a2b993eea": {
       "workers": {
         "app/beheer/accounts/page": {
           "moduleId": 99773,
@@ -946,7 +1096,7 @@
       "filename": "src/app/beheer/accounts/acties.ts",
       "exportedName": "nieuwWachtwoord"
     },
-    "60e8e7b0d1a00ca178bb50a5c4e4a57c5ea0185650": {
+    "60e07a5a252948897588b26c0a246edefd993f091b": {
       "workers": {
         "app/beheer/accounts/page": {
           "moduleId": 99773,
@@ -957,7 +1107,7 @@
       "filename": "src/app/beheer/accounts/acties.ts",
       "exportedName": "zetActief"
     },
-    "60551ebb1bf282f27287bd4dd394b07f5d3bf72ea4": {
+    "60974cc9ddd8cebe25ca36877f9b02cd0a119addf1": {
       "workers": {
         "app/beheer/auditlog/page": {
           "moduleId": 51286,
@@ -968,7 +1118,7 @@
       "filename": "src/app/beheer/auditlog/acties.ts",
       "exportedName": "wisAuditlog"
     },
-    "608ff7256739e719c0fc57474ae0bbc39bf54fdfd7": {
+    "6057e79d19432265bbe8a0c37d32873207b674ee7b": {
       "workers": {
         "app/beheer/bank/page": {
           "moduleId": 11776,
@@ -984,7 +1134,7 @@
       "filename": "src/app/beheer/bank/acties.ts",
       "exportedName": "verwijderBanksaldo"
     },
-    "60a2722353f6699345d1769691214c3772295f4b17": {
+    "60a397151f807e2f925cc19be87a7ebf929fabc93a": {
       "workers": {
         "app/beheer/bank/page": {
           "moduleId": 11776,
@@ -1000,7 +1150,7 @@
       "filename": "src/app/beheer/bank/acties.ts",
       "exportedName": "bewaarBanksaldo"
     },
-    "6071a6278e778fae708694f33d393871594b77c3c1": {
+    "60db1e79ef8f3616bd9e67f5e1d5690ec4b60c304d": {
       "workers": {
         "app/beheer/bank/importeren/[id]/page": {
           "moduleId": 10111,
@@ -1016,40 +1166,7 @@
       "filename": "src/app/beheer/bank/importeren/acties.ts",
       "exportedName": "importeerBankbestand"
     },
-    "600b826d8cbca4a42be3b5bbafcc271597ba8d183f": {
-      "workers": {
-        "app/beheer/bank/importeren/[id]/page": {
-          "moduleId": 10111,
-          "async": false,
-          "codeHash": null
-        }
-      },
-      "filename": "src/app/beheer/bank/importeren/acties.ts",
-      "exportedName": "bevestigBankimport"
-    },
-    "600bf1d833e1f22541e0ef8f3fe1dfb7afc397d8ff": {
-      "workers": {
-        "app/beheer/bank/importeren/[id]/page": {
-          "moduleId": 10111,
-          "async": false,
-          "codeHash": null
-        }
-      },
-      "filename": "src/app/beheer/bank/importeren/acties.ts",
-      "exportedName": "ontkoppelBankmutatie"
-    },
-    "6099df2f0d50f3a09e8a0e27fcdf5e5823b0e61630": {
-      "workers": {
-        "app/beheer/bank/importeren/[id]/page": {
-          "moduleId": 10111,
-          "async": false,
-          "codeHash": null
-        }
-      },
-      "filename": "src/app/beheer/bank/importeren/acties.ts",
-      "exportedName": "verwerkBankmutatie"
-    },
-    "60cd94565357bd30890faddebb07d5f17952628c70": {
+    "601ab23afde7e31968f30adf0d0bee2f4661757629": {
       "workers": {
         "app/beheer/bank/importeren/[id]/page": {
           "moduleId": 10111,
@@ -1060,7 +1177,29 @@
       "filename": "src/app/beheer/bank/importeren/acties.ts",
       "exportedName": "koppelSelectie"
     },
-    "60febbb80aa26e48a84383dcf5b099b4bb96ba845c": {
+    "602d964e2f704a7dc43a43a25086efeae2d902f816": {
+      "workers": {
+        "app/beheer/bank/importeren/[id]/page": {
+          "moduleId": 10111,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "filename": "src/app/beheer/bank/importeren/acties.ts",
+      "exportedName": "bevestigBankimport"
+    },
+    "606063eedd522fbe09f4e35435c91e9f011e065d47": {
+      "workers": {
+        "app/beheer/bank/importeren/[id]/page": {
+          "moduleId": 10111,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "filename": "src/app/beheer/bank/importeren/acties.ts",
+      "exportedName": "ontkoppelBankmutatie"
+    },
+    "608459e5832705895062f4627b325dd649f7b57c7e": {
       "workers": {
         "app/beheer/bank/importeren/[id]/page": {
           "moduleId": 10111,
@@ -1071,7 +1210,18 @@
       "filename": "src/app/beheer/bank/importeren/acties.ts",
       "exportedName": "boekBankregelsSnel"
     },
-    "609223b5c27f2caae54b6008380898b26c4c2c02f2": {
+    "608d4223a8737977a2e8d39f4fba3ebf273f0f17a6": {
+      "workers": {
+        "app/beheer/bank/importeren/[id]/page": {
+          "moduleId": 10111,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "filename": "src/app/beheer/bank/importeren/acties.ts",
+      "exportedName": "verwerkBankmutatie"
+    },
+    "609e415948f62c0a595c107ad5a2522ef8e14cca73": {
       "workers": {
         "app/beheer/begroting/[id]/page": {
           "moduleId": 8107,
@@ -1087,7 +1237,7 @@
       "filename": "src/app/beheer/begroting/acties.ts",
       "exportedName": "bewaarBegrotingspost"
     },
-    "60fec26be40b5879895cf4b83d1e6ba1e13df00fed": {
+    "6048e503d34704685f4abe1e9581069ecd4ca50921": {
       "workers": {
         "app/beheer/begroting/[id]/page": {
           "moduleId": 8107,
@@ -1098,40 +1248,7 @@
       "filename": "src/app/beheer/begroting/acties.ts",
       "exportedName": "verwijderBegrotingspost"
     },
-    "60068909de9c99cb1b97fe3b429f016ceb41238b7d": {
-      "workers": {
-        "app/beheer/boekjaren/page": {
-          "moduleId": 31020,
-          "async": false,
-          "codeHash": null
-        }
-      },
-      "filename": "src/app/beheer/boekjaren/acties.ts",
-      "exportedName": "zetReconstructie"
-    },
-    "60256d107e0c5bc310a48f0b1d62d7280bafe60a1e": {
-      "workers": {
-        "app/beheer/boekjaren/page": {
-          "moduleId": 31020,
-          "async": false,
-          "codeHash": null
-        }
-      },
-      "filename": "src/app/beheer/boekjaren/acties.ts",
-      "exportedName": "wisBoekingen"
-    },
-    "605bb2a3c88750586c1a154055e031e5a00245ca07": {
-      "workers": {
-        "app/beheer/boekjaren/page": {
-          "moduleId": 31020,
-          "async": false,
-          "codeHash": null
-        }
-      },
-      "filename": "src/app/beheer/boekjaren/acties.ts",
-      "exportedName": "activeerBoekjaar"
-    },
-    "6074d50c697f13f9cce765663cb7c61def68f684fe": {
+    "603a0668323800d91adbb19bef50535a61b9270fe2": {
       "workers": {
         "app/beheer/boekjaren/page": {
           "moduleId": 31020,
@@ -1142,7 +1259,40 @@
       "filename": "src/app/beheer/boekjaren/acties.ts",
       "exportedName": "bewaarBoekjaar"
     },
-    "6021d6480271c560050c44088b4ac812ea64fee654": {
+    "60632df100964be9c54cedf591076c41bbddbc3f67": {
+      "workers": {
+        "app/beheer/boekjaren/page": {
+          "moduleId": 31020,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "filename": "src/app/beheer/boekjaren/acties.ts",
+      "exportedName": "activeerBoekjaar"
+    },
+    "606f13064f01bc089c3af6568d3e70cdaf3db1049a": {
+      "workers": {
+        "app/beheer/boekjaren/page": {
+          "moduleId": 31020,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "filename": "src/app/beheer/boekjaren/acties.ts",
+      "exportedName": "wisBoekingen"
+    },
+    "60fe3d60bffd5309921845efa3b275df4f30ff2a28": {
+      "workers": {
+        "app/beheer/boekjaren/page": {
+          "moduleId": 31020,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "filename": "src/app/beheer/boekjaren/acties.ts",
+      "exportedName": "zetReconstructie"
+    },
+    "6023569423e8e6c816c2dd498a57b48ddcd7bb74a3": {
       "workers": {
         "app/beheer/debiteuren/page": {
           "moduleId": 98473,
@@ -1153,7 +1303,7 @@
       "filename": "src/app/beheer/debiteuren/acties.ts",
       "exportedName": "verwijderRekeningpost"
     },
-    "6068b041ee9ca154c87be13352c14b06b1b491b650": {
+    "606531dd15b0ed46c57ca67e912440c3bdad054372": {
       "workers": {
         "app/beheer/debiteuren/page": {
           "moduleId": 98473,
@@ -1164,7 +1314,7 @@
       "filename": "src/app/beheer/debiteuren/acties.ts",
       "exportedName": "bewaarRekeningpost"
     },
-    "600b3e58990c8251e39791a0bad1d9a50c92313e5d": {
+    "60615ef3b48ab498712698203b9d7518ab33fba52d": {
       "workers": {
         "app/beheer/evenementen/[id]/page": {
           "moduleId": 42952,
@@ -1175,7 +1325,7 @@
       "filename": "src/app/beheer/evenementen/acties.ts",
       "exportedName": "verwijderDeelnemer"
     },
-    "602d0acb7365d8e8bcd5602830d02589007ca5a86c": {
+    "60d26efa32eab42ae4389614ead02461dda48557d5": {
       "workers": {
         "app/beheer/evenementen/[id]/page": {
           "moduleId": 42952,
@@ -1186,7 +1336,7 @@
       "filename": "src/app/beheer/evenementen/acties.ts",
       "exportedName": "voegDeelnemerToe"
     },
-    "60424dc77d58a09c181bd4b94e9fe5f105e081b52b": {
+    "6031afb97d92bcffa4fbf5da53d176551d9bdc5f1c": {
       "workers": {
         "app/beheer/evenementen/[id]/page": {
           "moduleId": 42952,
@@ -1197,7 +1347,7 @@
       "filename": "src/app/beheer/evenementen/acties.ts",
       "exportedName": "wijzigDeelnemer"
     },
-    "6048d32bb1fcaf0225da33fa1bc32e644c40175049": {
+    "609d4d41440eacc7e9ff920b654bf3c88561fa3232": {
       "workers": {
         "app/beheer/evenementen/[id]/page": {
           "moduleId": 42952,
@@ -1208,7 +1358,7 @@
       "filename": "src/app/beheer/evenementen/acties.ts",
       "exportedName": "berekenOmslagActie"
     },
-    "60ad5fcc5d0a59ed680ff538f99fff4682662a24d5": {
+    "602d4ea225f081dc56d1fb34fd2f5cf06f09f8f6a4": {
       "workers": {
         "app/beheer/evenementen/[id]/page": {
           "moduleId": 42952,
@@ -1219,7 +1369,7 @@
       "filename": "src/app/beheer/evenementen/acties.ts",
       "exportedName": "boekTenLasteVanSvr"
     },
-    "60ca16f27e2dad98dd7718d6101dcd6abb714e0880": {
+    "609c563ab46c1d2a904793a361013c8412ad689b52": {
       "workers": {
         "app/beheer/evenementen/[id]/page": {
           "moduleId": 42952,
@@ -1230,7 +1380,7 @@
       "filename": "src/app/beheer/evenementen/acties.ts",
       "exportedName": "heropenEvenement"
     },
-    "60c5a8fd200e03ff2fc9c2862ce031452cc9ea06c6": {
+    "60290ad7cbc233a3f6f84fd3ad91d2416abde49d22": {
       "workers": {
         "app/beheer/evenementen/[id]/page": {
           "moduleId": 42952,
@@ -1241,7 +1391,7 @@
       "filename": "src/app/beheer/evenementen/acties.ts",
       "exportedName": "sluitEvenement"
     },
-    "60442fd606a9453fc86cc10cd3c6c3e0468299630c": {
+    "604e43f5a7566033ade217bb69871d6a5eb435a358": {
       "workers": {
         "app/beheer/evenementen/[id]/page": {
           "moduleId": 42952,
@@ -1257,7 +1407,7 @@
       "filename": "src/app/beheer/uitgaven/acties.ts",
       "exportedName": "zetBedragDefinitief"
     },
-    "60e4162475e3fbc0940efca19f6ad47c4c94ed03bc": {
+    "60a7c9a95e2988ec802d6f7ca54dad6e88879100cc": {
       "workers": {
         "app/beheer/evenementen/[id]/bewerken/page": {
           "moduleId": 94942,
@@ -1273,7 +1423,7 @@
       "filename": "src/app/beheer/evenementen/acties.ts",
       "exportedName": "bewaarEvenement"
     },
-    "60edbf4bc0847616cee40b5d004a8d4d41afcf8ff7": {
+    "6017f977bc903c459632509caf0d6f4541f12a97ca": {
       "workers": {
         "app/beheer/facturen/[id]/page": {
           "moduleId": 12724,
@@ -1289,7 +1439,7 @@
       "filename": "src/app/beheer/facturen/acties.ts",
       "exportedName": "verstuurConcepten"
     },
-    "60b88dacce557bf13e7ce0844d87074b2e63703a1b": {
+    "60f076e7efcd904c5d04d3c62dd32144dc32c7e7b9": {
       "workers": {
         "app/beheer/facturen/[id]/page": {
           "moduleId": 12724,
@@ -1305,7 +1455,29 @@
       "filename": "src/app/beheer/facturen/acties.ts",
       "exportedName": "legHerinneringenVast"
     },
-    "6001b1eef1d163386051f824eef86a6d846d701d83": {
+    "60141781ac8c1b2a5cc5159eb8f14c56d7683f8674": {
+      "workers": {
+        "app/beheer/facturen/[id]/page": {
+          "moduleId": 12724,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "filename": "src/app/beheer/facturen/acties.ts",
+      "exportedName": "maakCreditfactuur"
+    },
+    "602eac09f67310dc7bbd5c4de80acda2488f8c6bd7": {
+      "workers": {
+        "app/beheer/facturen/[id]/page": {
+          "moduleId": 12724,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "filename": "src/app/beheer/facturen/acties.ts",
+      "exportedName": "verstuurFactuur"
+    },
+    "60405c3c265b74ca10f711c80ac1b19b7f38bfcce9": {
       "workers": {
         "app/beheer/facturen/[id]/page": {
           "moduleId": 12724,
@@ -1316,18 +1488,7 @@
       "filename": "src/app/beheer/facturen/acties.ts",
       "exportedName": "legHerinneringVast"
     },
-    "6028d57e77aefc446739fbb0c1b6d21893750157ac": {
-      "workers": {
-        "app/beheer/facturen/[id]/page": {
-          "moduleId": 12724,
-          "async": false,
-          "codeHash": null
-        }
-      },
-      "filename": "src/app/beheer/facturen/acties.ts",
-      "exportedName": "zetStatus"
-    },
-    "6033995fb61a04b28147cb7f1250e1cf0782682cfd": {
+    "60611d24f4e9a63d0bf017b7a99f515abda3d30753": {
       "workers": {
         "app/beheer/facturen/[id]/bewerken/page": {
           "moduleId": 10960,
@@ -1348,7 +1509,7 @@
       "filename": "src/app/beheer/facturen/acties.ts",
       "exportedName": "bewaarFactuur"
     },
-    "603b09a11af9e80dfa776502a6345b9094e5976fac": {
+    "6065371023ba1636ee08771b91e0c7fa25385e8254": {
       "workers": {
         "app/beheer/facturen/[id]/page": {
           "moduleId": 12724,
@@ -1357,9 +1518,20 @@
         }
       },
       "filename": "src/app/beheer/facturen/acties.ts",
-      "exportedName": "hangAanOpbrengstpost"
+      "exportedName": "verwijderConcept"
     },
-    "60419ff17d472241fac3bce9e053a2873bdd29c06a": {
+    "60660b4e079d47ac54b56b17df6f91742dae1eab05": {
+      "workers": {
+        "app/beheer/facturen/[id]/page": {
+          "moduleId": 12724,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "filename": "src/app/beheer/facturen/acties.ts",
+      "exportedName": "registreerBetaling"
+    },
+    "607f01d0400fabf8e144ed4efec7571dc1ea221ee3": {
       "workers": {
         "app/beheer/facturen/[id]/page": {
           "moduleId": 12724,
@@ -1370,7 +1542,7 @@
       "filename": "src/app/beheer/facturen/acties.ts",
       "exportedName": "verwijderBetaling"
     },
-    "604da74026fbfc5339b756f39c8f1c85d2c2e5e135": {
+    "60cfe9c5dd700eb6010d9a52e4c3efb9870ce7556e": {
       "workers": {
         "app/beheer/facturen/[id]/page": {
           "moduleId": 12724,
@@ -1379,9 +1551,20 @@
         }
       },
       "filename": "src/app/beheer/facturen/acties.ts",
-      "exportedName": "maakCreditfactuur"
+      "exportedName": "hangAanOpbrengstpost"
     },
-    "6097c0868b601c5ec110f977927e38622571c027fd": {
+    "60cff1f5bb3719dc6fab85f59d8a293dcb8596c92f": {
+      "workers": {
+        "app/beheer/facturen/[id]/page": {
+          "moduleId": 12724,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "filename": "src/app/beheer/facturen/acties.ts",
+      "exportedName": "zetStatus"
+    },
+    "60f3b7664c4d6d6376702a7cd513f7494fca99a7ef": {
       "workers": {
         "app/beheer/facturen/[id]/page": {
           "moduleId": 12724,
@@ -1397,40 +1580,7 @@
       "filename": "src/app/beheer/facturen/acties.ts",
       "exportedName": "genereerJaarfacturen"
     },
-    "60abdf39801f16d8c86168d526df64ad135d1a32db": {
-      "workers": {
-        "app/beheer/facturen/[id]/page": {
-          "moduleId": 12724,
-          "async": false,
-          "codeHash": null
-        }
-      },
-      "filename": "src/app/beheer/facturen/acties.ts",
-      "exportedName": "verwijderConcept"
-    },
-    "60b63b7b31f780e3008db8ed077fe7ae8db28f6075": {
-      "workers": {
-        "app/beheer/facturen/[id]/page": {
-          "moduleId": 12724,
-          "async": false,
-          "codeHash": null
-        }
-      },
-      "filename": "src/app/beheer/facturen/acties.ts",
-      "exportedName": "verstuurFactuur"
-    },
-    "60f01f0972e6e0704e6e572468e149c26b5bf56d2d": {
-      "workers": {
-        "app/beheer/facturen/[id]/page": {
-          "moduleId": 12724,
-          "async": false,
-          "codeHash": null
-        }
-      },
-      "filename": "src/app/beheer/facturen/acties.ts",
-      "exportedName": "registreerBetaling"
-    },
-    "60f4804d4c926836f26d9fc25f2155098d5db75f7c": {
+    "60ba04a58baae8afddbb3d2bafc49a95b5483d2e81": {
       "workers": {
         "app/beheer/instellingen/page": {
           "moduleId": 98611,
@@ -1441,7 +1591,7 @@
       "filename": "src/app/beheer/instellingen/acties.ts",
       "exportedName": "bewaarGoogleAgenda"
     },
-    "0093feec329bc1fc8f00d3da876a55d31420d7c078": {
+    "00f2e019a31fca0e46e901390ec0800f67c1285818": {
       "workers": {
         "app/beheer/instellingen/page": {
           "moduleId": 98611,
@@ -1452,7 +1602,7 @@
       "filename": "src/app/beheer/instellingen/acties.ts",
       "exportedName": "maakAgendaLink"
     },
-    "0058aaa8f86c93cd53a414b18bc01d02ae5c6da0b2": {
+    "00e3a57f288966d984482fbb83ad69760ae1a0dc9d": {
       "workers": {
         "app/beheer/instellingen/page": {
           "moduleId": 98611,
@@ -1463,7 +1613,7 @@
       "filename": "src/app/beheer/instellingen/acties.ts",
       "exportedName": "trekAgendaLinkIn"
     },
-    "60bffd1a13bcd0a64a2a9ff0d3e9d8c4c4d606d9f0": {
+    "604fe2462c9ba559c63aa6c362e363cbcefca87006": {
       "workers": {
         "app/beheer/instellingen/page": {
           "moduleId": 98611,
@@ -1474,7 +1624,7 @@
       "filename": "src/app/beheer/instellingen/acties.ts",
       "exportedName": "bewaarInstellingen"
     },
-    "406b27871339fec106088e3cf574960d264cf7a504": {
+    "402a6b4363eeb17ac04850d6db719311b00781a0a9": {
       "workers": {
         "app/beheer/portaal/page": {
           "moduleId": 7443,
@@ -1490,7 +1640,7 @@
       "filename": "src/app/portaal/acties.ts",
       "exportedName": "haalDeellink"
     },
-    "602296c280517d8a71b2a5f5015c8c7bea15385aea": {
+    "608de02d5f51d89aed4a649b0fe726e24fa7b32d98": {
       "workers": {
         "app/beheer/portaal/page": {
           "moduleId": 7443,
@@ -1501,7 +1651,7 @@
       "filename": "src/app/beheer/portaal/acties.ts",
       "exportedName": "bewaarMededeling"
     },
-    "609f4389188580d57a0b1bc7aa6b97ea9ed3da7418": {
+    "60c00150985f4f959668175f09d1e2544db96a9017": {
       "workers": {
         "app/beheer/portaal/page": {
           "moduleId": 7443,
@@ -1512,7 +1662,7 @@
       "filename": "src/app/beheer/portaal/acties.ts",
       "exportedName": "bewaarVergadering"
     },
-    "60314cf6af215a3ca724ced89a3ac0c97cf4c60d90": {
+    "603f876759f5e5b23007c30ea83a11787658d7fbd5": {
       "workers": {
         "app/beheer/portaal/page": {
           "moduleId": 7443,
@@ -1523,29 +1673,7 @@
       "filename": "src/app/beheer/portaal/acties.ts",
       "exportedName": "uploadBestand"
     },
-    "6006990d766d46dc04aa01653380b55baade5064cb": {
-      "workers": {
-        "app/beheer/portaal/page": {
-          "moduleId": 7443,
-          "async": false,
-          "codeHash": null
-        }
-      },
-      "filename": "src/app/beheer/portaal/acties.ts",
-      "exportedName": "verwijderVergadering"
-    },
-    "608583b995a789e792eb48641edccdded733c4a751": {
-      "workers": {
-        "app/beheer/portaal/page": {
-          "moduleId": 7443,
-          "async": false,
-          "codeHash": null
-        }
-      },
-      "filename": "src/app/beheer/portaal/acties.ts",
-      "exportedName": "verwijderMededeling"
-    },
-    "60ed89d5b9d5d23a9892107c36dfdfdffd29acfa72": {
+    "6022e4507ecf745e89a19eb251df1f831a08f31589": {
       "workers": {
         "app/beheer/portaal/page": {
           "moduleId": 7443,
@@ -1556,7 +1684,29 @@
       "filename": "src/app/beheer/portaal/acties.ts",
       "exportedName": "verwijderPortaalbestand"
     },
-    "60f5675244a2c521f0bb0fe7c0ce78b0700dca65e6": {
+    "6049a4d59e5aed2f6740c0b0faeb5cd8d548027c80": {
+      "workers": {
+        "app/beheer/portaal/page": {
+          "moduleId": 7443,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "filename": "src/app/beheer/portaal/acties.ts",
+      "exportedName": "verwijderVergadering"
+    },
+    "6049afd030b74e6a4053cd2ae4a94b758eb2482349": {
+      "workers": {
+        "app/beheer/portaal/page": {
+          "moduleId": 7443,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "filename": "src/app/beheer/portaal/acties.ts",
+      "exportedName": "verwijderMededeling"
+    },
+    "609522ac60af701f148cd1675f058afb56b7044bf1": {
       "workers": {
         "app/beheer/portaal/page": {
           "moduleId": 7443,
@@ -1567,7 +1717,7 @@
       "filename": "src/app/beheer/portaal/acties.ts",
       "exportedName": "trekDeellinkIn"
     },
-    "00bcc1a5cd51cfd2814f7b76cec3704fe4d90a26f2": {
+    "00992c1967e86e0d1732420de2a4d4b106c4637987": {
       "workers": {
         "app/beheer/portaaltoegang/page": {
           "moduleId": 95509,
@@ -1578,40 +1728,7 @@
       "filename": "src/app/beheer/portaaltoegang/acties.ts",
       "exportedName": "maakBeginwachtwoorden"
     },
-    "6059d5421b761dbd34d54655835ae613cea49de463": {
-      "workers": {
-        "app/beheer/portaaltoegang/page": {
-          "moduleId": 95509,
-          "async": false,
-          "codeHash": null
-        }
-      },
-      "filename": "src/app/beheer/portaaltoegang/acties.ts",
-      "exportedName": "koppelToegangRelatie"
-    },
-    "608c9a06aa0b7f298257d6e1007f247d8e4a6305fd": {
-      "workers": {
-        "app/beheer/portaaltoegang/page": {
-          "moduleId": 95509,
-          "async": false,
-          "codeHash": null
-        }
-      },
-      "filename": "src/app/beheer/portaaltoegang/acties.ts",
-      "exportedName": "stelToegangWachtwoordIn"
-    },
-    "60c4baf404a7b3e1be2a125ee79703ccea7984d37b": {
-      "workers": {
-        "app/beheer/portaaltoegang/page": {
-          "moduleId": 95509,
-          "async": false,
-          "codeHash": null
-        }
-      },
-      "filename": "src/app/beheer/portaaltoegang/acties.ts",
-      "exportedName": "verwijderInformant"
-    },
-    "60deeabb42f4138491acb831df725dfcfb6378bac5": {
+    "6022112e15de644c481d06b673039689c228af478e": {
       "workers": {
         "app/beheer/portaaltoegang/page": {
           "moduleId": 95509,
@@ -1622,7 +1739,7 @@
       "filename": "src/app/beheer/portaaltoegang/acties.ts",
       "exportedName": "zetToegangAanUit"
     },
-    "60e544e6a011bde107dcec526753c261ba00fa7c2b": {
+    "6096bf1998ecef09ad40876c0c62e41f9cc0ba098e": {
       "workers": {
         "app/beheer/portaaltoegang/page": {
           "moduleId": 95509,
@@ -1633,7 +1750,40 @@
       "filename": "src/app/beheer/portaaltoegang/acties.ts",
       "exportedName": "voegInformantToe"
     },
-    "606228f0df441a5c2b17b3b72f763d8e5612997ef8": {
+    "60c57cda9553dbe9479e8f4ff49bbdb1c8b5b798c1": {
+      "workers": {
+        "app/beheer/portaaltoegang/page": {
+          "moduleId": 95509,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "filename": "src/app/beheer/portaaltoegang/acties.ts",
+      "exportedName": "verwijderInformant"
+    },
+    "60d3cbfad15306b6b62788a30952c40578dcf58729": {
+      "workers": {
+        "app/beheer/portaaltoegang/page": {
+          "moduleId": 95509,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "filename": "src/app/beheer/portaaltoegang/acties.ts",
+      "exportedName": "koppelToegangRelatie"
+    },
+    "60e81d0bac42a18f471abd775048995603ba6ab1c9": {
+      "workers": {
+        "app/beheer/portaaltoegang/page": {
+          "moduleId": 95509,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "filename": "src/app/beheer/portaaltoegang/acties.ts",
+      "exportedName": "stelToegangWachtwoordIn"
+    },
+    "607b4958140dbfada7bf8905d12786e5ab357d33c5": {
       "workers": {
         "app/beheer/relaties/[id]/page": {
           "moduleId": 300,
@@ -1649,7 +1799,7 @@
       "filename": "src/app/beheer/relaties/acties.ts",
       "exportedName": "bewaarRelatie"
     },
-    "6095d354eb48f35fe71df2c20676c24f7adc584b00": {
+    "60dfbdce22a19e496f364a3796d950781e5421039d": {
       "workers": {
         "app/beheer/relaties/[id]/page": {
           "moduleId": 300,
@@ -1660,7 +1810,7 @@
       "filename": "src/app/beheer/relaties/acties.ts",
       "exportedName": "verwijderRelatie"
     },
-    "604fd350b52dd9682de998a92cd86147a47e4998be": {
+    "60383d2cb1d43c6c8521eaf797205398188d2b391b": {
       "workers": {
         "app/beheer/sparen/page": {
           "moduleId": 58667,
@@ -1671,7 +1821,7 @@
       "filename": "src/app/beheer/sparen/acties.ts",
       "exportedName": "verwijderSpaarmutatie"
     },
-    "6059dc118cdba7224988e079ff91e3a37db5764823": {
+    "60c603f64708b63d2e6b76b47af9d8e85d9e39e3fa": {
       "workers": {
         "app/beheer/sparen/page": {
           "moduleId": 58667,
@@ -1682,29 +1832,7 @@
       "filename": "src/app/beheer/sparen/acties.ts",
       "exportedName": "bewaarSpaarmutatie"
     },
-    "60002549f0280b936b8881d67b3add7a81b9a039c8": {
-      "workers": {
-        "app/beheer/uitgaven/[id]/page": {
-          "moduleId": 83289,
-          "async": false,
-          "codeHash": null
-        }
-      },
-      "filename": "src/app/beheer/uitgaven/acties.ts",
-      "exportedName": "zetBetaald"
-    },
-    "600d57dd313dbdec32467e733c4c06a634186b277a": {
-      "workers": {
-        "app/beheer/uitgaven/[id]/page": {
-          "moduleId": 83289,
-          "async": false,
-          "codeHash": null
-        }
-      },
-      "filename": "src/app/beheer/uitgaven/acties.ts",
-      "exportedName": "verwijderUitgave"
-    },
-    "601c5323fbbd7ec934de29dfd500305250379bd46f": {
+    "605c1b28f94004cf856bb779e3431c75e6d7944662": {
       "workers": {
         "app/beheer/uitgaven/[id]/page": {
           "moduleId": 83289,
@@ -1720,7 +1848,29 @@
       "filename": "src/app/beheer/uitgaven/acties.ts",
       "exportedName": "bewaarUitgave"
     },
-    "60e27bfdb0d3fc9981252372257ef32b5c5a2f7be8": {
+    "60b3182531a5c55a81ad85828639d32105c2e5d9bc": {
+      "workers": {
+        "app/beheer/uitgaven/[id]/page": {
+          "moduleId": 83289,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "filename": "src/app/beheer/uitgaven/acties.ts",
+      "exportedName": "zetBetaald"
+    },
+    "60df13803c135e6062b687bfea483c662427e1a609": {
+      "workers": {
+        "app/beheer/uitgaven/[id]/page": {
+          "moduleId": 83289,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "filename": "src/app/beheer/uitgaven/acties.ts",
+      "exportedName": "verwijderUitgave"
+    },
+    "6001a3687e78e172344ed4c515c10af72a69ab9cd5": {
       "workers": {
         "app/beheer/voorraad/page": {
           "moduleId": 30769,
@@ -1731,7 +1881,7 @@
       "filename": "src/app/beheer/voorraad/acties.ts",
       "exportedName": "bewaarVoorraad"
     },
-    "00d8fdc0e3d6a249d79e9503a5dd980f6b3410898d": {
+    "002c9b3e7bb8f4a8ee0b8ab5395e2c65ae007a19cd": {
       "workers": {
         "app/beheer/voorraad/page": {
           "moduleId": 30769,
@@ -1742,7 +1892,7 @@
       "filename": "src/app/beheer/voorraad/acties.ts",
       "exportedName": "neemVoorraadOver"
     },
-    "60aacf5effcd14e701a58b3c962eb9dbbf4f12bf80": {
+    "60686b881ffbb461539e617c34a58454aaf4af079d": {
       "workers": {
         "app/beheer/voorraad/page": {
           "moduleId": 30769,
@@ -1753,7 +1903,7 @@
       "filename": "src/app/beheer/voorraad/acties.ts",
       "exportedName": "verwijderVoorraad"
     },
-    "60a79d1d06ab76426f7087afe4e728be4a8969a2cd": {
+    "60ff2fe1b2ed11fce3f98dce23dce74aec411a246a": {
       "workers": {
         "app/beheer/voorraad/page": {
           "moduleId": 30769,
@@ -1764,122 +1914,335 @@
       "filename": "src/app/beheer/voorraad/acties.ts",
       "exportedName": "boekVerbruik"
     },
-    "6013921cb6e506b74f5e73780af50c63c3e565197a": {
+    "00e48d983218320c9ff43c6298735f0e4527e20025": {
       "workers": {
-        "app/kennisbank/[soort]/[id]/page": {
-          "moduleId": 44359,
+        "app/koople/[soort]/[slug]/bewerken/page": {
+          "moduleId": 57725,
           "async": false,
           "codeHash": null
         },
-        "app/kennisbank/documenten/[slug]/bewerken/page": {
-          "moduleId": 43169,
+        "app/koople/[soort]/[slug]/geschiedenis/page": {
+          "moduleId": 67033,
           "async": false,
           "codeHash": null
         },
-        "app/kennisbank/documenten/nieuw/page": {
-          "moduleId": 55603,
+        "app/koople/beheer/page": {
+          "moduleId": 85867,
           "async": false,
           "codeHash": null
         },
-        "app/kennisbank/geschiedenis/page": {
-          "moduleId": 12770,
+        "app/koople/documenten/[slug]/bewerken/page": {
+          "moduleId": 11613,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/documenten/[slug]/geschiedenis/page": {
+          "moduleId": 32920,
           "async": false,
           "codeHash": null
         }
       },
-      "filename": "src/app/kennisbank/acties.ts",
-      "exportedName": "bewaarDocument"
+      "filename": "src/app/koople/acties.ts",
+      "exportedName": "zetOmNaarKoople"
     },
-    "604a8e02c0d90fea6b8cde659dc1ac0eea3b1b4cc0": {
+    "60b31ced95ccfd4dfd1ceb235fc6c165e183e555d5": {
       "workers": {
-        "app/kennisbank/[soort]/[id]/page": {
-          "moduleId": 44359,
+        "app/koople/[soort]/[slug]/bewerken/page": {
+          "moduleId": 57725,
           "async": false,
           "codeHash": null
         },
-        "app/kennisbank/documenten/[slug]/bewerken/page": {
-          "moduleId": 43169,
+        "app/koople/[soort]/[slug]/geschiedenis/page": {
+          "moduleId": 67033,
           "async": false,
           "codeHash": null
         },
-        "app/kennisbank/geschiedenis/page": {
-          "moduleId": 12770,
+        "app/koople/beheer/page": {
+          "moduleId": 85867,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/documenten/[slug]/bewerken/page": {
+          "moduleId": 11613,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/documenten/[slug]/geschiedenis/page": {
+          "moduleId": 32920,
           "async": false,
           "codeHash": null
         }
       },
-      "filename": "src/app/kennisbank/acties.ts",
+      "filename": "src/app/koople/acties.ts",
       "exportedName": "zetTerug"
     },
-    "60a683611d381af2dbcd56b06502e6dd5a7b1e51b6": {
+    "60c5422805ee0317488343810c0b5223cf15e98b4e": {
       "workers": {
-        "app/kennisbank/[soort]/[id]/page": {
-          "moduleId": 44359,
+        "app/koople/[soort]/[slug]/bewerken/page": {
+          "moduleId": 57725,
           "async": false,
           "codeHash": null
         },
-        "app/kennisbank/documenten/[slug]/bewerken/page": {
-          "moduleId": 43169,
+        "app/koople/[soort]/[slug]/geschiedenis/page": {
+          "moduleId": 67033,
           "async": false,
           "codeHash": null
         },
-        "app/kennisbank/geschiedenis/page": {
-          "moduleId": 12770,
+        "app/koople/beheer/page": {
+          "moduleId": 85867,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/documenten/[slug]/bewerken/page": {
+          "moduleId": 11613,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/documenten/[slug]/geschiedenis/page": {
+          "moduleId": 32920,
           "async": false,
           "codeHash": null
         }
       },
-      "filename": "src/app/kennisbank/acties.ts",
+      "filename": "src/app/koople/acties.ts",
       "exportedName": "verwijder"
     },
-    "60bb61dbe4630084e1b3b20e6666bd7c4f4489f770": {
+    "60dfbbd9d23ae7e460e0261b03ceec13ff139ca720": {
       "workers": {
-        "app/kennisbank/[soort]/[id]/page": {
-          "moduleId": 44359,
+        "app/koople/[soort]/[slug]/bewerken/page": {
+          "moduleId": 57725,
           "async": false,
           "codeHash": null
         },
-        "app/kennisbank/documenten/[slug]/bewerken/page": {
-          "moduleId": 43169,
+        "app/koople/[soort]/[slug]/geschiedenis/page": {
+          "moduleId": 67033,
           "async": false,
           "codeHash": null
         },
-        "app/kennisbank/geschiedenis/page": {
-          "moduleId": 12770,
+        "app/koople/[soort]/nieuw/page": {
+          "moduleId": 21934,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/beheer/page": {
+          "moduleId": 85867,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/documenten/[slug]/bewerken/page": {
+          "moduleId": 11613,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/documenten/[slug]/geschiedenis/page": {
+          "moduleId": 32920,
           "async": false,
           "codeHash": null
         }
       },
-      "filename": "src/app/kennisbank/acties.ts",
-      "exportedName": "importeer"
-    },
-    "60d9346bc3669fbf3a0d08e57b41ca0797005029b3": {
-      "workers": {
-        "app/kennisbank/[soort]/[id]/page": {
-          "moduleId": 44359,
-          "async": false,
-          "codeHash": null
-        },
-        "app/kennisbank/[soort]/nieuw/page": {
-          "moduleId": 3730,
-          "async": false,
-          "codeHash": null
-        },
-        "app/kennisbank/documenten/[slug]/bewerken/page": {
-          "moduleId": 43169,
-          "async": false,
-          "codeHash": null
-        },
-        "app/kennisbank/geschiedenis/page": {
-          "moduleId": 12770,
-          "async": false,
-          "codeHash": null
-        }
-      },
-      "filename": "src/app/kennisbank/acties.ts",
+      "filename": "src/app/koople/acties.ts",
       "exportedName": "bewaarItem"
     },
-    "604cd8dc162de74118409dd6af2394822c47831886": {
+    "60e14db157262342dc8615adfbef3826d27a7ea072": {
+      "workers": {
+        "app/koople/[soort]/[slug]/bewerken/page": {
+          "moduleId": 57725,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/[soort]/[slug]/geschiedenis/page": {
+          "moduleId": 67033,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/beheer/page": {
+          "moduleId": 85867,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/documenten/[slug]/bewerken/page": {
+          "moduleId": 11613,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/documenten/[slug]/geschiedenis/page": {
+          "moduleId": 32920,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/documenten/nieuw/page": {
+          "moduleId": 36662,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "filename": "src/app/koople/acties.ts",
+      "exportedName": "bewaarDocument"
+    },
+    "60f02d53fc539413ffe153a8b7d51b4415dc7f8e29": {
+      "workers": {
+        "app/koople/[soort]/[slug]/bewerken/page": {
+          "moduleId": 57725,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/[soort]/[slug]/geschiedenis/page": {
+          "moduleId": 67033,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/beheer/page": {
+          "moduleId": 85867,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/documenten/[slug]/bewerken/page": {
+          "moduleId": 11613,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/documenten/[slug]/geschiedenis/page": {
+          "moduleId": 32920,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "filename": "src/app/koople/acties.ts",
+      "exportedName": "importeer"
+    },
+    "00428f023ce5300549bd933cbfa0f619f36c12d5b0": {
+      "workers": {
+        "app/koople/kluis/[id]/page": {
+          "moduleId": 29532,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/kluis/page": {
+          "moduleId": 15564,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "filename": "src/app/koople/kluis/acties.ts",
+      "exportedName": "sluitKluis"
+    },
+    "603e871435f63084f981989f710bcc4f1e402f2a73": {
+      "workers": {
+        "app/koople/kluis/[id]/page": {
+          "moduleId": 29532,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/kluis/nieuw/page": {
+          "moduleId": 82829,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/kluis/page": {
+          "moduleId": 15564,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "filename": "src/app/koople/kluis/acties.ts",
+      "exportedName": "openKluis"
+    },
+    "609cd7e7dad5f728f4c691ce27bbe197fdcc4b7f07": {
+      "workers": {
+        "app/koople/kluis/[id]/page": {
+          "moduleId": 29532,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/kluis/page": {
+          "moduleId": 15564,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "filename": "src/app/koople/kluis/acties.ts",
+      "exportedName": "zetKluisversieTerug"
+    },
+    "609fe9feaa451f55f2c81368e456c95a19b0af347d": {
+      "workers": {
+        "app/koople/kluis/[id]/page": {
+          "moduleId": 29532,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/kluis/nieuw/page": {
+          "moduleId": 82829,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/kluis/page": {
+          "moduleId": 15564,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "filename": "src/app/koople/kluis/acties.ts",
+      "exportedName": "bewaarKluisitem"
+    },
+    "60af3ac0a06a5cc6ccf5524b045733f075b65ccda3": {
+      "workers": {
+        "app/koople/kluis/[id]/page": {
+          "moduleId": 29532,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/kluis/page": {
+          "moduleId": 15564,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/kluis/wissel/page": {
+          "moduleId": 43892,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "filename": "src/app/koople/kluis/acties.ts",
+      "exportedName": "vinkGewisseld"
+    },
+    "60c1f1a14c9247f9803015ccf276d3a2e128073148": {
+      "workers": {
+        "app/koople/kluis/[id]/page": {
+          "moduleId": 29532,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/kluis/page": {
+          "moduleId": 15564,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "filename": "src/app/koople/kluis/acties.ts",
+      "exportedName": "verwijderKluisitem"
+    },
+    "70c48c6967b692354210a757a331c6154494fb96c2": {
+      "workers": {
+        "app/koople/kluis/[id]/page": {
+          "moduleId": 29532,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/kluis/nieuw/page": {
+          "moduleId": 82829,
+          "async": false,
+          "codeHash": null
+        },
+        "app/koople/kluis/page": {
+          "moduleId": 15564,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "filename": "src/app/koople/kluis/acties.ts",
+      "exportedName": "haalGeheim"
+    },
+    "60aba4a20472395fe5c3ad464083278ac1c607d773": {
       "workers": {
         "app/wachtwoord/page": {
           "moduleId": 37363,
@@ -1892,5 +2255,5 @@
     }
   },
   "edge": {},
-  "encryptionKey": "k/S1auLPsxH0ItQzzSR4sYE9ptCn4/16lFAeIphpxhM="
+  "encryptionKey": "A5P7E9O0HIIeHAMvEFEJHcugvVGw73dykI2tJCC4YNg="
 }

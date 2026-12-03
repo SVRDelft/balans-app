@@ -12,6 +12,30 @@
       "priority": true,
       "statusCode": 308,
       "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    },
+    {
+      "source": "/kennisbank/geschiedenis",
+      "destination": "/koople/beheer",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/kennisbank/geschiedenis(?:/)?$"
+    },
+    {
+      "source": "/kennisbank",
+      "destination": "/koople",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/kennisbank(?:/)?$"
+    },
+    {
+      "source": "/kennisbank/:pad*",
+      "destination": "/koople/:pad*",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/kennisbank(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))?(?:/)?$"
+    },
+    {
+      "source": "/api/kennisbank/:pad*",
+      "destination": "/api/koople/:pad*",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/api/kennisbank(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))?(?:/)?$"
     }
   ],
   "headers": [],
@@ -135,45 +159,87 @@
       "namedRegex": "^/delen/(?<nxtPsleutel>[^/]+?)(?:/)?$"
     },
     {
-      "page": "/kennisbank/documenten/[slug]",
-      "regex": "^/kennisbank/documenten/([^/]+?)(?:/)?$",
+      "page": "/koople/categorie/[tag]",
+      "regex": "^/koople/categorie/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPtag": "nxtPtag"
+      },
+      "namedRegex": "^/koople/categorie/(?<nxtPtag>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/koople/documenten/[slug]",
+      "regex": "^/koople/documenten/([^/]+?)(?:/)?$",
       "routeKeys": {
         "nxtPslug": "nxtPslug"
       },
-      "namedRegex": "^/kennisbank/documenten/(?<nxtPslug>[^/]+?)(?:/)?$"
+      "namedRegex": "^/koople/documenten/(?<nxtPslug>[^/]+?)(?:/)?$"
     },
     {
-      "page": "/kennisbank/documenten/[slug]/bewerken",
-      "regex": "^/kennisbank/documenten/([^/]+?)/bewerken(?:/)?$",
+      "page": "/koople/documenten/[slug]/bewerken",
+      "regex": "^/koople/documenten/([^/]+?)/bewerken(?:/)?$",
       "routeKeys": {
         "nxtPslug": "nxtPslug"
       },
-      "namedRegex": "^/kennisbank/documenten/(?<nxtPslug>[^/]+?)/bewerken(?:/)?$"
+      "namedRegex": "^/koople/documenten/(?<nxtPslug>[^/]+?)/bewerken(?:/)?$"
     },
     {
-      "page": "/kennisbank/[soort]",
-      "regex": "^/kennisbank/([^/]+?)(?:/)?$",
+      "page": "/koople/documenten/[slug]/geschiedenis",
+      "regex": "^/koople/documenten/([^/]+?)/geschiedenis(?:/)?$",
       "routeKeys": {
-        "nxtPsoort": "nxtPsoort"
+        "nxtPslug": "nxtPslug"
       },
-      "namedRegex": "^/kennisbank/(?<nxtPsoort>[^/]+?)(?:/)?$"
+      "namedRegex": "^/koople/documenten/(?<nxtPslug>[^/]+?)/geschiedenis(?:/)?$"
     },
     {
-      "page": "/kennisbank/[soort]/nieuw",
-      "regex": "^/kennisbank/([^/]+?)/nieuw(?:/)?$",
+      "page": "/koople/kluis/[id]",
+      "regex": "^/koople/kluis/([^/]+?)(?:/)?$",
       "routeKeys": {
-        "nxtPsoort": "nxtPsoort"
-      },
-      "namedRegex": "^/kennisbank/(?<nxtPsoort>[^/]+?)/nieuw(?:/)?$"
-    },
-    {
-      "page": "/kennisbank/[soort]/[id]",
-      "regex": "^/kennisbank/([^/]+?)/([^/]+?)(?:/)?$",
-      "routeKeys": {
-        "nxtPsoort": "nxtPsoort",
         "nxtPid": "nxtPid"
       },
-      "namedRegex": "^/kennisbank/(?<nxtPsoort>[^/]+?)/(?<nxtPid>[^/]+?)(?:/)?$"
+      "namedRegex": "^/koople/kluis/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/koople/[soort]",
+      "regex": "^/koople/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPsoort": "nxtPsoort"
+      },
+      "namedRegex": "^/koople/(?<nxtPsoort>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/koople/[soort]/nieuw",
+      "regex": "^/koople/([^/]+?)/nieuw(?:/)?$",
+      "routeKeys": {
+        "nxtPsoort": "nxtPsoort"
+      },
+      "namedRegex": "^/koople/(?<nxtPsoort>[^/]+?)/nieuw(?:/)?$"
+    },
+    {
+      "page": "/koople/[soort]/[slug]",
+      "regex": "^/koople/([^/]+?)/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPsoort": "nxtPsoort",
+        "nxtPslug": "nxtPslug"
+      },
+      "namedRegex": "^/koople/(?<nxtPsoort>[^/]+?)/(?<nxtPslug>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/koople/[soort]/[slug]/bewerken",
+      "regex": "^/koople/([^/]+?)/([^/]+?)/bewerken(?:/)?$",
+      "routeKeys": {
+        "nxtPsoort": "nxtPsoort",
+        "nxtPslug": "nxtPslug"
+      },
+      "namedRegex": "^/koople/(?<nxtPsoort>[^/]+?)/(?<nxtPslug>[^/]+?)/bewerken(?:/)?$"
+    },
+    {
+      "page": "/koople/[soort]/[slug]/geschiedenis",
+      "regex": "^/koople/([^/]+?)/([^/]+?)/geschiedenis(?:/)?$",
+      "routeKeys": {
+        "nxtPsoort": "nxtPsoort",
+        "nxtPslug": "nxtPslug"
+      },
+      "namedRegex": "^/koople/(?<nxtPsoort>[^/]+?)/(?<nxtPslug>[^/]+?)/geschiedenis(?:/)?$"
     }
   ],
   "staticRoutes": [
@@ -220,16 +286,16 @@
       "namedRegex": "^/api/facturen/bundel(?:/)?$"
     },
     {
-      "page": "/api/kennisbank/export",
-      "regex": "^/api/kennisbank/export(?:/)?$",
+      "page": "/api/koople/export",
+      "regex": "^/api/koople/export(?:/)?$",
       "routeKeys": {},
-      "namedRegex": "^/api/kennisbank/export(?:/)?$"
+      "namedRegex": "^/api/koople/export(?:/)?$"
     },
     {
-      "page": "/api/kennisbank/zoeken",
-      "regex": "^/api/kennisbank/zoeken(?:/)?$",
+      "page": "/api/koople/zoeken",
+      "regex": "^/api/koople/zoeken(?:/)?$",
       "routeKeys": {},
-      "namedRegex": "^/api/kennisbank/zoeken(?:/)?$"
+      "namedRegex": "^/api/koople/zoeken(?:/)?$"
     },
     {
       "page": "/api/logo",
@@ -460,28 +526,64 @@
       "namedRegex": "^/inloggen(?:/)?$"
     },
     {
-      "page": "/kennisbank",
-      "regex": "^/kennisbank(?:/)?$",
+      "page": "/koople",
+      "regex": "^/koople(?:/)?$",
       "routeKeys": {},
-      "namedRegex": "^/kennisbank(?:/)?$"
+      "namedRegex": "^/koople(?:/)?$"
     },
     {
-      "page": "/kennisbank/documenten",
-      "regex": "^/kennisbank/documenten(?:/)?$",
+      "page": "/koople/beheer",
+      "regex": "^/koople/beheer(?:/)?$",
       "routeKeys": {},
-      "namedRegex": "^/kennisbank/documenten(?:/)?$"
+      "namedRegex": "^/koople/beheer(?:/)?$"
     },
     {
-      "page": "/kennisbank/documenten/nieuw",
-      "regex": "^/kennisbank/documenten/nieuw(?:/)?$",
+      "page": "/koople/documenten",
+      "regex": "^/koople/documenten(?:/)?$",
       "routeKeys": {},
-      "namedRegex": "^/kennisbank/documenten/nieuw(?:/)?$"
+      "namedRegex": "^/koople/documenten(?:/)?$"
     },
     {
-      "page": "/kennisbank/geschiedenis",
-      "regex": "^/kennisbank/geschiedenis(?:/)?$",
+      "page": "/koople/documenten/nieuw",
+      "regex": "^/koople/documenten/nieuw(?:/)?$",
       "routeKeys": {},
-      "namedRegex": "^/kennisbank/geschiedenis(?:/)?$"
+      "namedRegex": "^/koople/documenten/nieuw(?:/)?$"
+    },
+    {
+      "page": "/koople/kluis",
+      "regex": "^/koople/kluis(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/koople/kluis(?:/)?$"
+    },
+    {
+      "page": "/koople/kluis/nieuw",
+      "regex": "^/koople/kluis/nieuw(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/koople/kluis/nieuw(?:/)?$"
+    },
+    {
+      "page": "/koople/kluis/wissel",
+      "regex": "^/koople/kluis/wissel(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/koople/kluis/wissel(?:/)?$"
+    },
+    {
+      "page": "/koople/nieuw",
+      "regex": "^/koople/nieuw(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/koople/nieuw(?:/)?$"
+    },
+    {
+      "page": "/koople/willekeurig",
+      "regex": "^/koople/willekeurig(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/koople/willekeurig(?:/)?$"
+    },
+    {
+      "page": "/koople/wissel",
+      "regex": "^/koople/wissel(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/koople/wissel(?:/)?$"
     },
     {
       "page": "/portaal",

@@ -341,7 +341,29 @@
     "turbopack": {
       "root": "/home/runner/work/balans-app/balans-app"
     },
-    "distDirRoot": ".next"
+    "distDirRoot": ".next",
+    "_originalRedirects": [
+      {
+        "source": "/kennisbank/geschiedenis",
+        "destination": "/koople/beheer",
+        "permanent": true
+      },
+      {
+        "source": "/kennisbank",
+        "destination": "/koople",
+        "permanent": true
+      },
+      {
+        "source": "/kennisbank/:pad*",
+        "destination": "/koople/:pad*",
+        "permanent": true
+      },
+      {
+        "source": "/api/kennisbank/:pad*",
+        "destination": "/api/koople/:pad*",
+        "permanent": true
+      }
+    ]
   },
   "appDir": "/home/runner/work/balans-app/balans-app",
   "relativeAppDir": "",

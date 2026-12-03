@@ -1,0 +1,115 @@
+{
+  "node": {
+    "00b130065e4a93669a93daa814a50e8b23459c71dc": {
+      "workers": {
+        "app/koople/kluis/[id]/page": {
+          "moduleId": 29532,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "uitloggen",
+      "filename": "src/app/inloggen/acties.ts"
+    },
+    "60a38f50f73359bf458453c2838522084ffd2a9614": {
+      "workers": {
+        "app/koople/kluis/[id]/page": {
+          "moduleId": 29532,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "inloggen",
+      "filename": "src/app/inloggen/acties.ts"
+    },
+    "60b74dce5ee402866f51a6c47bf4173ec32ccc0466": {
+      "workers": {
+        "app/koople/kluis/[id]/page": {
+          "moduleId": 29532,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "inloggenAlsVereniging",
+      "filename": "src/app/inloggen/acties.ts"
+    },
+    "00428f023ce5300549bd933cbfa0f619f36c12d5b0": {
+      "workers": {
+        "app/koople/kluis/[id]/page": {
+          "moduleId": 29532,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "sluitKluis",
+      "filename": "src/app/koople/kluis/acties.ts"
+    },
+    "603e871435f63084f981989f710bcc4f1e402f2a73": {
+      "workers": {
+        "app/koople/kluis/[id]/page": {
+          "moduleId": 29532,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "openKluis",
+      "filename": "src/app/koople/kluis/acties.ts"
+    },
+    "609cd7e7dad5f728f4c691ce27bbe197fdcc4b7f07": {
+      "workers": {
+        "app/koople/kluis/[id]/page": {
+          "moduleId": 29532,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "zetKluisversieTerug",
+      "filename": "src/app/koople/kluis/acties.ts"
+    },
+    "609fe9feaa451f55f2c81368e456c95a19b0af347d": {
+      "workers": {
+        "app/koople/kluis/[id]/page": {
+          "moduleId": 29532,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "bewaarKluisitem",
+      "filename": "src/app/koople/kluis/acties.ts"
+    },
+    "60af3ac0a06a5cc6ccf5524b045733f075b65ccda3": {
+      "workers": {
+        "app/koople/kluis/[id]/page": {
+          "moduleId": 29532,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "vinkGewisseld",
+      "filename": "src/app/koople/kluis/acties.ts"
+    },
+    "60c1f1a14c9247f9803015ccf276d3a2e128073148": {
+      "workers": {
+        "app/koople/kluis/[id]/page": {
+          "moduleId": 29532,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "verwijderKluisitem",
+      "filename": "src/app/koople/kluis/acties.ts"
+    },
+    "70c48c6967b692354210a757a331c6154494fb96c2": {
+      "workers": {
+        "app/koople/kluis/[id]/page": {
+          "moduleId": 29532,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "haalGeheim",
+      "filename": "src/app/koople/kluis/acties.ts"
+    }
+  },
+  "edge": {}
+}

@@ -1,3 +1,0 @@
-module.exports=[12770,a=>{"use strict";var b=a.i(6982),c=a.i(68408);a.s([],27578),a.i(27578),a.s(["00a6e34f01b8b813262b880fefc9d18b3cf55ab618",()=>b.uitloggen,"6013921cb6e506b74f5e73780af50c63c3e565197a",()=>c.bewaarDocument,"6043b659128805a165836f75ba1d43f6baaea7c721",()=>b.inloggen,"604a8e02c0d90fea6b8cde659dc1ac0eea3b1b4cc0",()=>c.zetTerug,"6069d76465143a2fd09bae14913a5fde830bcc3883",()=>b.inloggenAlsVereniging,"60a683611d381af2dbcd56b06502e6dd5a7b1e51b6",()=>c.verwijder,"60bb61dbe4630084e1b3b20e6666bd7c4f4489f770",()=>c.importeer,"60d9346bc3669fbf3a0d08e57b41ca0797005029b3",()=>c.bewaarItem],12770)}];
-
-//# sourceMappingURL=_next-internal_server_app_kennisbank_geschiedenis_page_actions_135u6a1.js.map

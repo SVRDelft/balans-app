@@ -1,6 +1,6 @@
 {
   "node": {
-    "406b27871339fec106088e3cf574960d264cf7a504": {
+    "402a6b4363eeb17ac04850d6db719311b00781a0a9": {
       "workers": {
         "app/portaal/page": {
           "moduleId": 42382,
@@ -11,7 +11,7 @@
       "exportedName": "haalDeellink",
       "filename": "src/app/portaal/acties.ts"
     },
-    "00a6e34f01b8b813262b880fefc9d18b3cf55ab618": {
+    "00b130065e4a93669a93daa814a50e8b23459c71dc": {
       "workers": {
         "app/portaal/page": {
           "moduleId": 42382,
@@ -22,7 +22,7 @@
       "exportedName": "uitloggen",
       "filename": "src/app/inloggen/acties.ts"
     },
-    "6043b659128805a165836f75ba1d43f6baaea7c721": {
+    "60a38f50f73359bf458453c2838522084ffd2a9614": {
       "workers": {
         "app/portaal/page": {
           "moduleId": 42382,
@@ -33,7 +33,7 @@
       "exportedName": "inloggen",
       "filename": "src/app/inloggen/acties.ts"
     },
-    "6069d76465143a2fd09bae14913a5fde830bcc3883": {
+    "60b74dce5ee402866f51a6c47bf4173ec32ccc0466": {
       "workers": {
         "app/portaal/page": {
           "moduleId": 42382,

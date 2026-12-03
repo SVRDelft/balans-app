@@ -890,6 +890,9 @@ model Kennisitem {
   id       String @id @default(cuid())
   soort    String
   titel    String
+  /// Staat in het adres: /koople/<soort>/<slug>. Blijft gelijk als de titel
+  /// wijzigt, zodat links en bladwijzers blijven werken.
+  slug     String
   volgorde Int    @default(0)
   /// JSON met de velden van deze soort.
   velden   String @db.LongText
@@ -906,6 +909,7 @@ model Kennisitem {
   bijgewerktOp   DateTime @updatedAt
   bijgewerktDoor String   @default("")
 
+  @@unique([soort, slug])
   @@index([soort, volgorde])
 }
 
@@ -924,5 +928,48 @@ model Kennisversie {
   vervangenDoor String
 
   @@index([doel, doelId])
+  @@index([vervangenOp])
+}
+
+// ---------------------------------------------------------------------------
+// Kluis: inloggegevens van de SVR-accounts
+// ---------------------------------------------------------------------------
+
+/// Gebruikersnaam, wachtwoord en notitie staan versleuteld (AES-256-GCM, sleutel
+/// in KLUIS_SLEUTEL, nooit in de database of de repository). Zit in geen enkele
+/// export of back-up; zie src/lib/kluis.
+model Kluisitem {
+  id             String  @id @default(cuid())
+  titel          String
+  url            String  @default("")
+  gebruikersnaam String  @db.Text
+  wachtwoord     String  @db.Text
+  notitie        String  @db.Text
+  /// De accountpagina in Koople (Kennisitem.id) waar dit bij hoort.
+  accountId      String?
+  /// Wanneer het wachtwoord voor het laatst is veranderd of als veranderd is afgevinkt.
+  gewisseldOp    DateTime?
+  gewisseldDoor  String  @default("")
+
+  versie         Int      @default(1)
+  aangemaaktOp   DateTime @default(now())
+  bijgewerktOp   DateTime @updatedAt
+  bijgewerktDoor String   @default("")
+
+  @@index([accountId])
+}
+
+/// Vorige toestand van een kluisitem, zelf ook versleuteld, om terug te zetten.
+model Kluisversie {
+  id            String   @id @default(cuid())
+  kluisitemId   String
+  titel         String
+  gegevens      String   @db.Text
+  /// 'gewijzigd' | 'verwijderd' | 'teruggezet'
+  reden         String
+  vervangenOp   DateTime @default(now())
+  vervangenDoor String
+
+  @@index([kluisitemId])
   @@index([vervangenOp])
 }

@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,10243,e=>{"use strict";var t=e.i(18566),o=e.i(71645);e.s(["OudAnker",0,function({adressen:e}){let c=(0,t.useRouter)();return(0,o.useEffect)(()=>{let t=decodeURIComponent(window.location.hash.slice(1));t&&e[t]&&c.replace(e[t])},[e,c]),null}])}]);

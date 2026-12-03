@@ -1,0 +1,11 @@
+var R=require("../../../../chunks/[turbopack]_runtime.js")("server/app/api/koople/zoeken/route.js")
+R.c("server/chunks/[externals]__1nrw-5s._.js")
+R.c("server/chunks/_15ssuaa._.js")
+R.c("server/chunks/_0n9v2w7._.js")
+R.c("server/chunks/_0znylte._.js")
+R.c("server/chunks/[root-of-the-server]__15bjnu5._.js")
+R.c("server/chunks/node_modules_next_dist_11w3z5e._.js")
+R.c("server/chunks/[root-of-the-server]__1wtp1bc._.js")
+R.c("server/chunks/_next-internal_server_app_api_koople_zoeken_route_actions_0kt_r9x.js")
+R.m(96034)
+module.exports=R.m(96034).exports

@@ -1,3 +1,0 @@
-module.exports=[55603,a=>{"use strict";var b=a.i(6982),c=a.i(68408);a.s([],18878),a.i(18878),a.s(["00a6e34f01b8b813262b880fefc9d18b3cf55ab618",()=>b.uitloggen,"6013921cb6e506b74f5e73780af50c63c3e565197a",()=>c.bewaarDocument,"6043b659128805a165836f75ba1d43f6baaea7c721",()=>b.inloggen,"6069d76465143a2fd09bae14913a5fde830bcc3883",()=>b.inloggenAlsVereniging],55603)}];
-
-//# sourceMappingURL=_next-internal_server_app_kennisbank_documenten_nieuw_page_actions_19uuh9d.js.map

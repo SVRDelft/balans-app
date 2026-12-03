@@ -1,6 +1,7 @@
 User-Agent: *
 Allow: /
 Disallow: /beheer
+Disallow: /koople
 Disallow: /kennisbank
 Disallow: /portaal
 Disallow: /inloggen
