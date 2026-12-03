@@ -182,8 +182,10 @@ Dat kan niet blijvend: elke wijziging staat in de geschiedenis van GitHub. Open
 het bestand, klik op **History**, kies de vorige versie en herstel die. Vraag
 het anders aan de penningmeester of de secretaris.
 
-## De kennisbank
+## Koople, de kennisbank
 
-Die bewerk je niet via GitHub maar op de site zelf: `/kennisbank`. De inhoud staat
-in de database, want deze repository is openbaar. Een nieuw veld of een nieuwe
-soort kaartje maak je in `src/lib/kennisbank/soorten.ts`.
+Die bewerk je niet via GitHub maar op de site zelf: `/koople`. De inhoud staat in
+de database, want deze repository is openbaar. Een nieuw veld of een nieuwe soort
+pagina maak je in `src/lib/kennisbank/soorten.ts`: formulier, infobox, zoeken,
+import en export lezen allemaal die lijst. De kluis staat apart in
+`src/lib/kluis` en komt bewust nergens anders in.

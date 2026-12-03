@@ -27,7 +27,7 @@ export async function GET() {
     gebruiker: sessie.naam,
     entiteit: "Kennisbank",
     actie: "geëxporteerd",
-    samenvatting: `Kennisbank gedownload (${documenten.length} documenten, ${items.length} kaartjes)`,
+    samenvatting: `Koople gedownload (${documenten.length} documenten, ${items.length} pagina's, zonder kluis)`,
   });
 
   const inhoud = {
@@ -35,6 +35,7 @@ export async function GET() {
     items: items.map((item) => ({
       soort: item.soort.sleutel,
       titel: item.titel,
+      slug: item.slug,
       volgorde: item.volgorde,
       velden: item.velden,
       documentSlug: item.documentSlug,
@@ -46,7 +47,7 @@ export async function GET() {
   return new Response(JSON.stringify(inhoud, null, 2), {
     headers: {
       "Content-Type": "application/json; charset=utf-8",
-      "Content-Disposition": `attachment; filename="svr-kennisbank-${new Date().toISOString().slice(0, 10)}.json"`,
+      "Content-Disposition": `attachment; filename="svr-koople-${new Date().toISOString().slice(0, 10)}.json"`,
       "Cache-Control": "private, no-store",
     },
   });

@@ -191,28 +191,38 @@ zelf geen mail.
 
 ---
 
-## 5c. De kennisbank
+## 5c. Koople, de kennisbank
 
-Op **/kennisbank** (menu *Kennisbank* in de administratie) staat de overdracht:
-personen, portefeuilles, jaarkalender, overleggen, tradities, accounts en alle
-documenten, met één zoekbalk eroverheen. Het is een eigen deel van de site, maar
-met dezelfde login als `/beheer`: alleen het bestuur komt erin.
+Op **/koople** (menu *Koople* in de administratie) staat de overdracht: personen,
+portefeuilles, jaarkalender, overleggen, tradities, accounts en alle documenten.
+Het is een eigen deel van de site, met dezelfde login als `/beheer`: alleen het
+bestuur komt erin. De oude adressen (`/kennisbank/...`) sturen door.
 
-- **Iets aanpassen**: het potlood op een kaartje, of *Bewerken* bij een document.
-  *Toevoegen* staat rechtsboven. Je hebt er geen GitHub voor nodig.
-- **Vergissing**: *Beheer › Geschiedenis* bewaart van elke wijziging en
-  verwijdering de vorige versie; *Terugzetten* haalt hem terug.
-- **Tegelijk bewerken**: wie als tweede opslaat, krijgt een melding en
-  overschrijft de ander niet.
-- **Nooit wachtwoorden, pincodes, IBAN's of BSN's.** De app weigert wat daarop
-  lijkt, maar dat is een vangnet. Die horen in de wachtwoordkluis.
-- **Elk jaar na de wissels**: vervang de personen van de SV-besturen (onderwerp
-  "SV-besturen …") en werk de stand bij.
+- **Zoeken**: de grote zoekbalk op de startpagina, of `/` op elke pagina.
+- **Elke pagina** heeft een infobox met de vaste gegevens, een stuk *Over*, links
+  naar andere pagina's en *Wordt genoemd in*. Een link maak je met `[[Titel]]`;
+  is hij rood, dan bestaat de pagina nog niet en maak je hem met één klik.
+- **Iets aanpassen**: *Bewerken* op de pagina. *Pagina toevoegen* staat bij elke
+  lijst. Je hebt er geen GitHub voor nodig.
+- **Vergissing**: *Geschiedenis* op de pagina toont elke vorige versie en het
+  verschil; *Terugzetten* haalt hem terug. *Beheer* toont alles bij elkaar.
+- **Check of dit nog klopt**: een gele balk op pagina's waarvan de stand ouder is
+  dan een jaar. Klopt het nog, pas dan de stand aan.
+- **Telefoonnummers** alleen in de twee telefoonvelden bij personen.
+- **Wachtwoorden** alleen in de **Kluis** (menu *Kluis*): versleuteld, opnieuw je
+  wachtwoord om hem te openen, en elke keer tonen of kopiëren staat in het
+  auditlog. Nooit IBAN's, BSN's of pincodes, ook niet in de kluis.
+
+**Bij de wissel**: loop de pagina **Wissel** samen door (hij is ook af te
+drukken). Verander daarna elk wachtwoord in de kluis en vink het af bij *Kluis ›
+Wissel*. Geef `KLUIS_SLEUTEL` persoonlijk door (zie DEPLOY.md); zonder die sleutel
+is de kluis niet meer te lezen. Vervang de personen van de SV-besturen en werk
+de stand bij.
 
 De inhoud staat in de database, niet in GitHub: **de repository is openbaar**. Zet
 het importbestand of de teksten dus ook nooit in de repository. De volledige
-back-up bij *Overdracht* neemt de kennisbank mee; los downloaden en inlezen kan
-bij *Beheer* in de kennisbank.
+back-up bij *Overdracht* neemt Koople mee, maar de kluis niet; los downloaden en
+inlezen kan bij *Koople › Beheer*.
 
 ---
 
