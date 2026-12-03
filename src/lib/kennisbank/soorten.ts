@@ -37,6 +37,10 @@ export interface Veldsoort {
   inLijst?: boolean;
   /** Je kunt de lijst per soort hierop filteren. */
   filter?: boolean;
+  /** Korter label boven het filter. */
+  filterLabel?: string;
+  /** Staat bovenaan de pagina, als inleiding, vóór Over. */
+  inleiding?: boolean;
 }
 
 export interface Soort {
@@ -93,7 +97,7 @@ export const SOORTEN: Soort[] = [
       { sleutel: "adres", label: "Kantoor of adres", type: "regel" },
       { sleutel: "bereikbaarheid", label: "Bereikbaarheid", type: "regel", hulp: "Werkdagen, taal." },
       { sleutel: "sinds", label: "Sinds", type: "regel" },
-      { sleutel: "waarvoor", label: "Waarvoor benader je deze persoon", type: "lijst", hulp: "Eén onderwerp per regel.", filter: true },
+      { sleutel: "waarvoor", label: "Waarvoor benader je deze persoon", type: "lijst", hulp: "Eén onderwerp per regel.", filter: true, filterLabel: "Onderwerp" },
       { sleutel: "tips", label: "Tips voor contact", type: "lijst", hulp: "Eén tip per regel." },
       { sleutel: "overleggen", label: "Overleggen", type: "verwijzing", doel: "overleg" },
       { sleutel: "portefeuilles", label: "Portefeuilles", type: "verwijzing", doel: "portefeuille" },
@@ -108,7 +112,7 @@ export const SOORTEN: Soort[] = [
     titelLabel: "Functie",
     uitleg: "Per functie: taken, vaste vergaderingen, deadlines en contacten.",
     velden: metVasteVelden([
-      { sleutel: "samenvatting", label: "Samenvatting", type: "tekst", inLijst: true },
+      { sleutel: "samenvatting", label: "Samenvatting", type: "tekst", inLijst: true, inleiding: true },
       { sleutel: "taken", label: "Taken", type: "lijst", hulp: "Eén per regel." },
       { sleutel: "vergaderingen", label: "Vaste vergaderingen", type: "verwijzing", doel: "overleg" },
       { sleutel: "deadlines", label: "Deadlines", type: "verwijzing", doel: "kalender" },
@@ -151,7 +155,7 @@ export const SOORTEN: Soort[] = [
       { sleutel: "dresscode", label: "Dresscode", type: "regel" },
       { sleutel: "sinds", label: "Sinds wanneer", type: "regel" },
       { sleutel: "deelnemers", label: "Deelnemers", type: "tekst" },
-      { sleutel: "doel", label: "Doel", type: "tekst" },
+      { sleutel: "doel", label: "Doel", type: "tekst", inleiding: true },
       { sleutel: "agendapunten", label: "Vaste agendapunten", type: "lijst", hulp: "Eén per regel." },
       { sleutel: "tips", label: "Tips", type: "lijst", hulp: "Eén per regel." },
       { sleutel: "contactpersonen", label: "Contactpersonen", type: "verwijzing", doel: "persoon" },
@@ -169,7 +173,7 @@ export const SOORTEN: Soort[] = [
       { sleutel: "wanneer", label: "Wanneer", type: "regel", inLijst: true },
       { sleutel: "herkomst", label: "Herkomst", type: "regel", hulp: "Bijvoorbeeld: sinds DB 59." },
       { sleutel: "status", label: "Status", type: "keuze", opties: ["actief", "afgeschaft"], filter: true },
-      { sleutel: "wat", label: "Wat", type: "tekst" },
+      { sleutel: "wat", label: "Wat", type: "tekst", inleiding: true },
       { sleutel: "regels", label: "Regels", type: "lijst", hulp: "Eén per regel." },
     ]),
   },
@@ -184,7 +188,7 @@ export const SOORTEN: Soort[] = [
       { sleutel: "website", label: "Website", type: "url", inLijst: true },
       { sleutel: "waar", label: "Waar", type: "regel", hulp: "Als er geen adres is, bijvoorbeeld: Plesk → Databases." },
       { sleutel: "beheerder", label: "Wie beheert het", type: "regel", inLijst: true },
-      { sleutel: "waarvoor", label: "Waarvoor", type: "tekst" },
+      { sleutel: "waarvoor", label: "Waarvoor", type: "tekst", inleiding: true },
       { sleutel: "bijWissel", label: "Bij de wissel", type: "checklist", hulp: "Eén stap per regel." },
     ]),
   },

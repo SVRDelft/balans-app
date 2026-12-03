@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 
 import { vindGeheim } from "./geheimen";
-import { heeftMobielNummer } from "./telefoon";
+import { heeftMobielNummer, isGeldigTelefoonnummer, telLink } from "./telefoon";
 import { controleerItem, leesImport } from "./import";
 import { SOORTEN, schoonVelden, soortVan } from "./soorten";
 import { documentAdres, knipOpKoppen, koppenVan, maakSlug, normaliseer, zonderOpmaak } from "./tekst";
@@ -135,5 +135,40 @@ describe("kaartjes en import", () => {
     expect(() =>
       leesImport(JSON.stringify({ documenten: [], items: [{ soort: "onzin", titel: "x", velden: {} }] })),
     ).toThrow(/onbekende soort/);
+  });
+});
+
+describe("telefoonnummers", () => {
+  it("mogen in de telefoonvelden, ook 06-nummers", () => {
+    for (const nummer of ["06 12345678", "+31 6 12345678", "+31 (0)15 278 1234", "015-2781234", ""]) {
+      expect(isGeldigTelefoonnummer(nummer), nummer).toBe(true);
+    }
+    for (const nummer of ["1234567", "06 1234567a", "0612345678901234567890", "tel: 0612345678", "--------"]) {
+      expect(isGeldigTelefoonnummer(nummer), nummer).toBe(false);
+    }
+    expect(
+      controleerItem("persoon", "Jan Voorbeeld", { telMobiel: "06 12345678", telVast: "015 278 1234", email: "jan@voorbeeld.nl" }),
+    ).toBeUndefined();
+    expect(controleerItem("persoon", "Jan", { telMobiel: "bel me" })).toMatch(/^Telefoon mobiel: alleen cijfers/);
+  });
+
+  it("worden buiten de telefoonvelden tegengehouden", () => {
+    expect(controleerItem("persoon", "Jan", { over: "Mobiel: 06 12345678" })).toBe("Zet telefoonnummers in het veld Telefoon.");
+    expect(controleerItem("persoon", "Jan", { tips: ["App naar 0612345678"] })).toMatch(/veld Telefoon/);
+    expect(controleerItem("persoon", "Jan 0612345678", {})).toMatch(/veld Telefoon/);
+    expect(controleerItem("overleg", "SVR", { over: "Bel de voorzitter: 06-12345678" })).toMatch(/veld Telefoon van een persoon/);
+    expect(controleerItem("overleg", "SVR", { over: "Receptie: 015 278 9111" })).toBeUndefined();
+  });
+
+  it("maakt een tel:-link", () => {
+    expect(telLink("06 12345678")).toBe("tel:0612345678");
+    expect(telLink("+31 (0)15 278 1234")).toBe("tel:+31152781234");
+    expect(telLink("0031 6 1234 5678")).toBe("tel:+31612345678");
+  });
+
+  it("zegt bij een wachtwoord dat het in de kluis hoort", () => {
+    expect(controleerItem("account", "Plesk", { over: "wachtwoord: geheim123" })).toBe(
+      "Hier lijkt een wachtwoord of code in te staan. Dit hoort in de kluis.",
+    );
   });
 });

@@ -7,30 +7,30 @@ Een nieuwe sessie gaat verder met: "ga verder met KOOPLE-TODO.md".
 - [x] Veldtypes en velden per soort in `soorten.ts` (Over, tags, verwijzingen, telefoon, checklist, keuze, url)
 - [x] Omzetting oud → nieuw (`omzetten.ts`), ook bij het lezen, idempotent
 - [x] Prisma: `Kennisitem.slug` (uniek per soort), `Kluisitem`, `Kluisversie`; migratie veilig op bestaande data
-- [ ] Omzetten op de site met droge run (Beheer), versie per wijziging met reden "migratie Koople"
+- [x] Omzetten op de site met droge run (Beheer), versie per wijziging met reden "migratie Koople"
 - [x] Script voor een droge run op een kopie van de database
 - [x] Tests
 
 ## (b) Wikipagina's en links
-- [ ] `/koople/<soort>/<slug>` met infobox, Over, Gerelateerd, Wordt genoemd in, voettekst
-- [ ] Id- en oude adressen sturen door naar de slug; slug blijft bij titelwijziging
-- [ ] `[[Titel]]` en `[[Titel|tekst]]`, rode link → pagina aanmaken
-- [ ] Compacte lijst per soort met filters
-- [ ] Geschiedenis per pagina: versies, verschil, terugzetten
-- [ ] Waarschuwing "Check of dit nog klopt"
-- [ ] Tests (slugs, doorverwijzing, links, genoemd in)
+- [x] `/koople/<soort>/<slug>` met infobox, Over, Gerelateerd, Wordt genoemd in, voettekst
+- [x] Id- en oude adressen sturen door naar de slug; slug blijft bij titelwijziging
+- [x] `[[Titel]]` en `[[Titel|tekst]]`, rode link → pagina aanmaken
+- [x] Compacte lijst per soort met filters
+- [x] Geschiedenis per pagina: versies, verschil, terugzetten
+- [x] Waarschuwing "Check of dit nog klopt"
+- [x] Tests (slugs, doorverwijzing, links, genoemd in)
 
 ## (c) Telefoonvelden
-- [ ] Mobiel en vast bij personen, ook 06; controle 8-20 tekens
-- [ ] Mobiel-blokkade buiten de telefoonvelden: "Zet telefoonnummers in het veld Telefoon"
-- [ ] `tel:`/`mailto:` met Kopieer
-- [ ] Tests
+- [x] Mobiel en vast bij personen, ook 06; controle 8-20 tekens
+- [x] Mobiel-blokkade buiten de telefoonvelden: "Zet telefoonnummers in het veld Telefoon"
+- [x] `tel:`/`mailto:` met Kopieer
+- [x] Tests
 
 ## (d) Zoekpagina en naam Koople
-- [ ] `/koople`, logo met koepel, ondertitel; `/kennisbank/...` en API's permanent door
-- [ ] Startpagina als zoekmachine, Ik voel me koepelig, Deze maand, Recent gewijzigd, categorieën
-- [ ] Resultaten met adres en gemarkeerd fragment
-- [ ] Navigatie, robots, proxy, titels
+- [x] `/koople`, logo met koepel, ondertitel; `/kennisbank/...` en API's permanent door
+- [x] Startpagina als zoekmachine, Ik voel me koepelig, Deze maand, Recent gewijzigd, categorieën
+- [x] Resultaten met adres en gemarkeerd fragment
+- [x] Navigatie, robots, proxy, titels
 
 ## (e) Kluis
 - [ ] AES-256-GCM met `KLUIS_SLEUTEL`; zonder sleutel duidelijke melding
@@ -44,11 +44,11 @@ Een nieuwe sessie gaat verder met: "ga verder met KOOPLE-TODO.md".
 - [ ] Tests (versleutelen, niet in zoeken/exports, tonen in auditlog)
 
 ## (f) Overige
-- [ ] Categorieën als tags over de soorten heen
+- [x] Categorieën als tags over de soorten heen
 - [ ] Pagina Wissel
 - [ ] Afdrukken/PDF
-- [ ] Mobiel, `/` naar de zoekbalk
-- [ ] Import nieuw en oud formaat
+- [x] Mobiel, `/` naar de zoekbalk
+- [x] Import nieuw en oud formaat
 - [ ] OVERDRACHT.md, BEWERKEN.md bijwerken
 
 ## Klaar als
@@ -58,4 +58,5 @@ Een nieuwe sessie gaat verder met: "ga verder met KOOPLE-TODO.md".
 - [ ] Commit en push naar `tu-server`; lijst voor het bestuur
 
 ## Waar ik ben
-(a) klaar op het omzetten op de site na (komt met de Beheerpagina van Koople). Droge run op kopie `svr_kopie`: 248 van 248 omgezet, niets verloren. Volgende: (b) en (d) samen, want de pagina's verhuizen naar `src/app/koople`.
+(a) t/m (d) klaar en gecommit. Lokale database `svr` is al omgezet; `svr_kopie_oud` is een onomgezette kopie
+voor een nieuwe droge run. Volgende: (e) de kluis, daarna (f) Wissel-pagina en documentatie.

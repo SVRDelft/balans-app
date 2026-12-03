@@ -68,7 +68,7 @@ const GROEPEN: { titel: string; items: NavItem[] }[] = [
     titel: "Overdracht",
     items: [
       // Een eigen deel van de site, buiten de administratie.
-      { href: "/kennisbank", label: "Kennisbank", icoon: BookOpen },
+      { href: "/koople", label: "Koople", icoon: BookOpen },
     ],
   },
   {

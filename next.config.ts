@@ -24,6 +24,16 @@ const nextConfig: NextConfig = {
     },
   },
   allowedDevOrigins: ["*.app.github.dev", "*.github.dev"],
+  // De kennisbank heet sinds december 2026 Koople. Oude links en bladwijzers
+  // blijven werken; een anker (#...) neemt de browser zelf mee.
+  async redirects() {
+    return [
+      { source: "/kennisbank/geschiedenis", destination: "/koople/beheer", permanent: true },
+      { source: "/kennisbank", destination: "/koople", permanent: true },
+      { source: "/kennisbank/:pad*", destination: "/koople/:pad*", permanent: true },
+      { source: "/api/kennisbank/:pad*", destination: "/api/koople/:pad*", permanent: true },
+    ];
+  },
 };
 
 export default nextConfig;

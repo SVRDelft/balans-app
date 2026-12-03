@@ -187,3 +187,14 @@ export async function haalRecent(aantal = 10): Promise<Wijziging[]> {
     .sort((a, b) => b.op.getTime() - a.op.getTime())
     .slice(0, aantal);
 }
+
+/** Per soort (en "document") alle titels: om in het formulier een link te kiezen. */
+export async function haalTitels(): Promise<Record<string, string[]>> {
+  const [items, documenten] = await Promise.all([
+    db.kennisitem.findMany({ select: { soort: true, titel: true }, orderBy: { titel: "asc" } }),
+    db.kennisdocument.findMany({ select: { titel: true }, orderBy: { titel: "asc" } }),
+  ]);
+  const uit: Record<string, string[]> = { document: documenten.map((d) => d.titel) };
+  for (const rij of items) (uit[rij.soort] ??= []).push(rij.titel);
+  return uit;
+}

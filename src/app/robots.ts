@@ -6,7 +6,7 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: "*",
       allow: "/",
-      disallow: ["/beheer", "/kennisbank", "/portaal", "/inloggen", "/api"],
+      disallow: ["/beheer", "/koople", "/kennisbank", "/portaal", "/inloggen", "/api"],
     },
   };
 }

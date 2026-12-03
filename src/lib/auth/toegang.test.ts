@@ -34,7 +34,7 @@ describe("elke ingang van de administratie controleert de rol", () => {
   const paden = [
     ...bestanden(path.join("src", "app", "beheer")),
     // De kennisbank is een eigen deel van de site, met dezelfde deur.
-    ...bestanden(path.join("src", "app", "kennisbank")),
+    ...bestanden(path.join("src", "app", "koople")),
   ];
 
   it("vindt alle schermen en acties", () => {
@@ -97,7 +97,7 @@ describe("elke ingang van de administratie controleert de rol", () => {
 
   it("houdt /beheer, /kennisbank, /portaal, /wachtwoord en /api achter het slot", () => {
     const proxy = lees(path.join("src", "proxy.ts"));
-    for (const pad of ["/beheer", "/kennisbank", "/portaal", "/api", "/wachtwoord"]) {
+    for (const pad of ["/beheer", "/koople", "/kennisbank", "/portaal", "/api", "/wachtwoord"]) {
       expect(proxy).toContain(`"${pad}"`);
     }
   });
