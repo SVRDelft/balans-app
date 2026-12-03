@@ -58,5 +58,7 @@ Een nieuwe sessie gaat verder met: "ga verder met KOOPLE-TODO.md".
 - [ ] Commit en push naar `tu-server`; lijst voor het bestuur
 
 ## Waar ik ben
-(a) t/m (d) klaar en gecommit. Lokale database `svr` is al omgezet; `svr_kopie_oud` is een onomgezette kopie
-voor een nieuwe droge run. Volgende: (e) de kluis, daarna (f) Wissel-pagina en documentatie.
+(a) t/m (d) klaar. (e) kluis: versleutelen, acties, schermen (openen, lijst, Tonen/Kopieer, bewerken,
+versies, verwijderd, wissel) staan en zijn gecommit. Nog te doen in (e): tests, kluis uit zoeken/exports
+aantonen, accountpagina nalopen in de browser, AANNAMES/DEPLOY/.env.example. Daarna (f).
+Lokale database `svr` is al omgezet; `svr_kopie_oud` is een onomgezette kopie.
