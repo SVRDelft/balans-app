@@ -70,6 +70,7 @@ Op dezelfde **Node.js**-pagina staat **Custom environment variables**. Voeg toe:
 | `DATABASE_URL` | `mysql://svr-bestuur_app:HETWACHTWOORD@localhost:3306/svr-bestuur_svr` |
 | `AUTH_SECRET` | een lange willekeurige reeks, zie hieronder |
 | `NODE_ENV` | `production` |
+| `KLUIS_SLEUTEL` | 64 hexadecimale tekens, zie hieronder (voor de kluis in Koople) |
 
 Een sleutel maak je op je eigen laptop met:
 
@@ -85,6 +86,14 @@ aan toe:
 | `ZONDER_HTTPS_INLOGGEN` | `ja` |
 
 Haal die weg zodra het certificaat werkt. Zie "Zonder https" onderaan.
+
+`KLUIS_SLEUTEL` maak je op dezelfde manier, maar het is een **andere** waarde dan
+`AUTH_SECRET`. Hij moet bestaan vóórdat iemand iets in de kluis zet: alles in de
+kluis is ermee versleuteld. Raak je hem kwijt, dan is de inhoud van de kluis
+niet meer te lezen (de rest van de app werkt gewoon door). Bewaar hem daarom ook
+op papier of in een wachtwoordbeheerder buiten de server, en geef hem bij de
+wissel door aan het nieuwe bestuur. Verander hem niet zomaar: met een nieuwe
+sleutel kan de app de oude inhoud niet meer lezen.
 
 Klik **Apply** en daarna **Restart App**.
 
@@ -146,6 +155,12 @@ Open in de browser:
 2. Plesk: **Git › Pull updates**.
 3. Zijn er databasewijzigingen? Dan **Node.js › Run script › `migrate`**.
 4. **Node.js › Restart App**.
+
+**Koople (december 2026), eenmalig.** Zet vóór deze deploy `KLUIS_SLEUTEL` in de
+omgevingsvariabelen (stap 5 hierboven). Na `migrate` en herstarten staat in
+**Koople › Beheer** het blok *Omzetten naar Koople* met een droge run: lees die
+na en klik *Omzetten*. Dat zet de pagina's van de oude kennisbank om; elke vorige
+versie blijft in de geschiedenis.
 5. Loop de controlelijst hierboven nog eens kort langs.
 
 Gaat er iets mis, dan staat de vorige versie nog in de geschiedenis van de

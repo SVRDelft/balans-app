@@ -9,6 +9,9 @@ import { maakZip, type ZipBestand } from "@/lib/export/zip";
 // Een volledige back-up om buiten de TU-server te bewaren: de hele database als
 // JSON plus alle geüploade bestanden. Alleen voor het bestuur.
 //
+// De kluis (Kluisitem, Kluisversie) zit er bewust niet in: inloggegevens horen
+// in geen enkel bestand dat je kunt downloaden. Zie src/lib/kluis.
+//
 // Dit vervangt de back-up in Plesk niet; het is de kopie die je zelf in handen
 // hebt, bijvoorbeeld bij een overdracht.
 

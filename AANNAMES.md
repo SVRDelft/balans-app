@@ -495,3 +495,86 @@ een notaris worden in de opdracht genoemd, maar staan niet in de bron.
 
 Inlezen voegt alleen toe: een document met hetzelfde adres, of een kaartje met
 dezelfde soort en titel, blijft zoals het is.
+
+## Koople, december 2026
+
+De kennisbank heet nu Koople en staat op `/koople`. Alle oude adressen
+(`/kennisbank/...`, ook de API en `/beheer/kennisbank`) sturen permanent door;
+oude ankers naar een kaartje (`#id`) stuurt de lijstpagina in de browser door
+naar de eigen pagina.
+
+### Omzetten op de site, niet in een script op de server
+
+De omzetting van de oude kaartjes staat in **Koople › Beheer**, met een droge run
+op dezelfde pagina. Zo is er geen shell op de TU-server nodig. Hetzelfde kan op
+een laptop met `npx tsx scripts/koople-omzetten.mts` (droge run) en `--schrijf`.
+Tot je omzet, leest de app oude kaartjes al in de nieuwe vorm; omzetten maakt het
+blijvend, geeft elke pagina een eigen adres en zet regels die een bestaande
+pagina noemen om in links. Datum en naam van de laatste wijziging blijven staan,
+omdat de inhoud niet opnieuw is nagekeken. De droge run op een kopie van de
+lokale database: 248 van 248 pagina's omgezet, geen woord verloren; een tweede
+keer verandert er niets.
+
+Keuzes daarin: *periode* bij de jaarkalender heet nu *Wanneer precies*; *waar*
+bij accounts blijft naast *Website* bestaan, want vaak is het geen adres
+(“Plesk → Databases”). Regels bij *Vaste vergaderingen*, *Deadlines* en *Wie*
+die geen bestaande pagina zijn, gaan naar Over; bij *Contacten* en
+*Hoofdstukken* blijven alle namen staan (rood als de pagina niet bestaat), zoals
+de opdracht vroeg.
+
+### Adressen en links
+
+Het adres komt uit de titel en blijft daarna gelijk, ook als de titel verandert;
+een `[[link]]` met de oude titel vindt de pagina dan via dat adres. Bij twee
+pagina's met dezelfde titel wint de soort die eerder in het menu staat; schrijf
+dan de titel net anders. Een link toont de tekst zoals je hem typt.
+
+### Check of dit nog klopt
+
+Telt de datum bij *Stand* (bijvoorbeeld “nov 2026”); staat daar niets leesbaars,
+dan de laatste wijziging. Ouder dan twaalf maanden geeft de waarschuwing, net als
+een persoon met status *check*.
+
+### Telefoonnummers
+
+Alleen in *Telefoon mobiel* en *Telefoon vast* bij personen. Overal anders, ook in
+documenten, weigert de app een mobiel nummer met “Zet telefoonnummers in het veld
+Telefoon”. Vaste nummers (receptie, secretariaat) mogen wel in tekst.
+
+### De kluis
+
+Het bestuur wilde de inloggegevens bij de accounts. Gewone velden zouden in het
+zoeken, de exports, de back-ups en de geschiedenis terechtkomen; daarom een
+aparte kluis:
+
+- **Versleuteld met AES-256-GCM.** Gebruikersnaam, wachtwoord en notitie, en ook
+  de bewaarde vorige versies. De sleutel staat alleen in `KLUIS_SLEUTEL` op de
+  server. Wie een back-up van de database heeft, kan de kluis dus niet lezen.
+- **Opnieuw je wachtwoord**, daarna tien minuten open (een koekje dat alleen
+  voor jouw account geldt). Na tien keer fout een kwartier dicht.
+- **Elke keer tonen of kopiëren staat in het auditlog**, net als openen,
+  wijzigen, verwijderen, terugzetten en afvinken bij de wissel. Nooit de waarde.
+- **Nergens anders**: niet in zoeken, niet in de export van Koople, niet in de
+  volledige back-up, niet in de SQL-export. Een test bewaakt dat.
+- **Geen IBAN's, BSN's, nummers van identiteitsbewijzen of pincodes**, ook niet
+  versleuteld: die zijn persoonlijk en gaan niet over bij de wissel. Het
+  wachtwoord zelf wordt niet op vorm gecontroleerd (een willekeurig wachtwoord
+  kan toevallig op zo'n nummer lijken), behalve 4 tot 6 cijfers: dat is een
+  pincode.
+- **Wissel**: een wachtwoord dat na 15 augustus is veranderd (of afgevinkt),
+  telt als gewisseld voor dat bestuursjaar. Een nieuw wachtwoord opslaan vinkt
+  vanzelf af.
+- De titel en het webadres staan niet versleuteld: die zijn nodig voor de lijst
+  en het auditlog, en staan ook op de accountpagina's.
+
+**`KLUIS_SLEUTEL` instellen.** Maak een sleutel op je eigen laptop met
+`node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"`, en
+zet hem in Plesk bij **Websites & Domains › svr.tudelft.nl › Node.js › Custom
+environment variables** als `KLUIS_SLEUTEL`. Klik **Apply** en **Restart App**.
+Zonder sleutel staat de kluis uit en zegt de kluispagina dat; de rest werkt.
+
+**Bij de wissel doorgeven.** De sleutel hoort bij de SVR, niet bij een persoon:
+geef hem persoonlijk door (op papier of in een wachtwoordbeheerder), nooit per
+mail of in een chat. Verander hem niet: een nieuwe sleutel kan de oude inhoud
+niet lezen. Moet hij toch anders (uitgelekt), haal dan eerst alles uit de kluis,
+zet de nieuwe sleutel en vul de kluis opnieuw.
