@@ -1,4 +1,4 @@
-import { NextResponse } from "next/server";
+import { redirect } from "next/navigation";
 
 import { vereisBestuur } from "@/lib/auth/server";
 import { db } from "@/lib/db";
@@ -6,12 +6,16 @@ import { itemAdres } from "@/lib/kennisbank/links";
 import { soortVan } from "@/lib/kennisbank/soorten";
 import { documentAdres } from "@/lib/kennisbank/tekst";
 
-/** "Ik voel me koepelig": een willekeurige pagina. Alleen voor het bestuur. */
+/**
+ * "Ik voel me koepelig": een willekeurige pagina. Een pagina die op de server
+ * doorstuurt, met een adres zonder domein: achter Passenger kent de app zijn
+ * eigen buitenadres niet, en een route die met een volledig adres doorstuurde
+ * kwam daar op het verkeerde adres uit.
+ */
 export const dynamic = "force-dynamic";
 
-export async function GET(verzoek: Request) {
+export default async function Willekeurig() {
   await vereisBestuur();
-
   const [items, documenten] = await Promise.all([
     db.kennisitem.findMany({ select: { soort: true, slug: true } }),
     db.kennisdocument.findMany({ select: { slug: true } }),
@@ -23,6 +27,5 @@ export async function GET(verzoek: Request) {
     }),
     ...documenten.map((rij) => documentAdres(rij.slug)),
   ];
-  const doel = adressen.length > 0 ? adressen[Math.floor(Math.random() * adressen.length)] : "/koople";
-  return NextResponse.redirect(new URL(doel, verzoek.url), { headers: { "Cache-Control": "no-store" } });
+  redirect(adressen.length > 0 ? adressen[Math.floor(Math.random() * adressen.length)] : "/koople");
 }
