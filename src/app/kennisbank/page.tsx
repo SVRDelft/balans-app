@@ -3,7 +3,7 @@ import Link from "next/link";
 import { Paginakop } from "@/components/paginakop";
 import { Melding } from "@/components/ui/melding";
 import { vereisBestuur } from "@/lib/auth/server";
-import { haalZoekstukken, telKennisbank } from "@/lib/kennisbank/gegevens";
+import { haalZoekstukken, telKoople } from "@/lib/kennisbank/gegevens";
 import { zoek } from "@/lib/kennisbank/zoeken";
 
 import { Zoeker } from "./zoeker";
@@ -14,7 +14,7 @@ export default async function KennisbankZoeken({ searchParams }: PageProps<"/ken
   const vraag = typeof q === "string" ? q.trim().slice(0, 100) : "";
 
   const [telling, treffers] = await Promise.all([
-    telKennisbank(),
+    telKoople(),
     vraag.length >= 2 ? haalZoekstukken().then((stukken) => zoek(stukken, vraag)) : [],
   ]);
   const leeg = telling.documenten === 0 && telling.soorten.every(({ aantal }) => aantal === 0);

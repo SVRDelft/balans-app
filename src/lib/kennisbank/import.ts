@@ -1,17 +1,21 @@
 import { z } from "zod";
 
-import { heeftMobielNummer, vindGeheim } from "./geheimen";
-import { schoonVelden, soortVan, type Velden } from "./soorten";
+import { vindGeheim } from "./geheimen";
+import { zetOm } from "./omzetten";
+import { soortVan, type Soort, type Velden } from "./soorten";
+import { heeftMobielNummer, isGeldigTelefoonnummer } from "./telefoon";
 
-// Het bestand waarmee je de kennisbank in één keer vult: JSON met documenten en
-// items. De export in de kennisbank levert precies dezelfde vorm.
+// Het bestand waarmee je Koople in één keer vult: JSON met documenten en items.
+// De export levert precies dezelfde vorm. Een bestand uit de oude kennisbank
+// (met Notities en Uitleg) gaat door dezelfde omzetting als de migratie.
 
 const kort = z.string().trim().max(180);
+const slug = z.string().regex(/^[a-z0-9-]{1,80}$/);
 
 const bestand = z.object({
   documenten: z.array(
     z.object({
-      slug: z.string().regex(/^[a-z0-9-]{1,80}$/),
+      slug,
       titel: kort.min(1),
       groep: kort.min(1),
       volgorde: z.number().int().default(0),
@@ -24,6 +28,7 @@ const bestand = z.object({
     z.object({
       soort: z.string(),
       titel: kort.min(1),
+      slug: slug.optional(),
       volgorde: z.number().int().default(0),
       velden: z.record(z.string(), z.union([z.string(), z.array(z.string())])),
       documentSlug: z.string().max(80).nullish(),
@@ -36,17 +41,49 @@ const bestand = z.object({
 
 export type Importbestand = z.infer<typeof bestand>;
 
-/** Waarom een kaartje niet opgeslagen mag worden, of niets als het mag. */
-export function controleerItem(soort: string, titel: string, velden: Velden, overig = ""): string | undefined {
+export const KLUISMELDING = "Dit hoort in de kluis.";
+export const TELEFOONMELDING = "Zet telefoonnummers in het veld Telefoon";
+
+const geheimMelding = (geheim: string) => `Hier lijkt ${geheim} in te staan. ${KLUISMELDING}`;
+
+/** Waarom een pagina niet opgeslagen mag worden, of niets als het mag. */
+export function controleerItem(
+  soortOfSleutel: Soort | string,
+  titel: string,
+  velden: Velden,
+  overig = "",
+): string | undefined {
+  const soort = typeof soortOfSleutel === "string" ? soortVan(soortOfSleutel) : soortOfSleutel;
+  if (!soort) return "Onbekende soort.";
+  const telefoonvelden = soort.velden.filter((veld) => veld.type === "telefoon");
+  const rest = Object.entries(velden)
+    .filter(([sleutel]) => !telefoonvelden.some((veld) => veld.sleutel === sleutel))
+    .flatMap(([, waarde]) => waarde);
   const alles = [titel, overig, ...Object.values(velden).flat()].join("\n");
+
   const geheim = vindGeheim(alles);
-  if (geheim) return `Hier lijkt ${geheim} in te staan. Dat hoort in de wachtwoordkluis, niet hier.`;
-  if (soort === "persoon" && heeftMobielNummer(alles)) {
-    return "Zet geen mobiele nummers bij personen; die horen in het besturenoverzicht.";
+  if (geheim) return geheimMelding(geheim);
+  for (const veld of telefoonvelden) {
+    if (!isGeldigTelefoonnummer(String(velden[veld.sleutel] ?? ""))) {
+      return `${veld.label}: alleen cijfers, spaties en + - ( ), 8 tot 20 tekens.`;
+    }
   }
-  if (velden.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(velden.email))) {
-    return "Dit is geen geldig e-mailadres.";
+  if (heeftMobielNummer([titel, overig, ...rest].join("\n"))) {
+    return telefoonvelden.length > 0 ? `${TELEFOONMELDING}.` : `${TELEFOONMELDING} van een persoon, niet hier.`;
   }
+  for (const veld of soort.velden.filter((v) => v.type === "email")) {
+    const adres = String(velden[veld.sleutel] ?? "");
+    if (adres && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(adres)) return `${veld.label}: dit is geen geldig e-mailadres.`;
+  }
+  return undefined;
+}
+
+/** Hetzelfde vangnet voor een document. */
+export function controleerDocument(titel: string, bron: string, inhoud: string): string | undefined {
+  const alles = [titel, bron, inhoud].join("\n");
+  const geheim = vindGeheim(alles);
+  if (geheim) return geheimMelding(geheim);
+  if (heeftMobielNummer(alles)) return `${TELEFOONMELDING} van een persoon, niet in een document.`;
   return undefined;
 }
 
@@ -64,16 +101,16 @@ export function leesImport(tekst: string): Importbestand {
     throw new Error(`Het bestand klopt niet bij ${eerste.path.join(".")}: ${eerste.message}`);
   }
   for (const document of uitkomst.data.documenten) {
-    const geheim = vindGeheim([document.titel, document.bron, document.inhoud].join("\n"));
-    if (geheim) throw new Error(`In "${document.titel}" lijkt ${geheim} te staan. Haal dat eerst weg.`);
+    const fout = controleerDocument(document.titel, document.bron, document.inhoud);
+    if (fout) throw new Error(`${document.titel}: ${fout}`);
   }
   return {
     documenten: uitkomst.data.documenten,
     items: uitkomst.data.items.map((item) => {
       const soort = soortVan(item.soort);
       if (!soort) throw new Error(`"${item.titel}" heeft een onbekende soort (${item.soort}).`);
-      const velden = schoonVelden(soort, item.velden);
-      const fout = controleerItem(soort.sleutel, item.titel, velden, item.bron);
+      const { velden } = zetOm(soort, item.velden);
+      const fout = controleerItem(soort, item.titel, velden, item.bron);
       if (fout) throw new Error(`${item.titel}: ${fout}`);
       return { ...item, velden };
     }),

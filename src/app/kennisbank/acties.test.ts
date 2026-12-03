@@ -54,7 +54,7 @@ describe("kennisbank bewerken", () => {
     expect(JSON.parse(versie.gegevens).inhoud).toBe("oude tekst");
     expect(versie.reden).toBe("gewijzigd");
     expect(JSON.stringify(m.audit.mock.calls)).not.toContain("tekst");
-    expect(m.redirect).toHaveBeenCalledWith("/kennisbank/documenten/a");
+    expect(m.redirect).toHaveBeenCalledWith("/koople/documenten/a");
   });
 
   it("overschrijft niet wat een ander intussen deed", async () => {

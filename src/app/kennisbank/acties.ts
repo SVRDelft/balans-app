@@ -10,6 +10,7 @@ import { db } from "@/lib/db";
 import type { Prisma } from "@/generated/prisma/client";
 import { vindGeheim } from "@/lib/kennisbank/geheimen";
 import { controleerItem, leesImport } from "@/lib/kennisbank/import";
+import { uniekeSlug } from "@/lib/kennisbank/omzetten";
 import { schoonVelden, soortVan } from "@/lib/kennisbank/soorten";
 import { documentAdres, maakSlug } from "@/lib/kennisbank/tekst";
 
@@ -180,7 +181,11 @@ export async function bewaarItem(
         if (count === 0) throw new Error(VERLOPEN);
         await bewaarVorige(tx, "item", vorige, "gewijzigd", sessie.naam);
       } else {
-        doelId = (await tx.kennisitem.create({ data: { ...gegevens, soort: soort.sleutel } })).id;
+        const bezet = new Set(
+          (await tx.kennisitem.findMany({ where: { soort: soort.sleutel }, select: { slug: true } })).map((r) => r.slug),
+        );
+        const slug = uniekeSlug(titel, (s) => bezet.has(s), soort.enkelvoud);
+        doelId = (await tx.kennisitem.create({ data: { ...gegevens, slug, soort: soort.sleutel } })).id;
       }
       await logAudit(
         {
@@ -297,7 +302,12 @@ export async function zetTerug(
           });
         } else {
           await tx.kennisitem.create({
-            data: { ...gegevens, id: versie.doelId, soort: String(oud.soort) },
+            data: {
+              ...gegevens,
+              id: versie.doelId,
+              soort: String(oud.soort),
+              slug: typeof oud.slug === "string" && oud.slug ? oud.slug : versie.doelId,
+            },
           });
         }
       }
@@ -348,9 +358,17 @@ export async function importeer(
         await tx.kennisdocument.createMany({
           data: nieuweDocumenten.map((document) => ({ ...document, bijgewerktDoor: sessie.naam })),
         });
+        const bezet = new Set(
+          (await tx.kennisitem.findMany({ select: { soort: true, slug: true } })).map((r) => `${r.soort}|${r.slug}`),
+        );
         await tx.kennisitem.createMany({
           data: nieuweItems.map((item) => ({
             ...item,
+            slug: (() => {
+              const slug = uniekeSlug(item.slug ?? item.titel, (s) => bezet.has(`${item.soort}|${s}`), item.soort);
+              bezet.add(`${item.soort}|${slug}`);
+              return slug;
+            })(),
             documentSlug: item.documentSlug ?? null,
             velden: JSON.stringify(item.velden),
             bijgewerktDoor: sessie.naam,

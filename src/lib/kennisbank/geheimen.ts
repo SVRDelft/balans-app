@@ -29,7 +29,3 @@ export function vindGeheim(tekst: string): string | undefined {
   if (/\b(?:BSN|burgerservicenummer)\W{0,12}\d{8,9}\b/i.test(tekst)) return "een BSN";
   return undefined;
 }
-
-/** Mobiele nummers horen niet bij personen: dat zijn bijna altijd studenten. */
-export const heeftMobielNummer = (tekst: string): boolean =>
-  /(?:\+31|\b0031|\b0)[\s-]?(?:\(0\))?[\s-]?6(?:[\s-]?\d){8}\b/.test(tekst);

@@ -1,7 +1,26 @@
-// Wat er in de kennisbank kan staan. Eén plek: het formulier, de kaartjes, het
-// zoeken en de import lezen allemaal deze lijst. Een veld erbij is hier één regel.
+// Wat er in Koople kan staan. Eén plek: het formulier, de infobox, het zoeken, de
+// import en de export lezen allemaal deze lijst. Een veld erbij is hier één regel.
 
-export type Veldtype = "regel" | "tekst" | "lijst" | "maanden";
+export type Veldtype =
+  /** Eén regel tekst. */
+  | "regel"
+  /** Een paar zinnen, met opmaak (Markdown). */
+  | "tekst"
+  /** De vrije tekst van een pagina, met koppen. Elke soort heeft er één: Over. */
+  | "markdown"
+  /** Eén punt per regel. */
+  | "lijst"
+  /** Eén stap per regel, met een vakje ervoor. */
+  | "checklist"
+  /** Titels van andere pagina's, één per regel; die worden links. */
+  | "verwijzing"
+  /** Een van een paar vaste waarden. */
+  | "keuze"
+  | "maanden"
+  | "email"
+  | "telefoon"
+  | "url";
+
 export type Waarde = string | string[];
 export type Velden = Record<string, Waarde>;
 
@@ -10,11 +29,19 @@ export interface Veldsoort {
   label: string;
   type: Veldtype;
   hulp?: string;
+  /** Bij een verwijzing: de soort waar hij naar wijst, of "document". */
+  doel?: string;
+  /** Bij een keuze. */
+  opties?: string[];
+  /** Staat in de lijst per soort (twee of drie per soort). */
+  inLijst?: boolean;
+  /** Je kunt de lijst per soort hierop filteren. */
+  filter?: boolean;
 }
 
 export interface Soort {
   sleutel: string;
-  /** Staat in het adres: /kennisbank/<pad>. */
+  /** Staat in het adres: /koople/<pad>. */
   pad: string;
   meervoud: string;
   enkelvoud: string;
@@ -28,7 +55,24 @@ export const MAANDEN = [
   "juli", "augustus", "september", "oktober", "november", "december",
 ];
 
-export const KLUIS = "Gedeelde wachtwoordkluis van het bestuur";
+/** Wat er in oude kaartjes stond als de inloggegevens in de kluis zaten. */
+export const OUDE_KLUISTEKST = "Gedeelde wachtwoordkluis van het bestuur";
+
+const OVER: Veldsoort = {
+  sleutel: "over",
+  label: "Over",
+  type: "markdown",
+  hulp: "Alles wat niet in een vast veld past. Koppen met ##, lijstjes met -, vet met **tekst**. Een link naar een andere pagina: [[Titel]].",
+};
+
+const TAGS: Veldsoort = {
+  sleutel: "tags",
+  label: "Categorieën",
+  type: "lijst",
+  hulp: "Eén per regel, bijvoorbeeld wissel, geld, TU of tradities. Dezelfde categorie bij verschillende soorten bundelt ze.",
+};
+
+const metVasteVelden = (velden: Veldsoort[]) => [OVER, ...velden, TAGS];
 
 export const SOORTEN: Soort[] = [
   {
@@ -38,13 +82,23 @@ export const SOORTEN: Soort[] = [
     enkelvoud: "persoon",
     titelLabel: "Naam",
     uitleg: "Wie is wie, en waarvoor je bij iemand moet zijn. Besturen wisselen elk jaar; let op de datum.",
-    velden: [
-      { sleutel: "rol", label: "Rol", type: "regel" },
-      { sleutel: "organisatie", label: "Organisatie", type: "regel" },
-      { sleutel: "email", label: "E-mail", type: "regel" },
-      { sleutel: "onderwerpen", label: "Onderwerpen", type: "lijst", hulp: "Eén per regel." },
-      { sleutel: "notities", label: "Notities", type: "tekst", hulp: "Een paar zinnen. Geen mobiele nummers en geen persoonlijke opmerkingen." },
-    ],
+    velden: metVasteVelden([
+      { sleutel: "functie", label: "Functie", type: "regel", inLijst: true },
+      { sleutel: "organisatie", label: "Organisatie", type: "regel", inLijst: true, filter: true },
+      { sleutel: "status", label: "Status", type: "keuze", opties: ["actief", "vertrokken", "check"], filter: true, hulp: "Check: niet zeker of dit nog klopt." },
+      { sleutel: "email", label: "E-mail", type: "email", inLijst: true },
+      { sleutel: "email2", label: "Tweede e-mail", type: "email", hulp: "Bijvoorbeeld een functieadres." },
+      { sleutel: "telMobiel", label: "Telefoon mobiel", type: "telefoon", hulp: "Ook 06-nummers. Alleen cijfers, spaties en + - ( )." },
+      { sleutel: "telVast", label: "Telefoon vast", type: "telefoon" },
+      { sleutel: "adres", label: "Kantoor of adres", type: "regel" },
+      { sleutel: "bereikbaarheid", label: "Bereikbaarheid", type: "regel", hulp: "Werkdagen, taal." },
+      { sleutel: "sinds", label: "Sinds", type: "regel" },
+      { sleutel: "waarvoor", label: "Waarvoor benader je deze persoon", type: "lijst", hulp: "Eén onderwerp per regel.", filter: true },
+      { sleutel: "tips", label: "Tips voor contact", type: "lijst", hulp: "Eén tip per regel." },
+      { sleutel: "overleggen", label: "Overleggen", type: "verwijzing", doel: "overleg" },
+      { sleutel: "portefeuilles", label: "Portefeuilles", type: "verwijzing", doel: "portefeuille" },
+      { sleutel: "accounts", label: "Accounts", type: "verwijzing", doel: "account" },
+    ]),
   },
   {
     sleutel: "portefeuille",
@@ -53,14 +107,14 @@ export const SOORTEN: Soort[] = [
     enkelvoud: "portefeuille",
     titelLabel: "Functie",
     uitleg: "Per functie: taken, vaste vergaderingen, deadlines en contacten.",
-    velden: [
-      { sleutel: "samenvatting", label: "Kort", type: "tekst" },
+    velden: metVasteVelden([
+      { sleutel: "samenvatting", label: "Samenvatting", type: "tekst", inLijst: true },
       { sleutel: "taken", label: "Taken", type: "lijst", hulp: "Eén per regel." },
-      { sleutel: "vergaderingen", label: "Vaste vergaderingen", type: "lijst", hulp: "Eén per regel." },
-      { sleutel: "deadlines", label: "Deadlines", type: "lijst", hulp: "Eén per regel, bijvoorbeeld: Januari: annual report." },
-      { sleutel: "contacten", label: "Contactpersonen", type: "lijst", hulp: "Eén naam per regel, zoals bij Personen; dan wordt het een link." },
-      { sleutel: "hoofdstukken", label: "Hoofdstukken", type: "lijst", hulp: "Eén titel per regel, zoals bij Documenten; dan wordt het een link." },
-    ],
+      { sleutel: "vergaderingen", label: "Vaste vergaderingen", type: "verwijzing", doel: "overleg" },
+      { sleutel: "deadlines", label: "Deadlines", type: "verwijzing", doel: "kalender" },
+      { sleutel: "contacten", label: "Contacten", type: "verwijzing", doel: "persoon" },
+      { sleutel: "hoofdstukken", label: "Hoofdstukken", type: "verwijzing", doel: "document" },
+    ]),
   },
   {
     sleutel: "kalender",
@@ -69,12 +123,15 @@ export const SOORTEN: Soort[] = [
     enkelvoud: "jaarmoment",
     titelLabel: "Wat",
     uitleg: "Wat er elk jaar terugkomt, per maand.",
-    velden: [
-      { sleutel: "maanden", label: "Maanden", type: "maanden", hulp: "Niets aangevinkt: door het jaar heen." },
-      { sleutel: "periode", label: "Wanneer precies", type: "regel" },
-      { sleutel: "wie", label: "Wie", type: "regel" },
-      { sleutel: "uitleg", label: "Uitleg", type: "tekst" },
-    ],
+    velden: metVasteVelden([
+      { sleutel: "maanden", label: "Maanden", type: "maanden", hulp: "Niets aangevinkt: door het jaar heen.", inLijst: true },
+      { sleutel: "wanneer", label: "Wanneer precies", type: "regel", inLijst: true },
+      { sleutel: "data", label: "Datum per jaar", type: "lijst", hulp: "Eén per regel, bijvoorbeeld 2026: 16 dec." },
+      { sleutel: "deadline", label: "Deadline", type: "regel" },
+      { sleutel: "wie", label: "Wie", type: "verwijzing", doel: "portefeuille", inLijst: true },
+      { sleutel: "stappen", label: "Stappen", type: "checklist", hulp: "Eén stap per regel." },
+      { sleutel: "contactpersonen", label: "Contactpersonen", type: "verwijzing", doel: "persoon" },
+    ]),
   },
   {
     sleutel: "overleg",
@@ -83,12 +140,22 @@ export const SOORTEN: Soort[] = [
     enkelvoud: "overleg",
     titelLabel: "Overleg",
     uitleg: "Alle terugkerende overleggen: hoe vaak, met wie, en wie er namens de SVR gaat.",
-    velden: [
-      { sleutel: "frequentie", label: "Hoe vaak", type: "regel" },
-      { sleutel: "wie", label: "Met wie", type: "tekst" },
-      { sleutel: "namens", label: "Namens de SVR", type: "regel" },
-      { sleutel: "uitleg", label: "Uitleg", type: "tekst" },
-    ],
+    velden: metVasteVelden([
+      { sleutel: "frequentie", label: "Hoe vaak", type: "regel", inLijst: true },
+      { sleutel: "dagTijd", label: "Dag en tijd", type: "regel" },
+      { sleutel: "locatie", label: "Locatie", type: "regel" },
+      { sleutel: "voorzitter", label: "Voorzitter", type: "regel" },
+      { sleutel: "notulist", label: "Notulist", type: "regel" },
+      { sleutel: "namens", label: "Namens de SVR", type: "regel", inLijst: true },
+      { sleutel: "taal", label: "Taal", type: "regel" },
+      { sleutel: "dresscode", label: "Dresscode", type: "regel" },
+      { sleutel: "sinds", label: "Sinds wanneer", type: "regel" },
+      { sleutel: "deelnemers", label: "Deelnemers", type: "tekst" },
+      { sleutel: "doel", label: "Doel", type: "tekst" },
+      { sleutel: "agendapunten", label: "Vaste agendapunten", type: "lijst", hulp: "Eén per regel." },
+      { sleutel: "tips", label: "Tips", type: "lijst", hulp: "Eén per regel." },
+      { sleutel: "contactpersonen", label: "Contactpersonen", type: "verwijzing", doel: "persoon" },
+    ]),
   },
   {
     sleutel: "traditie",
@@ -97,10 +164,14 @@ export const SOORTEN: Soort[] = [
     enkelvoud: "traditie",
     titelLabel: "Traditie",
     uitleg: "Gebruiken, regels en rollen die nergens anders staan uitgelegd.",
-    velden: [
-      { sleutel: "categorie", label: "Categorie", type: "regel" },
-      { sleutel: "uitleg", label: "Uitleg", type: "tekst" },
-    ],
+    velden: metVasteVelden([
+      { sleutel: "categorie", label: "Categorie", type: "regel", inLijst: true, filter: true },
+      { sleutel: "wanneer", label: "Wanneer", type: "regel", inLijst: true },
+      { sleutel: "herkomst", label: "Herkomst", type: "regel", hulp: "Bijvoorbeeld: sinds DB 59." },
+      { sleutel: "status", label: "Status", type: "keuze", opties: ["actief", "afgeschaft"], filter: true },
+      { sleutel: "wat", label: "Wat", type: "tekst" },
+      { sleutel: "regels", label: "Regels", type: "lijst", hulp: "Eén per regel." },
+    ]),
   },
   {
     sleutel: "account",
@@ -108,13 +179,14 @@ export const SOORTEN: Soort[] = [
     meervoud: "Accounts",
     enkelvoud: "account",
     titelLabel: "Account",
-    uitleg: "Welke accounts er zijn en wat er bij de wissel moet gebeuren. Hier staan nooit wachtwoorden of codes.",
-    velden: [
-      { sleutel: "waar", label: "Waar", type: "regel" },
+    uitleg: "Welke accounts er zijn en wat er bij de wissel moet gebeuren. De inloggegevens zelf staan in de kluis.",
+    velden: metVasteVelden([
+      { sleutel: "website", label: "Website", type: "url", inLijst: true },
+      { sleutel: "waar", label: "Waar", type: "regel", hulp: "Als er geen adres is, bijvoorbeeld: Plesk → Databases." },
+      { sleutel: "beheerder", label: "Wie beheert het", type: "regel", inLijst: true },
       { sleutel: "waarvoor", label: "Waarvoor", type: "tekst" },
-      { sleutel: "bijWissel", label: "Bij de wissel", type: "tekst" },
-      { sleutel: "inloggegevens", label: "Waar staan de inloggegevens", type: "regel" },
-    ],
+      { sleutel: "bijWissel", label: "Bij de wissel", type: "checklist", hulp: "Eén stap per regel." },
+    ]),
   },
 ];
 
@@ -131,32 +203,46 @@ export const lijstVan = (velden: Velden, sleutel: string): string[] => {
   return Array.isArray(waarde) ? waarde : waarde ? [waarde] : [];
 };
 
+export const isLijsttype = (type: Veldtype) =>
+  type === "lijst" || type === "checklist" || type === "verwijzing" || type === "maanden";
+
+/** "[[SVR]]" of "SVR" wordt "SVR": wie de haken meetypt, bedoelt hetzelfde. */
+const zonderHaken = (regel: string) => regel.replace(/^\[\[([^\]|]+)(?:\|[^\]]*)?\]\]$/, "$1").trim();
+
 /** Houdt alleen over wat bij deze soort hoort, in de goede vorm. */
 export function schoonVelden(soort: Soort, ruw: unknown): Velden {
   const bron = ruw && typeof ruw === "object" ? (ruw as Record<string, unknown>) : {};
   const uit: Velden = {};
   for (const veld of soort.velden) {
     const waarde = bron[veld.sleutel];
-    if (veld.type === "lijst" || veld.type === "maanden") {
+    if (isLijsttype(veld.type)) {
       const ruweLijst = Array.isArray(waarde)
         ? waarde
         : typeof waarde === "string"
           ? waarde.split(/\r?\n/)
           : [];
-      const lijst = ruweLijst.map((regel) => String(regel).trim()).filter(Boolean);
-      uit[veld.sleutel] =
-        veld.type === "maanden" ? lijst.filter((m) => /^([1-9]|1[0-2])$/.test(m)) : lijst;
+      let lijst = ruweLijst.map((regel) => String(regel).trim()).filter(Boolean);
+      if (veld.type === "maanden") lijst = lijst.filter((m) => /^([1-9]|1[0-2])$/.test(m));
+      if (veld.type === "verwijzing") lijst = [...new Set(lijst.map(zonderHaken).filter(Boolean))];
+      if (veld.type === "checklist") lijst = lijst.map((regel) => regel.replace(/^\[[ xX]?\]\s*/, ""));
+      uit[veld.sleutel] = lijst;
+    } else if (typeof waarde !== "string") {
+      uit[veld.sleutel] = "";
+    } else if (veld.type === "markdown" || veld.type === "tekst") {
+      uit[veld.sleutel] = waarde.replace(/\r\n/g, "\n").trim();
+    } else if (veld.type === "keuze") {
+      const schoon = waarde.trim().toLowerCase();
+      uit[veld.sleutel] = veld.opties?.includes(schoon) ? schoon : "";
+    } else if (veld.type === "url") {
+      // Alleen http(s): een link met javascript: of iets anders wordt een gewoon adres.
+      const schoon = waarde.trim().replace(/\s+/g, "");
+      uit[veld.sleutel] = !schoon ? "" : /^https?:\/\//i.test(schoon) ? schoon : `https://${schoon.replace(/^[a-z]+:\/*/i, "")}`;
     } else {
-      uit[veld.sleutel] = typeof waarde === "string" ? waarde.trim() : "";
+      uit[veld.sleutel] = waarde.replace(/\s+/g, " ").trim();
     }
   }
   return uit;
 }
 
-export function leesVelden(soort: Soort, json: string): Velden {
-  try {
-    return schoonVelden(soort, JSON.parse(json));
-  } catch {
-    return schoonVelden(soort, {});
-  }
-}
+export const isLeeg = (waarde: Waarde | undefined) =>
+  waarde === undefined || (Array.isArray(waarde) ? waarde.length === 0 : waarde === "");

@@ -84,5 +84,5 @@ export const koppenVan = (markdown: string): Kop[] =>
 /** Adres van een document, met het kopje erbij als dat is opgegeven. */
 export function documentAdres(slug: string, kop = ""): string {
   const anker = maakSlug(kop);
-  return `/kennisbank/documenten/${slug}${anker ? `#${anker}` : ""}`;
+  return `/koople/documenten/${slug}${anker ? `#${anker}` : ""}`;
 }

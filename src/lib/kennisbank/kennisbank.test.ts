@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 
-import { heeftMobielNummer, vindGeheim } from "./geheimen";
+import { vindGeheim } from "./geheimen";
+import { heeftMobielNummer } from "./telefoon";
 import { controleerItem, leesImport } from "./import";
 import { SOORTEN, schoonVelden, soortVan } from "./soorten";
 import { documentAdres, knipOpKoppen, koppenVan, maakSlug, normaliseer, zonderOpmaak } from "./tekst";
@@ -68,8 +69,8 @@ describe("tekst", () => {
   });
   it("maakt een verwijzing die bij het kopje past", () => {
     const kop = "Wat nog open staat (stand nov 2026)";
-    expect(documentAdres("x", kop)).toBe(`/kennisbank/documenten/x#${koppenVan(`### ${kop}`)[0].id}`);
-    expect(documentAdres("x")).toBe("/kennisbank/documenten/x");
+    expect(documentAdres("x", kop)).toBe(`/koople/documenten/x#${koppenVan(`### ${kop}`)[0].id}`);
+    expect(documentAdres("x")).toBe("/koople/documenten/x");
     expect(maakSlug("Dé DDB!")).toBe("de-ddb");
   });
   it("haalt opmaak weg", () => {
@@ -109,9 +110,10 @@ describe("geen geheimen", () => {
 describe("kaartjes en import", () => {
   it("houdt alleen velden van de soort over", () => {
     const kalender = soortVan("kalender")!;
-    expect(schoonVelden(kalender, { maanden: ["1", "13", "x"], vreemd: "weg", wie: " ik " })).toEqual({
-      maanden: ["1"], periode: "", wie: "ik", uitleg: "",
+    expect(schoonVelden(kalender, { maanden: ["1", "13", "x"], vreemd: "weg", wie: " [[Ik]] " })).toMatchObject({
+      maanden: ["1"], wanneer: "", wie: ["Ik"], over: "", tags: [],
     });
+    expect(schoonVelden(kalender, {})).not.toHaveProperty("vreemd");
   });
   it("heeft unieke sleutels en paden die niet botsen met vaste pagina's", () => {
     const paden = SOORTEN.map((soort) => soort.pad);
@@ -120,7 +122,7 @@ describe("kaartjes en import", () => {
     expect(paden).not.toContain("geschiedenis");
   });
   it("weigert mobiele nummers en kapotte adressen bij personen", () => {
-    expect(controleerItem("persoon", "A", { notities: "bel 0612345678" })).toMatch(/mobiele/);
+    expect(controleerItem("persoon", "A", { over: "bel 0612345678" })).toMatch(/veld Telefoon/);
     expect(controleerItem("persoon", "A", { email: "geen adres" })).toMatch(/e-mail/);
     expect(controleerItem("persoon", "A", { email: "a@b.nl" })).toBeUndefined();
   });
