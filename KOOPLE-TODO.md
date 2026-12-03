@@ -33,20 +33,20 @@ Een nieuwe sessie gaat verder met: "ga verder met KOOPLE-TODO.md".
 - [x] Navigatie, robots, proxy, titels
 
 ## (e) Kluis
-- [ ] AES-256-GCM met `KLUIS_SLEUTEL`; zonder sleutel duidelijke melding
-- [ ] Opnieuw wachtwoord, 10 minuten open
-- [ ] Tonen/Kopieer, na 30 s verborgen, auditlog; wijzigen/verwijderen/terugzetten met versleutelde versies
-- [ ] Niet in zoeken, exports, back-ups, logs
-- [ ] Accountpagina: "Inloggegevens: in de kluis"
-- [ ] Wissel-checklist
-- [ ] IBAN/BSN/ID/pincode geweigerd; vangnet in Koople verwijst naar de kluis
-- [ ] AANNAMES.md en DEPLOY.md, `.env.example`
-- [ ] Tests (versleutelen, niet in zoeken/exports, tonen in auditlog)
+- [x] AES-256-GCM met `KLUIS_SLEUTEL`; zonder sleutel duidelijke melding
+- [x] Opnieuw wachtwoord, 10 minuten open
+- [x] Tonen/Kopieer, na 30 s verborgen, auditlog; wijzigen/verwijderen/terugzetten met versleutelde versies
+- [x] Niet in zoeken, exports, back-ups, logs
+- [x] Accountpagina: "Inloggegevens: in de kluis"
+- [x] Wissel-checklist
+- [x] IBAN/BSN/ID/pincode geweigerd; vangnet in Koople verwijst naar de kluis
+- [x] AANNAMES.md en DEPLOY.md, `.env.example`
+- [x] Tests (versleutelen, niet in zoeken/exports, tonen in auditlog)
 
 ## (f) Overige
 - [x] Categorieën als tags over de soorten heen
-- [ ] Pagina Wissel
-- [ ] Afdrukken/PDF
+- [x] Pagina Wissel
+- [x] Afdrukken/PDF
 - [x] Mobiel, `/` naar de zoekbalk
 - [x] Import nieuw en oud formaat
 - [ ] OVERDRACHT.md, BEWERKEN.md bijwerken
@@ -58,7 +58,6 @@ Een nieuwe sessie gaat verder met: "ga verder met KOOPLE-TODO.md".
 - [ ] Commit en push naar `tu-server`; lijst voor het bestuur
 
 ## Waar ik ben
-(a) t/m (d) klaar. (e) kluis: versleutelen, acties, schermen (openen, lijst, Tonen/Kopieer, bewerken,
-versies, verwijderd, wissel) staan en zijn gecommit. Nog te doen in (e): tests, kluis uit zoeken/exports
-aantonen, accountpagina nalopen in de browser, AANNAMES/DEPLOY/.env.example. Daarna (f).
-Lokale database `svr` is al omgezet; `svr_kopie_oud` is een onomgezette kopie.
+(a) t/m (e) klaar en gecommit, Wissel-pagina en afdrukken ook. Nog te doen: kluis en Wissel in de browser
+doorlopen (lokale KLUIS_SLEUTEL staat in .env.local; dev-server herstarten), OVERDRACHT/BEWERKEN bijwerken,
+build, push naar tu-server en de lijst voor het bestuur. Lokale database `svr` is al omgezet.

@@ -68,7 +68,9 @@ describe("de kluis zit nergens anders in", () => {
       ["src", "app", "api", "koople", "zoeken", "route.ts"],
       ["src", "lib", "kennisbank", "zoeken.ts"],
     ]) {
-      expect(lees(...bestand), bestand.join("/")).not.toMatch(/kluisitem|kluisversie/i);
+      // Geen databasetoegang tot de kluis en geen import van de kluismodule;
+      // een commentaar dat uitlegt waarom de kluis er niet in zit, mag wel.
+      expect(lees(...bestand), bestand.join("/")).not.toMatch(/\.kluis(?:item|versie)\b|@\/lib\/kluis/i);
     }
   });
 });
