@@ -1,0 +1,38 @@
+{
+  "node": {
+    "0011d6a091b7be4797e98e103080263f7bf6c2e7b6": {
+      "workers": {
+        "app/koople/willekeurig/page": {
+          "moduleId": 14309,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "uitloggen",
+      "filename": "src/app/inloggen/acties.ts"
+    },
+    "606e0774610ea831cd9ae430cbe0655dffd12008ac": {
+      "workers": {
+        "app/koople/willekeurig/page": {
+          "moduleId": 14309,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "inloggenAlsVereniging",
+      "filename": "src/app/inloggen/acties.ts"
+    },
+    "609f01f71c2d0ad52bd0c23af5491d4eb2ab53c502": {
+      "workers": {
+        "app/koople/willekeurig/page": {
+          "moduleId": 14309,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "inloggen",
+      "filename": "src/app/inloggen/acties.ts"
+    }
+  },
+  "edge": {}
+}

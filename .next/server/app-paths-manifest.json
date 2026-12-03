@@ -80,7 +80,7 @@
   "/koople/kluis/wissel/page": "app/koople/kluis/wissel/page.js",
   "/koople/nieuw/page": "app/koople/nieuw/page.js",
   "/koople/page": "app/koople/page.js",
-  "/koople/willekeurig/route": "app/koople/willekeurig/route.js",
+  "/koople/willekeurig/page": "app/koople/willekeurig/page.js",
   "/koople/wissel/page": "app/koople/wissel/page.js",
   "/portaal/agenda/route": "app/portaal/agenda/route.js",
   "/portaal/page": "app/portaal/page.js",

@@ -1,6 +1,6 @@
 {
   "node": {
-    "00b130065e4a93669a93daa814a50e8b23459c71dc": {
+    "0011d6a091b7be4797e98e103080263f7bf6c2e7b6": {
       "workers": {
         "app/beheer/instellingen/page": {
           "moduleId": 98611,
@@ -11,18 +11,7 @@
       "exportedName": "uitloggen",
       "filename": "src/app/inloggen/acties.ts"
     },
-    "60a38f50f73359bf458453c2838522084ffd2a9614": {
-      "workers": {
-        "app/beheer/instellingen/page": {
-          "moduleId": 98611,
-          "async": false,
-          "codeHash": null
-        }
-      },
-      "exportedName": "inloggen",
-      "filename": "src/app/inloggen/acties.ts"
-    },
-    "60b74dce5ee402866f51a6c47bf4173ec32ccc0466": {
+    "606e0774610ea831cd9ae430cbe0655dffd12008ac": {
       "workers": {
         "app/beheer/instellingen/page": {
           "moduleId": 98611,
@@ -33,7 +22,18 @@
       "exportedName": "inloggenAlsVereniging",
       "filename": "src/app/inloggen/acties.ts"
     },
-    "407e77c8340b9e1a7e87825241a2ff7dd849b293e7": {
+    "609f01f71c2d0ad52bd0c23af5491d4eb2ab53c502": {
+      "workers": {
+        "app/beheer/instellingen/page": {
+          "moduleId": 98611,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "inloggen",
+      "filename": "src/app/inloggen/acties.ts"
+    },
+    "40241b126f5e03eaf98f030c5bf6da42c78bf94569": {
       "workers": {
         "app/beheer/instellingen/page": {
           "moduleId": 98611,
@@ -44,7 +44,7 @@
       "exportedName": "kiesBoekjaar",
       "filename": "src/app/beheer/acties.ts"
     },
-    "60ba04a58baae8afddbb3d2bafc49a95b5483d2e81": {
+    "60a265b10f4325eeacf642b023b248323843796fb7": {
       "workers": {
         "app/beheer/instellingen/page": {
           "moduleId": 98611,
@@ -55,7 +55,7 @@
       "exportedName": "bewaarGoogleAgenda",
       "filename": "src/app/beheer/instellingen/acties.ts"
     },
-    "00f2e019a31fca0e46e901390ec0800f67c1285818": {
+    "00ab4462dfe18e62223c661af5d4eb9138b934017f": {
       "workers": {
         "app/beheer/instellingen/page": {
           "moduleId": 98611,
@@ -66,7 +66,7 @@
       "exportedName": "maakAgendaLink",
       "filename": "src/app/beheer/instellingen/acties.ts"
     },
-    "00e3a57f288966d984482fbb83ad69760ae1a0dc9d": {
+    "00a197f7437c1bb887b0536da472a9660b39f0bdf6": {
       "workers": {
         "app/beheer/instellingen/page": {
           "moduleId": 98611,
@@ -77,7 +77,7 @@
       "exportedName": "trekAgendaLinkIn",
       "filename": "src/app/beheer/instellingen/acties.ts"
     },
-    "604fe2462c9ba559c63aa6c362e363cbcefca87006": {
+    "605b2a2e7c88077442e4ded5215182fb0492581d77": {
       "workers": {
         "app/beheer/instellingen/page": {
           "moduleId": 98611,

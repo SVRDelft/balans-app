@@ -1,6 +1,6 @@
 {
   "node": {
-    "00b130065e4a93669a93daa814a50e8b23459c71dc": {
+    "0011d6a091b7be4797e98e103080263f7bf6c2e7b6": {
       "workers": {
         "app/koople/documenten/page": {
           "moduleId": 67247,
@@ -11,18 +11,7 @@
       "exportedName": "uitloggen",
       "filename": "src/app/inloggen/acties.ts"
     },
-    "60a38f50f73359bf458453c2838522084ffd2a9614": {
-      "workers": {
-        "app/koople/documenten/page": {
-          "moduleId": 67247,
-          "async": false,
-          "codeHash": null
-        }
-      },
-      "exportedName": "inloggen",
-      "filename": "src/app/inloggen/acties.ts"
-    },
-    "60b74dce5ee402866f51a6c47bf4173ec32ccc0466": {
+    "606e0774610ea831cd9ae430cbe0655dffd12008ac": {
       "workers": {
         "app/koople/documenten/page": {
           "moduleId": 67247,
@@ -31,6 +20,17 @@
         }
       },
       "exportedName": "inloggenAlsVereniging",
+      "filename": "src/app/inloggen/acties.ts"
+    },
+    "609f01f71c2d0ad52bd0c23af5491d4eb2ab53c502": {
+      "workers": {
+        "app/koople/documenten/page": {
+          "moduleId": 67247,
+          "async": false,
+          "codeHash": null
+        }
+      },
+      "exportedName": "inloggen",
       "filename": "src/app/inloggen/acties.ts"
     }
   },
